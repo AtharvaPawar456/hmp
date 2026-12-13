@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar System | Hardware Project Guide | HandMadeProjects</title>
+  <meta name="description" content="Detects objects, aims servo gun, logs and predicts detection coordinates.">
+  <link rel="canonical" href="https://atharvapawar456.github.io/hmp/productinfo/hardware/19-radar-system/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:site_name" content="HandMadeProjects">
+  <meta property="og:title" content="Radar System | Hardware Project Guide | HandMadeProjects">
+  <meta property="og:description" content="Detects objects, aims servo gun, logs and predicts detection coordinates.">
+  <meta property="og:image" content="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_4.jpg">
+  <meta property="og:url" content="https://atharvapawar456.github.io/hmp/productinfo/hardware/19-radar-system/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../../assets/favicon.ico" sizes="any">
+  <link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../assets/logo-192.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81' } } } } };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="../../../" class="flex items-center gap-2 shrink-0">
+      <img src="../../../assets/logo-96.webp" width="36" height="36" alt="HandMadeProjects logo" class="h-9 w-9 rounded-full object-cover">
+      <span class="font-bold text-lg text-slate-900 tracking-tight">HandMade<span class="text-brand-600">Projects</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1 text-sm font-medium"><a href="../../../" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Home</a><a href="../../../productlist/" class="px-3 py-2 rounded-lg text-brand-700 bg-brand-50">Projects</a><a href="../../../workshops/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Workshops</a><a href="../../../allshops/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Shops</a><a href="../../../internship/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Internships</a><a href="../../../ourteam/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Team</a><a href="../../../gallery/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Gallery</a><a href="../../../aboutus/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">About</a><a href="../../../contactus/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Contact</a></nav>
+    <details class="lg:hidden relative">
+      <summary class="list-none cursor-pointer p-2 rounded-lg border border-slate-200" aria-label="Open menu">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </summary>
+      <nav class="absolute right-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg"><a href="../../../" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Home</a><a href="../../../productlist/" class="block py-2 text-sm font-medium text-brand-700 bg-brand-50 rounded px-2">Projects</a><a href="../../../workshops/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Workshops</a><a href="../../../allshops/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Shops</a><a href="../../../internship/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Internships</a><a href="../../../ourteam/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Team</a><a href="../../../gallery/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Gallery</a><a href="../../../aboutus/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">About</a><a href="../../../contactus/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Contact</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main" class="flex-1">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8"><nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-sm text-slate-500 mb-6"><a href="../../../" class="hover:text-brand-700">Home</a><span class="text-slate-300">/</span><a href="../../../productlist/" class="hover:text-brand-700">All projects</a><span class="text-slate-300">/</span><a href="../../../productinfo/hardware/" class="hover:text-brand-700">Hardware</a><span class="text-slate-300">/</span><span class="text-slate-700">Radar System</span></nav>
+<div class="grid lg:grid-cols-5 gap-8">
+  <div class="lg:col-span-3">
+    <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_4.jpg" alt="Radar System" class="w-full object-cover"></div>
+  </div>
+  <div class="lg:col-span-2">
+    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Hardware project</span>
+    <h1 class="mt-1 text-3xl font-extrabold text-slate-900 leading-tight">Radar System</h1>
+    <p class="mt-3 text-lg text-slate-600">Detects objects, aims servo gun, logs and predicts detection coordinates.</p>
+    <dl class="mt-6 rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm"><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Difficulty</dt><dd class="text-right font-medium text-slate-800">Intermediate</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Build time</dt><dd class="text-right font-medium text-slate-800">12-18 hrs</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">For</dt><dd class="text-right font-medium text-slate-800">College</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Level</dt><dd class="text-right font-medium text-slate-800">Diploma, Engineering (BE/BTech)</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Branches</dt><dd class="text-right font-medium text-slate-800">Electronics & Telecom (EXTC/ECE)</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Type</dt><dd class="text-right font-medium text-slate-800">Free guide</dd></div></dl>
+    <div class="mt-6 rounded-2xl bg-slate-900 text-white p-5">
+      <p class="font-semibold">Want this guide, source code or mentoring?</p>
+      <p class="text-sm text-slate-300 mt-1">Message us on WhatsApp — the project name is filled in for you.</p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%27m%20interested%20in%20the%20project%20guide%3A%20Radar%20System%20%28Hardware%2C%20ID%2019%29." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 text-white font-semibold px-5 py-2.5 hover:bg-emerald-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>WhatsApp</a>
+        <a href="tel:+918169239027" class="inline-flex items-center gap-2 rounded-full bg-white text-slate-900 font-semibold px-5 py-2.5 hover:bg-brand-50"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg>Call</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="mt-8 flex flex-wrap gap-2"><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">iot major hardware esp32 ultrasonic servo</span></div>
+<section class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 overflow-x-auto"><div class="py-8 text-gray-900 font-sans bg-white">
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1">Tech</h2>
+  <p class="mt-2 text-gray-800 text-lg">ThingsSpeak, Static Website, Mobile App, Servo soft gun</p>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Project Description</h2>
+  <p class="mt-2 text-gray-800 text-lg">
+    The Radar System is an advanced object detection and tracking solution designed to enhance security and surveillance capabilities.
+    Utilizing sophisticated radar technology, this system accurately detects objects within its sensing area and determines their precise locations.
+    Once an object is detected, the system dynamically points a servo gun towards the target, ensuring immediate response to potential threats.
+  </p>
+  <p class="mt-2 text-gray-800 text-lg">
+    A key feature of this Radar System is its ability to log data with time stamps, creating a comprehensive record of all detected objects and their movements.
+    This data is then uploaded to a secure server, where it can be accessed and analyzed in real-time.
+    By examining the object detection patterns and coordinates, the system is capable of predicting future object locations, enabling preemptive actions and improved situational awareness.
+  </p>
+  <p class="mt-2 text-gray-800 text-lg">
+    The system's robust design and accurate detection capabilities make it suitable for a wide range of applications, including military defense, perimeter security, and automated surveillance.
+    Its ability to provide real-time data logging and predictive analytics ensures a proactive approach to security, enhancing both efficiency and effectiveness.
+    With this Radar System, users can achieve a higher level of precision and reliability in object detection and response.
+  </p>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Objective</h2>
+  <p class="mt-2 text-gray-800 text-lg">
+    The objective of this project is to design and develop a cost-effective Radar System with Servo Gun Integration capable of detecting, tracking, and predicting the movement of objects within its sensing area. By leveraging ultrasonic/infrared radar sensors, servo motors, and IoT connectivity via ThingSpeak, the system ensures real-time object detection and accurate positioning of a servo-operated soft gun towards detected objects. The project also aims to maintain a detection log with timestamps, which is stored on a cloud server for analysis and future reference. Predictive analytics are applied to forecast potential object movement, enhancing proactive response measures. The ultimate goal is to deliver a reliable, automated surveillance solution that can be monitored via a static website and mobile app. This integration ensures enhanced security, operational efficiency, and adaptability for various applications including perimeter defense, military training, and smart security systems.
+  </p>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Abstract</h2>
+  <p class="mt-2 text-gray-800 text-lg">
+    The proposed Radar System is a real-time object detection and tracking solution designed to enhance modern surveillance. The system employs radar-based sensors for precise object detection and servo motors for automatic aiming of a soft gun towards targets. Detected object coordinates are logged with timestamps and uploaded to ThingSpeak for cloud storage and analysis. A static website and mobile app provide easy access to detection records and real-time monitoring. The system’s predictive capability analyzes detection trends to anticipate future movements, enabling preemptive threat response. Its design emphasizes low-cost implementation, portability, and integration with IoT platforms for remote accessibility. Applications range from military defense and perimeter security to academic research and robotics projects. By combining detection, response, data logging, and prediction, the system offers a robust, intelligent, and automated surveillance framework that improves efficiency, accuracy, and security in real-world environments.
+  </p>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Problem Statement</h2>
+  <p class="mt-2 text-gray-800 text-lg">
+    Current surveillance systems lack precise object detection, tracking, and predictive capabilities, limiting response efficiency.
+    An advanced radar system with servo aiming and predictive analytics is required for enhanced security and surveillance.
+  </p>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Applications</h2>
+  <ul class="list-disc pl-4 mt-2 space-y-1 text-gray-800 text-lg">
+    <li>Perimeter Security – Monitoring and alerting for restricted or sensitive zones.</li>
+    <li>Military Training – Automated target tracking and soft-gun firing for practice.</li>
+    <li>Smart Homes – Detecting intruders and alerting homeowners via mobile app.</li>
+    <li>Research & Education – Hands-on learning in IoT, automation, and robotics.</li>
+    <li>Wildlife Monitoring – Tracking movements in conservation areas non-intrusively.</li>
+  </ul>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Advantages</h2>
+  <ul class="list-disc pl-4 mt-2 space-y-1 text-gray-800 text-lg">
+    <li>Real-Time Tracking with accurate servo-based aiming.</li>
+    <li>Cloud Integration (ThingSpeak) for logging and predictive analytics.</li>
+    <li>Remote Accessibility via website and mobile app.</li>
+    <li>Cost-Effective Implementation using affordable sensors and microcontrollers.</li>
+    <li>Scalable Design adaptable to multiple use cases.</li>
+  </ul>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Limitations</h2>
+  <ul class="list-disc pl-4 mt-2 space-y-1 text-gray-800 text-lg">
+    <li>Limited Range due to sensor constraints (ultrasonic/IR).</li>
+    <li>Environmental Interference (rain, fog, and obstacles reduce accuracy).</li>
+    <li>Prediction Accuracy depends on historical data quality.</li>
+    <li>Servo Power Limitations for aiming heavy payloads.</li>
+    <li>Dependency on Internet for cloud logging and mobile access.</li>
+  </ul>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Future Scope</h2>
+  <ul class="list-disc pl-4 mt-2 space-y-1 text-gray-800 text-lg">
+    <li>AI Integration for advanced object recognition and classification.</li>
+    <li>Long-Range Radar Sensors for wider coverage.</li>
+    <li>Solar-Powered Operation for outdoor and remote use.</li>
+    <li>Integration with Drones for mobile surveillance.</li>
+    <li>Enhanced Data Analytics using machine learning for better prediction.</li>
+  </ul>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Conclusion</h2>
+  <p class="mt-2 text-gray-800 text-lg">
+    The Radar System with Servo Gun Integration provides a reliable, automated, and intelligent surveillance mechanism that addresses the limitations of conventional monitoring systems. By combining radar detection, servo-controlled aiming, and IoT-based data logging, it ensures real-time responsiveness and comprehensive historical tracking. Its predictive analytics enable proactive security measures, making it suitable for high-security areas, research, and educational purposes. Despite its limitations in range and environmental sensitivity, the system’s modular and scalable design offers strong potential for upgrades, such as AI-enhanced recognition and long-range capabilities. Accessible through both a static website and mobile app, the system empowers users with convenience and real-time awareness. With further improvements, this radar-based surveillance system can evolve into a cutting-edge solution for modern security and monitoring needs, bridging the gap between affordability and advanced automation.
+  </p>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Report Contents</h2>
+  <ol class="list-decimal pl-4 mt-2 space-y-1 text-gray-800 text-lg">
+    <li>Components List (BOM: Bill of Material)</li>
+    <li>Block Diagram</li>
+    <li>Flow Chart</li>
+    <li>Components : Name, Images, Details</li>
+    <li>Circuit Diagram</li>
+    <li>Problem Statement</li>
+    <li>Abstract</li>
+    <li>Introduction</li>
+    <li>Methodology</li>
+    <li>Challenges and Solutions</li>
+    <li>Performance Analysis</li>
+    <li>Advantages</li>
+    <li>Limitation</li>
+    <li>Application</li>
+    <li>Future Scope</li>
+    <li>Conclusion</li>
+    <li>Output Images</li>
+  </ol>
+
+  <h2 class="text-xl font-bold border-b border-gray-300 pb-1 mt-10">Project Deliverables</h2>
+  <ol class="list-decimal pl-4 mt-2 space-y-1 text-gray-800 text-lg">
+    <li>Project Hardware</li>
+    <li>Project Report</li>
+    <li>Project Simulation</li>
+  </ol>
+
+
+<h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Block Diagram</h2>
+<img src="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/blockdiagram/proj19RadarSystem.png" alt="proj19RadarSystem" class="mt-4 w-full max-w-3xl mx-auto">
+
+</div></section>
+<section class="mt-10"><h2 class="text-xl font-bold text-slate-900 mb-4">Gallery</h2><div class="grid grid-cols-2 md:grid-cols-3 gap-4"><a href="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_1.jpeg" target="_blank" rel="noopener" class="block rounded-xl overflow-hidden border border-slate-200 bg-white"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_1.jpeg" alt="Radar System" loading="lazy" class="w-full aspect-[4/3] object-cover"><span class="block px-3 py-2 text-xs text-slate-600"></span></a><a href="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_2.png" target="_blank" rel="noopener" class="block rounded-xl overflow-hidden border border-slate-200 bg-white"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_2.png" alt="Radar System" loading="lazy" class="w-full aspect-[4/3] object-cover"><span class="block px-3 py-2 text-xs text-slate-600"></span></a><a href="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_3.png" target="_blank" rel="noopener" class="block rounded-xl overflow-hidden border border-slate-200 bg-white"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_19_Radar_System/file_3.png" alt="Radar System" loading="lazy" class="w-full aspect-[4/3] object-cover"><span class="block px-3 py-2 text-xs text-slate-600"></span></a></div></section>
+
+<section class="mt-14"><div  class="flex items-end justify-between gap-4 mb-6 scroll-mt-24">
+  <div><h2 class="text-2xl font-bold text-slate-900">More Hardware projects</h2></div><a href="../../../productinfo/hardware/" class="text-sm font-semibold text-brand-600 hover:text-brand-700 shrink-0">View all →</a>
+</div><div class="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"><a href="../../../productinfo/hardware/20-smart-irrigation-system/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_20_Smart_Irrigation_System/file_2.jpg" alt="Smart Irrigation System" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Smart Irrigation System</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">Detects soil moisture, controls relay, uploads data, predicts dryness.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">12-18 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/hardware/21-smart-parking-system/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_21_Smart_Parking_System/file_1.png" alt="Smart Parking System" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Smart Parking System</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">Detects slots, displays availability, automates gate, enables booking/payment.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">25-35 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/hardware/22-smart-attendence-system/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_22_Smart_Attendence_System/file_5.jpg" alt="Smart Attendence System" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Smart Attendence System</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">Registers students/teachers, marks attendance, tracks timetable, holidays.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">15-25 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/hardware/23-transmission-line-fault-detection/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_23_Transmission_Line_Fault_Detection/file_1.png" alt="Transmission Line Fault Detection" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Transmission Line Fault Detection</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">Detects faults, alerts server, auto cut-off, monitors parameters.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">20-30 hrs</span></div>
+  </div>
+</a></div></section></div></main>
+<footer class="bg-slate-900 text-slate-300 pt-12 pb-24 md:pb-8 mt-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm">
+    <nav aria-label="Footer" class="grid grid-cols-2 lg:grid-cols-4 gap-8"><div><p class="text-white font-semibold mb-3">Projects</p><ul class="space-y-2"><li><a href="../../../college/" class="hover:text-white">College projects</a></li><li><a href="../../../school/" class="hover:text-white">School projects</a></li><li><a href="../../../productlist/" class="hover:text-white">All projects</a></li></ul></div><div><p class="text-white font-semibold mb-3">Workshops</p><ul class="space-y-2"><li><a href="../../../workshops/" class="hover:text-white">All workshops</a></li><li><a href="../../../gallery/" class="hover:text-white">Gallery</a></li></ul></div><div><p class="text-white font-semibold mb-3">Internships</p><ul class="space-y-2"><li><a href="../../../internship/" class="hover:text-white">Open internships</a></li><li><a href="../../../internship/#interns" class="hover:text-white">Our interns</a></li><li><a href="../../../ourteam/" class="hover:text-white">Our team</a></li></ul></div><div><p class="text-white font-semibold mb-3">Help</p><ul class="space-y-2"><li><a href="../../../allshops/" class="hover:text-white">Local shops</a></li><li><a href="../../../aboutus/" class="hover:text-white">About</a></li><li><a href="../../../contactus/" class="hover:text-white">Contact us</a></li><li><a href="../../../privacy-policy/" class="hover:text-white">Privacy policy</a></li><li><a href="../../../terms-of-service/" class="hover:text-white">Terms of service</a></li></ul></div></nav>
+    <div class="mt-10 grid gap-8 border-t border-slate-800 pt-8 md:grid-cols-2">
+      <div>
+        <p class="text-white font-bold text-lg">HandMadeProjects</p>
+        <p class="mt-2 text-slate-400">Engineering, IoT, AI &amp; maker projects for students.</p>
+        <p class="mt-3">Since 2022 · 212 project guides · 28 workshops</p>
+        <p class="mt-1 text-slate-400 text-xs">Office hours: Mon–Sat, 10 am – 7 pm IST · Reply: usually within a few hours</p>
+        <p class="mt-3 text-slate-500 text-xs">© 2022–2026. All rights reserved.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-3">Contact</p>
+        <p class="font-medium text-slate-200">Mr. Atharva Pawar (Founder)</p>
+        <p class="text-slate-400"><a href="tel:+918169239027" class="hover:text-white">+91 81692 39027</a> · <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a></p>
+        <p class="text-slate-400 mt-1"><a href="tel:+919320668111" class="hover:text-white">+91 93206 68111</a> · <a href="https://wa.me/919320668111?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a> <span class="text-xs">(alt)</span></p>
+        <p class="mt-2 font-medium text-slate-200">Mr. Sahil Baikar (Co-Founder)</p>
+        <p class="text-slate-400 text-xs">Master's in SoC Design</p>
+        <p class="mt-3 text-slate-400 text-xs"><a href="mailto:handmadeprojects2022@gmail.com" class="hover:text-white">handmadeprojects2022@gmail.com</a> · <a href="https://www.youtube.com/@handmadeprojects3143" target="_blank" rel="noopener" class="hover:text-white">YouTube</a> · <a href="https://www.instagram.com/handmadeprojects_2022/" target="_blank" rel="noopener" class="hover:text-white">Instagram</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="hidden md:flex fixed bottom-5 right-5 z-40 flex-col gap-2">
+  <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" title="WhatsApp +91 81692 39027" aria-label="WhatsApp +91 81692 39027" class="h-11 w-11 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-lg hover:bg-emerald-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg></a>
+  <a href="tel:+918169239027" title="Call +91 81692 39027" aria-label="Call +91 81692 39027" class="h-11 w-11 rounded-full bg-brand-600 text-white flex items-center justify-center shadow-lg hover:bg-brand-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg></a>
+</div>
+<nav aria-label="Quick actions" class="md:hidden fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur">
+  <div class="grid h-16 grid-cols-3 gap-2 px-3 py-2 text-sm font-semibold">
+    <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 rounded-xl bg-emerald-600 text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>WhatsApp</a>
+    <a href="tel:+918169239027" class="flex items-center justify-center gap-2 rounded-xl bg-brand-600 text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg>Call</a>
+    <a href="../../../productlist/" class="flex items-center justify-center rounded-xl border border-slate-200 text-slate-800">Browse</a>
+  </div>
+</nav>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar UPS with Automatic Changeover | Electrical Project Guide | HandMadeProjects</title>
+  <meta name="description" content="An uninterruptible power supply that charges from solar and switches to battery backup automatically when the grid fails.">
+  <link rel="canonical" href="https://atharvapawar456.github.io/hmp/productinfo/electrical/6-solar-ups-with-automatic-changeover/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:site_name" content="HandMadeProjects">
+  <meta property="og:title" content="Solar UPS with Automatic Changeover | Electrical Project Guide | HandMadeProjects">
+  <meta property="og:description" content="An uninterruptible power supply that charges from solar and switches to battery backup automatically when the grid fails.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/promoimg.png">
+  <meta property="og:url" content="https://atharvapawar456.github.io/hmp/productinfo/electrical/6-solar-ups-with-automatic-changeover/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../../assets/favicon.ico" sizes="any">
+  <link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../assets/logo-192.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81' } } } } };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="../../../" class="flex items-center gap-2 shrink-0">
+      <img src="../../../assets/logo-96.webp" width="36" height="36" alt="HandMadeProjects logo" class="h-9 w-9 rounded-full object-cover">
+      <span class="font-bold text-lg text-slate-900 tracking-tight">HandMade<span class="text-brand-600">Projects</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1 text-sm font-medium"><a href="../../../" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Home</a><a href="../../../productlist/" class="px-3 py-2 rounded-lg text-brand-700 bg-brand-50">Projects</a><a href="../../../workshops/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Workshops</a><a href="../../../allshops/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Shops</a><a href="../../../internship/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Internships</a><a href="../../../ourteam/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Team</a><a href="../../../gallery/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Gallery</a><a href="../../../aboutus/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">About</a><a href="../../../contactus/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Contact</a></nav>
+    <details class="lg:hidden relative">
+      <summary class="list-none cursor-pointer p-2 rounded-lg border border-slate-200" aria-label="Open menu">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </summary>
+      <nav class="absolute right-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg"><a href="../../../" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Home</a><a href="../../../productlist/" class="block py-2 text-sm font-medium text-brand-700 bg-brand-50 rounded px-2">Projects</a><a href="../../../workshops/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Workshops</a><a href="../../../allshops/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Shops</a><a href="../../../internship/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Internships</a><a href="../../../ourteam/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Team</a><a href="../../../gallery/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Gallery</a><a href="../../../aboutus/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">About</a><a href="../../../contactus/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Contact</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main" class="flex-1">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8"><nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-sm text-slate-500 mb-6"><a href="../../../" class="hover:text-brand-700">Home</a><span class="text-slate-300">/</span><a href="../../../productlist/" class="hover:text-brand-700">All projects</a><span class="text-slate-300">/</span><a href="../../../productinfo/electrical/" class="hover:text-brand-700">Electrical</a><span class="text-slate-300">/</span><span class="text-slate-700">Solar UPS with Automatic Changeover</span></nav>
+<div class="grid lg:grid-cols-5 gap-8">
+  <div class="lg:col-span-3">
+    <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white"><img src="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/promoimg.png" alt="Solar UPS with Automatic Changeover" class="w-full object-cover"></div>
+  </div>
+  <div class="lg:col-span-2">
+    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Electrical project</span>
+    <h1 class="mt-1 text-3xl font-extrabold text-slate-900 leading-tight">Solar UPS with Automatic Changeover</h1>
+    <p class="mt-3 text-lg text-slate-600">An uninterruptible power supply that charges from solar and switches to battery backup automatically when the grid fails.</p>
+    <dl class="mt-6 rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm"><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Difficulty</dt><dd class="text-right font-medium text-slate-800">Intermediate</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Build time</dt><dd class="text-right font-medium text-slate-800">20-30 hrs</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">For</dt><dd class="text-right font-medium text-slate-800">College</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Level</dt><dd class="text-right font-medium text-slate-800">Engineering (BE/BTech), Final-year / Major project</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Branches</dt><dd class="text-right font-medium text-slate-800">Electrical (EE/EEE)</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Type</dt><dd class="text-right font-medium text-slate-800">Free guide</dd></div></dl>
+    <div class="mt-6 rounded-2xl bg-slate-900 text-white p-5">
+      <p class="font-semibold">Want this guide, source code or mentoring?</p>
+      <p class="text-sm text-slate-300 mt-1">Message us on WhatsApp — the project name is filled in for you.</p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%27m%20interested%20in%20the%20project%20guide%3A%20Solar%20UPS%20with%20Automatic%20Changeover%20%28Electrical%2C%20ID%206%29." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 text-white font-semibold px-5 py-2.5 hover:bg-emerald-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>WhatsApp</a>
+        <a href="tel:+918169239027" class="inline-flex items-center gap-2 rounded-full bg-white text-slate-900 font-semibold px-5 py-2.5 hover:bg-brand-50"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg>Call</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="mt-8 flex flex-wrap gap-2"><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Solar UPS</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Inverter</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Battery Backup</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Changeover</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Renewable</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Charge Controller</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Microcontroller</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Power Management</span></div>
+<section class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 overflow-x-auto"><!-- hmp-full-project-details:v1 -->
+<div class="py-8 text-gray-800 dark:text-slate-100 font-sans bg-white dark:bg-transparent">
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1">Tech</h2>
+<p class="mt-2">Solar PV, Battery, Inverter, Relay Changeover, Microcontroller</p>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Abstract</h2>
+<p class="mt-2">This project builds a small UPS that prefers solar energy, uses the grid when solar is low, and falls back to a battery inverter during outages. A microcontroller monitors sources and performs the changeover with minimal interruption, teaching power-source management and battery protection.</p>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Keywords</h2>
+<p class="mt-2">Solar UPS, Inverter, Battery Backup, Changeover, Renewable, Charge Controller, Microcontroller, Power Management</p>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Project Description</h2>
+<p class="mt-2">The system includes a charge controller for the panel, a battery bank, an inverter to supply AC loads, and a relay-based transfer switch. Firmware reads source voltages and battery state, selects the best source, and avoids deep discharge with a low-voltage cutoff. Status LEDs or an LCD show the active source and battery level.</p>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Project Features</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Automatic source selection</li>
+    <li>Solar charging with protection</li>
+    <li>Battery low-voltage cutoff</li>
+    <li>Fast relay changeover</li>
+    <li>Status display</li>
+    <li>Overload protection</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Specifications</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li><span class="font-bold">Hardware components:</span> Solar Panel, Charge Controller, 12V Battery, Inverter, Relays, Arduino, Voltage Sensors, LCD, Fuses</li>
+    <li><span class="font-bold">Software components:</span> Arduino IDE, Simple State-Machine Firmware</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Report Contents</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Components List (BOM: Bill of Material)</li>
+    <li>Block Diagram</li>
+    <li>Flow Chart</li>
+    <li>Components: Name, Images, Details</li>
+    <li>Circuit Diagram</li>
+    <li>Problem Statement</li>
+    <li>Abstract</li>
+    <li>Introduction</li>
+    <li>Methodology</li>
+    <li>Challenges and Solutions</li>
+    <li>Performance Analysis</li>
+    <li>Advantages</li>
+    <li>Limitation</li>
+    <li>Application</li>
+    <li>Future Scope</li>
+    <li>Conclusion</li>
+    <li>Output Images</li>
+    <li>Project Deliverables</li>
+    <li>Project Hardware</li>
+    <li>Project Report</li>
+    <li>Project Simulation</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Applications</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Home backup power</li>
+    <li>Small shops</li>
+    <li>Remote telecom nodes</li>
+    <li>Emergency lighting</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Advantages</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Reduces grid use</li>
+    <li>Backup during outages</li>
+    <li>Teaches power management</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Limitations</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Relay switching causes brief interruption</li>
+    <li>Limited battery capacity</li>
+    <li>Inverter efficiency losses</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Future Scope</h2>
+<ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Solid-state static transfer switch</li>
+    <li>Smart scheduling with IoT</li>
+    <li>Lithium battery with BMS</li>
+    <li>Grid-tie export</li>
+  </ul>
+
+<h2 class="text-lg font-bold border-b border-gray-300 dark:border-slate-600 pb-1 mt-6">Conclusion</h2>
+<p class="mt-2">The Solar UPS with Automatic Changeover project shows how core electrical engineering principles can be turned into a working, testable prototype. Building and measuring it gives hands-on experience with design calculations, safe wiring practice, sensing, control and performance validation, and it provides a solid base for further extension.</p>
+
+</div>
+</section>
+
+
+<section class="mt-14"><div  class="flex items-end justify-between gap-4 mb-6 scroll-mt-24">
+  <div><h2 class="text-2xl font-bold text-slate-900">More Electrical projects</h2></div><a href="../../../productinfo/electrical/" class="text-sm font-semibold text-brand-600 hover:text-brand-700 shrink-0">View all →</a>
+</div><div class="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"><a href="../../../productinfo/electrical/7-solar-water-pumping-system/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/promoimg.png" alt="Solar Water Pumping System" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Electrical</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Solar Water Pumping System</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">A PV-powered motor pump for irrigation with controller and simulation-backed design.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">25-35 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/electrical/8-hybrid-wind-solar-power-generator/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/promoimg.png" alt="Hybrid Wind-Solar Power Generator" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Electrical</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Hybrid Wind-Solar Power Generator</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">A hybrid renewable source that combines wind and solar to give a steadier supply for small loads.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">25-35 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/electrical/9-microgrid-energy-manager-islanded-grid-connected/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/promoimg.png" alt="Microgrid Energy Manager (Islanded / Grid-Connected)" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Electrical</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Microgrid Energy Manager (Islanded / Grid-Connected)</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">A controller that switches a microgrid between islanded and grid-connected modes while balancing loads.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Advanced</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">40-60 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/electrical/10-sine-wave-inverter-with-pic-and-sg3524/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://raw.githubusercontent.com/AtharvaPawar456/HandMadeProjects/refs/heads/main/siteimages/promoimg.png" alt="Sine Wave Inverter with PIC and SG3524" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Electrical</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Sine Wave Inverter with PIC and SG3524</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">A pure sine wave inverter built around SG3524 PWM and a PIC microcontroller.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Advanced</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">30-40 hrs</span></div>
+  </div>
+</a></div></section></div></main>
+<footer class="bg-slate-900 text-slate-300 pt-12 pb-24 md:pb-8 mt-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm">
+    <nav aria-label="Footer" class="grid grid-cols-2 lg:grid-cols-4 gap-8"><div><p class="text-white font-semibold mb-3">Projects</p><ul class="space-y-2"><li><a href="../../../college/" class="hover:text-white">College projects</a></li><li><a href="../../../school/" class="hover:text-white">School projects</a></li><li><a href="../../../productlist/" class="hover:text-white">All projects</a></li></ul></div><div><p class="text-white font-semibold mb-3">Workshops</p><ul class="space-y-2"><li><a href="../../../workshops/" class="hover:text-white">All workshops</a></li><li><a href="../../../gallery/" class="hover:text-white">Gallery</a></li></ul></div><div><p class="text-white font-semibold mb-3">Internships</p><ul class="space-y-2"><li><a href="../../../internship/" class="hover:text-white">Open internships</a></li><li><a href="../../../internship/#interns" class="hover:text-white">Our interns</a></li><li><a href="../../../ourteam/" class="hover:text-white">Our team</a></li></ul></div><div><p class="text-white font-semibold mb-3">Help</p><ul class="space-y-2"><li><a href="../../../allshops/" class="hover:text-white">Local shops</a></li><li><a href="../../../aboutus/" class="hover:text-white">About</a></li><li><a href="../../../contactus/" class="hover:text-white">Contact us</a></li><li><a href="../../../privacy-policy/" class="hover:text-white">Privacy policy</a></li><li><a href="../../../terms-of-service/" class="hover:text-white">Terms of service</a></li></ul></div></nav>
+    <div class="mt-10 grid gap-8 border-t border-slate-800 pt-8 md:grid-cols-2">
+      <div>
+        <p class="text-white font-bold text-lg">HandMadeProjects</p>
+        <p class="mt-2 text-slate-400">Engineering, IoT, AI &amp; maker projects for students.</p>
+        <p class="mt-3">Since 2022 · 212 project guides · 28 workshops</p>
+        <p class="mt-1 text-slate-400 text-xs">Office hours: Mon–Sat, 10 am – 7 pm IST · Reply: usually within a few hours</p>
+        <p class="mt-3 text-slate-500 text-xs">© 2022–2026. All rights reserved.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-3">Contact</p>
+        <p class="font-medium text-slate-200">Mr. Atharva Pawar (Founder)</p>
+        <p class="text-slate-400"><a href="tel:+918169239027" class="hover:text-white">+91 81692 39027</a> · <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a></p>
+        <p class="text-slate-400 mt-1"><a href="tel:+919320668111" class="hover:text-white">+91 93206 68111</a> · <a href="https://wa.me/919320668111?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a> <span class="text-xs">(alt)</span></p>
+        <p class="mt-2 font-medium text-slate-200">Mr. Sahil Baikar (Co-Founder)</p>
+        <p class="text-slate-400 text-xs">Master's in SoC Design</p>
+        <p class="mt-3 text-slate-400 text-xs"><a href="mailto:handmadeprojects2022@gmail.com" class="hover:text-white">handmadeprojects2022@gmail.com</a> · <a href="https://www.youtube.com/@handmadeprojects3143" target="_blank" rel="noopener" class="hover:text-white">YouTube</a> · <a href="https://www.instagram.com/handmadeprojects_2022/" target="_blank" rel="noopener" class="hover:text-white">Instagram</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="hidden md:flex fixed bottom-5 right-5 z-40 flex-col gap-2">
+  <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" title="WhatsApp +91 81692 39027" aria-label="WhatsApp +91 81692 39027" class="h-11 w-11 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-lg hover:bg-emerald-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg></a>
+  <a href="tel:+918169239027" title="Call +91 81692 39027" aria-label="Call +91 81692 39027" class="h-11 w-11 rounded-full bg-brand-600 text-white flex items-center justify-center shadow-lg hover:bg-brand-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg></a>
+</div>
+<nav aria-label="Quick actions" class="md:hidden fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur">
+  <div class="grid h-16 grid-cols-3 gap-2 px-3 py-2 text-sm font-semibold">
+    <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 rounded-xl bg-emerald-600 text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>WhatsApp</a>
+    <a href="tel:+918169239027" class="flex items-center justify-center gap-2 rounded-xl bg-brand-600 text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg>Call</a>
+    <a href="../../../productlist/" class="flex items-center justify-center rounded-xl border border-slate-200 text-slate-800">Browse</a>
+  </div>
+</nav>
+</body>
+</html>

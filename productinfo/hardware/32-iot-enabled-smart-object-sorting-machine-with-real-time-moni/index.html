@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT-Enabled Smart Object Sorting Machine with Real-Time Monitoring | Hardware Project Guide | HandMadeProjects</title>
+  <meta name="description" content="An IoT-powered smart sorting machine that classifies objects by color and magnetic properties while logging real-time data for remote monitoring and analytics.">
+  <link rel="canonical" href="https://atharvapawar456.github.io/hmp/productinfo/hardware/32-iot-enabled-smart-object-sorting-machine-with-real-time-moni/">
+  <meta name="theme-color" content="#4f46e5">
+  <meta property="og:site_name" content="HandMadeProjects">
+  <meta property="og:title" content="IoT-Enabled Smart Object Sorting Machine with Real-Time Monitoring | Hardware Project Guide | HandMadeProjects">
+  <meta property="og:description" content="An IoT-powered smart sorting machine that classifies objects by color and magnetic properties while logging real-time data for remote monitoring and analytics.">
+  <meta property="og:image" content="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_32_Iot_Enabled_Smart_Object_Sorting_Machine_With_Real_Time_Monitoring/file_1.webp">
+  <meta property="og:url" content="https://atharvapawar456.github.io/hmp/productinfo/hardware/32-iot-enabled-smart-object-sorting-machine-with-real-time-moni/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../../assets/favicon.ico" sizes="any">
+  <link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../../assets/logo-192.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81' } } } } };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="../../../" class="flex items-center gap-2 shrink-0">
+      <img src="../../../assets/logo-96.webp" width="36" height="36" alt="HandMadeProjects logo" class="h-9 w-9 rounded-full object-cover">
+      <span class="font-bold text-lg text-slate-900 tracking-tight">HandMade<span class="text-brand-600">Projects</span></span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-1 text-sm font-medium"><a href="../../../" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Home</a><a href="../../../productlist/" class="px-3 py-2 rounded-lg text-brand-700 bg-brand-50">Projects</a><a href="../../../workshops/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Workshops</a><a href="../../../allshops/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Shops</a><a href="../../../internship/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Internships</a><a href="../../../ourteam/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Team</a><a href="../../../gallery/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Gallery</a><a href="../../../aboutus/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">About</a><a href="../../../contactus/" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100">Contact</a></nav>
+    <details class="lg:hidden relative">
+      <summary class="list-none cursor-pointer p-2 rounded-lg border border-slate-200" aria-label="Open menu">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </summary>
+      <nav class="absolute right-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg"><a href="../../../" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Home</a><a href="../../../productlist/" class="block py-2 text-sm font-medium text-brand-700 bg-brand-50 rounded px-2">Projects</a><a href="../../../workshops/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Workshops</a><a href="../../../allshops/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Shops</a><a href="../../../internship/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Internships</a><a href="../../../ourteam/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Team</a><a href="../../../gallery/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Gallery</a><a href="../../../aboutus/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">About</a><a href="../../../contactus/" class="block py-2 text-sm font-medium text-slate-600 hover:text-brand-700 hover:bg-slate-100 rounded px-2">Contact</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main" class="flex-1">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8"><nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-sm text-slate-500 mb-6"><a href="../../../" class="hover:text-brand-700">Home</a><span class="text-slate-300">/</span><a href="../../../productlist/" class="hover:text-brand-700">All projects</a><span class="text-slate-300">/</span><a href="../../../productinfo/hardware/" class="hover:text-brand-700">Hardware</a><span class="text-slate-300">/</span><span class="text-slate-700">IoT-Enabled Smart Object Sorting Machine with Real-Time Monitoring</span></nav>
+<div class="grid lg:grid-cols-5 gap-8">
+  <div class="lg:col-span-3">
+    <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_32_Iot_Enabled_Smart_Object_Sorting_Machine_With_Real_Time_Monitoring/file_1.webp" alt="IoT-Enabled Smart Object Sorting Machine with Real-Time Monitoring" class="w-full object-cover"></div>
+  </div>
+  <div class="lg:col-span-2">
+    <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Hardware project</span>
+    <h1 class="mt-1 text-3xl font-extrabold text-slate-900 leading-tight">IoT-Enabled Smart Object Sorting Machine with Real-Time Monitoring</h1>
+    <p class="mt-3 text-lg text-slate-600">An IoT-powered smart sorting machine that classifies objects by color and magnetic properties while logging real-time data for remote monitoring and analytics.</p>
+    <dl class="mt-6 rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm"><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Difficulty</dt><dd class="text-right font-medium text-slate-800">Intermediate</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Build time</dt><dd class="text-right font-medium text-slate-800">25-35 hrs</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">For</dt><dd class="text-right font-medium text-slate-800">College</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Level</dt><dd class="text-right font-medium text-slate-800">Engineering (BE/BTech), Final-year / Major project</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Branches</dt><dd class="text-right font-medium text-slate-800">Electronics & Telecom (EXTC/ECE), Mechanical, Instrumentation</dd></div><div class="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0"><dt class="text-slate-500">Type</dt><dd class="text-right font-medium text-slate-800">Free guide</dd></div></dl>
+    <div class="mt-6 rounded-2xl bg-slate-900 text-white p-5">
+      <p class="font-semibold">Want this guide, source code or mentoring?</p>
+      <p class="text-sm text-slate-300 mt-1">Message us on WhatsApp — the project name is filled in for you.</p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%27m%20interested%20in%20the%20project%20guide%3A%20IoT-Enabled%20Smart%20Object%20Sorting%20Machine%20with%20Real-Time%20Monitoring%20%28Hardware%2C%20ID%2032%29." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 text-white font-semibold px-5 py-2.5 hover:bg-emerald-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>WhatsApp</a>
+        <a href="tel:+918169239027" class="inline-flex items-center gap-2 rounded-full bg-white text-slate-900 font-semibold px-5 py-2.5 hover:bg-brand-50"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg>Call</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="mt-8 flex flex-wrap gap-2"><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">IoT</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">ESP32</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">ThingSpeak</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Smart Sorting</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Color Sensor</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Magnetic Detection</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Conveyor Belt</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Servo Motor</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Data Logging</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Remote Monitoring</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">Industrial Automation</span></div>
+<section class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 overflow-x-auto"><div class="py-8 text-gray-800">
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1">Objective</h2>
+  <p class="mt-2">The objective of this project is to design and develop a smart, automated object sorting system that categorizes items based on their color and magnetic properties using advanced sensing technology. The system integrates IoT connectivity to log real-time sorting data onto a cloud platform like ThingSpeak, enabling remote monitoring and analysis through a custom mobile application. This project aims to reduce human effort, minimize sorting errors, and increase efficiency in industries dealing with mixed objects such as recycling plants, manufacturing units, and warehouses. Additionally, the collected data helps in understanding sorting trends and operational efficiency, providing actionable insights to the user from any location via a user-friendly dashboard.</p>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">One-Liner Description</h2>
+  <p class="mt-2">An IoT-powered smart sorting machine that classifies objects by color and magnetic properties while logging real-time data for remote monitoring and analytics.</p>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Abstract</h2>
+  <p class="mt-2">The IoT-Enabled Smart Object Sorting Machine is designed to automate the sorting of objects based on color and magnetic characteristics. Using a microcontroller (ESP32) as the brain, the system integrates a color sensor, a Hall-effect sensor, a servo motor for gate control, and a motor driver for conveyor belt operations. Sorted data is logged into the ThingSpeak cloud platform, where it is visualized and analyzed. The owner can access live sorting data, reports, and analytics through a custom mobile application. Notifications such as buzzer alerts and LED indicators enhance real-time feedback during operation. This system reduces manual labor, improves sorting accuracy, and enhances productivity in industries where sorting is crucial. Its integration with IoT provides valuable data for decision-making and remote supervision, making it a cost-effective and modern solution for automated object classification.</p>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Information</h2>
+  <p class="mt-2">This project uses an ESP32 microcontroller as the central unit, connected to a color sensor (TCS3200) for detecting object color and a Hall-effect sensor for identifying magnetic materials. The objects are transported on a DC motor-driven conveyor belt controlled via an L298N motor driver. Based on classification, servo motors operate sorting gates that direct items into respective bins. A 0.96" OLED display provides on-device feedback, while LED indicators and a buzzer give real-time operation status. The ESP32 uploads data to the ThingSpeak cloud, where parameters such as counts of different object categories are stored and visualized. The custom mobile app allows owners to monitor data, receive notifications, and analyze sorting trends from anywhere. This makes the system highly adaptable for industries like recycling, waste management, and manufacturing.</p>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Key Features</h2>
+  <ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>IoT-enabled data logging with ThingSpeak cloud integration</li>
+    <li>Dual sorting mechanism: Color-based and magnetic detection</li>
+    <li>Real-time monitoring via custom mobile app</li>
+    <li>OLED display for local operation feedback</li>
+    <li>Servo-controlled gates for accurate object separation</li>
+    <li>Buzzer and LED alerts for system status notifications</li>
+    <li>Motor-driven conveyor belt for continuous operation</li>
+    <li>Data visualization dashboards for analytics</li>
+    <li>Remote accessibility via smartphone/laptop</li>
+    <li>Low-cost, modular, and scalable design</li>
+  </ul>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Keywords</h2>
+  <p class="mt-2">IoT, ESP32, ThingSpeak, Smart Sorting, Color Sensor, Magnetic Detection, Conveyor Belt, Servo Motor, Data Logging, Remote Monitoring, Industrial Automation</p>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Applications</h2>
+  <ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Recycling plants for sorting plastics, metals, and colored materials</li>
+    <li>Manufacturing industries for classifying raw materials</li>
+    <li>E-waste management to separate metallic and non-metallic components</li>
+    <li>Logistics and warehouses for automatic sorting of packaged goods</li>
+    <li>Educational projects for IoT, automation, and robotics research</li>
+  </ul>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Advantages</h2>
+  <ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Reduces human labor and sorting time</li>
+    <li>Provides accurate classification with dual-sensor technology</li>
+    <li>Cloud connectivity allows remote monitoring and analysis</li>
+    <li>Cost-effective compared to manual or high-end industrial machines</li>
+    <li>Scalable design adaptable for different industries</li>
+  </ul>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Limitations</h2>
+  <ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Limited speed for handling very high object throughput</li>
+    <li>Accuracy depends on sensor calibration and lighting conditions</li>
+    <li>Requires stable internet connectivity for IoT features</li>
+    <li>Limited bin capacity requiring periodic human intervention</li>
+    <li>Not suitable for sorting very large or irregularly shaped objects</li>
+  </ul>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Future Scope</h2>
+  <ul class="list-disc pl-6 mt-2 space-y-1">
+    <li>Integration of AI/ML algorithms for advanced object classification</li>
+    <li>Adding weight sensors for multi-parameter sorting</li>
+    <li>Expanding to multi-color and shape detection</li>
+    <li>Implementation of solar power for energy efficiency</li>
+    <li>Linking with predictive analytics to optimize operational efficiency</li>
+  </ul>
+
+  <h2 class="text-lg font-bold border-b border-gray-300 pb-1 mt-6">Conclusion</h2>
+  <p class="mt-2">The IoT-Enabled Smart Object Sorting Machine is an innovative solution designed to bring automation, accuracy, and intelligence into the sorting process. By utilizing a combination of color sensors, Hall-effect sensors, servo motors, and IoT connectivity, the system ensures efficient classification of objects while providing real-time monitoring and data analytics through the ThingSpeak platform and a custom mobile app. While it currently sorts based on color and magnetic properties, its design is modular, enabling easy upgrades for future features such as weight and shape detection. This project not only reduces manual labor but also offers valuable insights into sorting trends, making it highly suitable for industries ranging from recycling to manufacturing. With continuous improvements and scalability, the system can play a significant role in advancing smart automation in industrial and environmental applications.</p>
+</div></section>
+
+
+<section class="mt-14"><div  class="flex items-end justify-between gap-4 mb-6 scroll-mt-24">
+  <div><h2 class="text-2xl font-bold text-slate-900">More Hardware projects</h2></div><a href="../../../productinfo/hardware/" class="text-sm font-semibold text-brand-600 hover:text-brand-700 shrink-0">View all →</a>
+</div><div class="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"><a href="../../../productinfo/hardware/33-ibin-iot-based-smart-waste-sorting-and-monitoring-system/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_33_Ibin_Iot_Based_Smart_Waste_Sorting_And_Monitoring_System/file_2.jpg" alt="iBin: IoT-Based Smart Waste Sorting and Monitoring System" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">iBin: IoT-Based Smart Waste Sorting and Monitoring System</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">An IoT-powered smart dustbin that automatically sorts waste into wet and dry categories, logs data to the cloud, provides threshold alerts, and allows real-time monitoring via a custom mobile application.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">15-25 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/hardware/34-smart-biometric-door-access-system-with-iot-integration/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_34_Smart_Biometric_Door_Access_System_With_Iot_Integration/file_2.jpg" alt="Smart Biometric Door Access System with IoT Integration" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Smart Biometric Door Access System with IoT Integration</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">An IoT-enabled biometric smart door system with fingerprint recognition, mobile app control, real-time alerts, and cloud-based data logging for enhanced security and remote monitoring.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">15-20 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/hardware/35-smart-iot-based-door-access-and-monitoring-system/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_35_Smart_Iot_Based_Door_Access_And_Monitoring_System/file_2.jpg" alt="Smart IoT-Based Door Access and Monitoring System" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Smart IoT-Based Door Access and Monitoring System</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">An advanced IoT-powered smart door locking system that uses RFID, mobile app control, and real-time cloud monitoring to ensure secure, convenient, and trackable home or office access.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">15-20 hrs</span></div>
+  </div>
+</a><a href="../../../productinfo/hardware/36-smart-iot-enabled-bluetooth-car-with-remote-monitoring/" class="group flex flex-col rounded-2xl border border-slate-200 bg-white overflow-hidden hover:border-brand-300 hover:shadow-md transition">
+  <div class="aspect-[4/3] bg-slate-100 overflow-hidden"><img src="https://cdn.jsdelivr.net/gh/AtharvaPawar456/hmp_assets@main/assets/project_data/hardware/_36_Smart_Iot_Enabled_Bluetooth_Car_With_Remote_Monitoring/file_3.jpg" alt="Smart IoT-Enabled Bluetooth Car with Remote Monitoring" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition"></div>
+  <div class="p-4 flex flex-col flex-1">
+    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-600">Hardware</span>
+    <h3 class="font-semibold text-slate-900 mt-1 leading-snug">Smart IoT-Enabled Bluetooth Car with Remote Monitoring</h3>
+    <p class="text-sm text-slate-500 mt-1 line-clamp-2">A DIY Bluetooth-controlled smart car integrated with IoT cloud monitoring, sensors, and safety features, operable via a custom mobile app for enhanced user experience and real-time insights.</p>
+    <div class="mt-auto pt-3 flex flex-wrap gap-1.5"><span class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 border border-brand-100 px-2.5 py-0.5 text-xs font-medium">Intermediate</span><span class="inline-flex items-center rounded-full bg-slate-50 text-slate-700 border border-slate-100 px-2.5 py-0.5 text-xs font-medium">15-20 hrs</span></div>
+  </div>
+</a></div></section></div></main>
+<footer class="bg-slate-900 text-slate-300 pt-12 pb-24 md:pb-8 mt-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm">
+    <nav aria-label="Footer" class="grid grid-cols-2 lg:grid-cols-4 gap-8"><div><p class="text-white font-semibold mb-3">Projects</p><ul class="space-y-2"><li><a href="../../../college/" class="hover:text-white">College projects</a></li><li><a href="../../../school/" class="hover:text-white">School projects</a></li><li><a href="../../../productlist/" class="hover:text-white">All projects</a></li></ul></div><div><p class="text-white font-semibold mb-3">Workshops</p><ul class="space-y-2"><li><a href="../../../workshops/" class="hover:text-white">All workshops</a></li><li><a href="../../../gallery/" class="hover:text-white">Gallery</a></li></ul></div><div><p class="text-white font-semibold mb-3">Internships</p><ul class="space-y-2"><li><a href="../../../internship/" class="hover:text-white">Open internships</a></li><li><a href="../../../internship/#interns" class="hover:text-white">Our interns</a></li><li><a href="../../../ourteam/" class="hover:text-white">Our team</a></li></ul></div><div><p class="text-white font-semibold mb-3">Help</p><ul class="space-y-2"><li><a href="../../../allshops/" class="hover:text-white">Local shops</a></li><li><a href="../../../aboutus/" class="hover:text-white">About</a></li><li><a href="../../../contactus/" class="hover:text-white">Contact us</a></li><li><a href="../../../privacy-policy/" class="hover:text-white">Privacy policy</a></li><li><a href="../../../terms-of-service/" class="hover:text-white">Terms of service</a></li></ul></div></nav>
+    <div class="mt-10 grid gap-8 border-t border-slate-800 pt-8 md:grid-cols-2">
+      <div>
+        <p class="text-white font-bold text-lg">HandMadeProjects</p>
+        <p class="mt-2 text-slate-400">Engineering, IoT, AI &amp; maker projects for students.</p>
+        <p class="mt-3">Since 2022 · 212 project guides · 28 workshops</p>
+        <p class="mt-1 text-slate-400 text-xs">Office hours: Mon–Sat, 10 am – 7 pm IST · Reply: usually within a few hours</p>
+        <p class="mt-3 text-slate-500 text-xs">© 2022–2026. All rights reserved.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold mb-3">Contact</p>
+        <p class="font-medium text-slate-200">Mr. Atharva Pawar (Founder)</p>
+        <p class="text-slate-400"><a href="tel:+918169239027" class="hover:text-white">+91 81692 39027</a> · <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a></p>
+        <p class="text-slate-400 mt-1"><a href="tel:+919320668111" class="hover:text-white">+91 93206 68111</a> · <a href="https://wa.me/919320668111?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="hover:text-white">WhatsApp</a> <span class="text-xs">(alt)</span></p>
+        <p class="mt-2 font-medium text-slate-200">Mr. Sahil Baikar (Co-Founder)</p>
+        <p class="text-slate-400 text-xs">Master's in SoC Design</p>
+        <p class="mt-3 text-slate-400 text-xs"><a href="mailto:handmadeprojects2022@gmail.com" class="hover:text-white">handmadeprojects2022@gmail.com</a> · <a href="https://www.youtube.com/@handmadeprojects3143" target="_blank" rel="noopener" class="hover:text-white">YouTube</a> · <a href="https://www.instagram.com/handmadeprojects_2022/" target="_blank" rel="noopener" class="hover:text-white">Instagram</a></p>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="hidden md:flex fixed bottom-5 right-5 z-40 flex-col gap-2">
+  <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" title="WhatsApp +91 81692 39027" aria-label="WhatsApp +91 81692 39027" class="h-11 w-11 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-lg hover:bg-emerald-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg></a>
+  <a href="tel:+918169239027" title="Call +91 81692 39027" aria-label="Call +91 81692 39027" class="h-11 w-11 rounded-full bg-brand-600 text-white flex items-center justify-center shadow-lg hover:bg-brand-700"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg></a>
+</div>
+<nav aria-label="Quick actions" class="md:hidden fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur">
+  <div class="grid h-16 grid-cols-3 gap-2 px-3 py-2 text-sm font-semibold">
+    <a href="https://wa.me/918169239027?text=Hi%20HandMadeProjects%2C%20I%20have%20a%20query." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 rounded-xl bg-emerald-600 text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm0-21.6A11.8 11.8 0 0 0 1.9 17.9L.2 24l6.3-1.6A11.8 11.8 0 1 0 12 .2z"/></svg>WhatsApp</a>
+    <a href="tel:+918169239027" class="flex items-center justify-center gap-2 rounded-xl bg-brand-600 text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h3.3a1 1 0 0 1 .9.7l1.5 4.5a1 1 0 0 1-.5 1.2l-2.3 1.1a11 11 0 0 0 5.5 5.5l1.1-2.3a1 1 0 0 1 1.2-.5l4.5 1.5a1 1 0 0 1 .7.9V19a2 2 0 0 1-2 2h-1C9.7 21 3 14.3 3 6V5z"/></svg>Call</a>
+    <a href="../../../productlist/" class="flex items-center justify-center rounded-xl border border-slate-200 text-slate-800">Browse</a>
+  </div>
+</nav>
+</body>
+</html>
