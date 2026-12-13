@@ -4,28 +4,28 @@ A lightweight static copy of the HandMadeProjects site, hosted on GitHub Pages w
 
 **Live URL:** https://atharvapawar456.github.io/hmp/
 
-- Plain HTML pages styled with Tailwind CSS from its CDN. No other JavaScript, and no build tools to install.
+- Plain HTML pages styled with Tailwind CSS from its CDN. No other JavaScript, and no Python or build scripts in this repo.
 - `index.html` is the entry page.
-- Images load from the existing `hmp_assets` repo through jsDelivr. Only the logo, favicon and workshop thumbnails are in [assets/](assets/).
+- Lists and cards use small local WebP thumbnails in [assets/thumbs/](assets/thumbs/) (about 20–40 KB each) so pages stay light on mobile data. Tapping a photo opens the full-size original from the `hmp_assets` repo.
 - Forms are replaced by WhatsApp, Call and email buttons.
 
 ## What's included
 
-Home, all projects (212 guides with a page each), project pages per category, College and School hubs, workshops (list and one page each), the shops directory (list and one page each), internships (openings and intern profiles), team, gallery, about, contact, privacy policy, terms of service, and a 404 page.
+Home; Projects (7 category cards, each opening that category's list, with a page per guide, 212 in total); College hub (branch cards) and School hub (class cards), each opening its own list; workshops (list and one page each), the shops directory (list and one page each), internships (openings and intern profiles), team (person cards, each opening a profile page), gallery, about, contact, privacy policy, terms of service, and a 404 page.
 
 Not included, because they need a server: login, admin and the add/edit pages, search, shortlist/compare, enquiry forms.
 
 ## Updating the content
 
-Every page is generated from the Django app's database by [tools/build_site.py](tools/build_site.py), which uses only the Python standard library:
+The HTML here is generated from the Django app's database by a generator kept **outside** this repo, in `C:\Users\Atharva Pawar\Documents\GitHub\hmp-tools\build_site.py`. It needs Python 3 and Pillow:
 
 ```
-python tools/build_site.py --src "C:/Users/<you>/Documents/GitHub/mydjtest"
+python build_site.py --src "C:/Users/Atharva Pawar/Documents/GitHub/mydjtest" --out "C:/Users/Atharva Pawar/Documents/GitHub/hmp"
 ```
 
-`--src` is the root of the Django codebase, which must contain `db.sqlite3`. The script deletes and rebuilds only the folders and files it generates (listed at the top of the script), so `README.md`, `CLAUDE.md`, `aispace/` and `tools/` are never touched. Commit and push the result to publish it.
+It deletes and rebuilds only the folders and files it generates, so `README.md`, `CLAUDE.md` and `aispace/` are never touched. Downloaded originals are cached in `hmp-tools/.cache/`, so rebuilds are fast. Commit and push the result to publish it.
 
-Don't edit the generated HTML by hand, because the next build overwrites it. Change the script or the data instead.
+Don't edit the generated HTML by hand, because the next build overwrites it.
 
 ## Publishing on GitHub Pages
 
@@ -33,7 +33,7 @@ Don't edit the generated HTML by hand, because the next build overwrites it. Cha
 2. In the repo, open **Settings → Pages**, set **Source** to *Deploy from a branch*, then choose branch `main` and folder `/ (root)`.
 3. The site appears at https://atharvapawar456.github.io/hmp/ within a minute or two.
 
-All internal links are relative, so the site works under the `/hmp/` sub-path. The exception is `404.html`, which uses `/hmp/` links because GitHub Pages can serve it from any depth. If the repo or a custom domain changes, update `SITE_URL` and `BASE_PATH` at the top of the script and rebuild.
+All internal links are relative, so the site works under the `/hmp/` sub-path. The exception is `404.html`, which uses `/hmp/` links because GitHub Pages can serve it from any depth. If the repo or a custom domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
 
 ## Previewing locally
 
