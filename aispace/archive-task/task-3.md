@@ -51,8 +51,8 @@ All page changes go through the generator (`hmp-tools/build_site.py`, outside th
 - [x] **11. Rebuild and verify.** Link check (0 broken); no page, link or sitemap entry mentions a mechanical-category project; `/productinfo/mechanical/` is gone; section counts match the YAML rules; overflow check of the new pages at 320/375/768px; screenshots of the Projects page and one section page.
 - [x] **12. Update docs.** README and CLAUDE.md get a short "how to edit `data/catalog.yaml`" note.
 - [x] **12a. Hide two projects (user request, 2026-12-26).** Add hardware #16 *EBike Speed Controller System* and #37 *Guardian Briefcase* to `hidden_projects` in `data/catalog.yaml`, rebuild, and verify they're gone from all pages and the sitemap.
-- [ ] **13. Commit, push and check live** (you asked last time to commit and push. I'll confirm again before pushing this task). Pull the CNAME commit first, push, wait for the Pages deploy, then check http://tech.handmadeprojects.in/ (and https if the certificate is ready).
-- [ ] **14. Close task.** Move this file to `aispace/archive-task/` and update `task-index.md`.
+- [x] **13. Commit, push and check live** (you asked last time to commit and push. I'll confirm again before pushing this task). Pull the CNAME commit first, push, wait for the Pages deploy, then check http://tech.handmadeprojects.in/ (and https if the certificate is ready).
+- [x] **14. Close task.** Move this file to `aispace/archive-task/` and update `task-index.md`.
 
 ## Notes during execution (2026-12-26)
 
@@ -61,3 +61,8 @@ All page changes go through the generator (`hmp-tools/build_site.py`, outside th
 - **Final sections:** Software: Cyber security 7, AI/ML 7, Coding for kids 4 (Web apps, AI automations empty → hidden). Hardware: Agriculture 8, Medical & healthcare 7, Robotics 7, IoT 41, Basic electronics 8. More domains: Electrical 52, Science 21, Craft 29, Simulation 1. 192 projects (212 − 20 mechanical).
 - **Verification:** 273 pages + 404; 14,682 internal links, 0 broken; 0 pages or sitemap entries mention mechanical-category projects; `/productinfo/mechanical/` is gone; overflow check of 11 new or changed pages at 320/375/768px passes 33/33; screenshots of the Projects page and the Medical section reviewed. A bad YAML (unknown section, broken syntax) stops the build with a clear message before anything is deleted.
 - **Custom domain:** sitemap, robots, canonical and og now use `https://tech.handmadeprojects.in/`; the 404 page uses root links. `.gitignore` keeps `cp.txt` out of git.
+
+## Published (2026-12-27)
+
+- Committed with tasks 4–9 as `22e8c3b` and pushed to `main`.
+- Live check on https://tech.handmadeprojects.in/: home, About, Team (+ a former member's profile), Pipe cleaner art, AI automations, the café service and the IoT section answer 200; `/productinfo/mechanical/` and hidden craft #25 answer 404. HTTPS now works (http redirects to https), and the old github.io/hmp/ address redirects to the custom domain.
