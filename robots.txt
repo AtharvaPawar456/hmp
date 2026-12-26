@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://atharvapawar456.github.io/hmp/sitemap.xml
+Sitemap: https://tech.handmadeprojects.in/sitemap.xml

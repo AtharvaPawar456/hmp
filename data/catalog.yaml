@@ -1,0 +1,132 @@
+# =====================================================================
+#  HandMadeProjects — catalog dataset
+# =====================================================================
+#  This file controls how projects are shown on the site:
+#    * which categories / projects are hidden
+#    * how Software and Hardware projects are split into sections
+#    * which team members are shown as previous (former) members
+#
+#  After editing it, rebuild the site with the generator
+#  (hmp-tools/build_site.py) and commit the result.
+#
+#  HOW SECTION MATCHING WORKS
+#  - Each project's TITLE + TAGS are checked against each section's
+#    keywords, in the order the sections are listed below.
+#  - The FIRST section with a matching keyword gets the project, so a
+#    project appears in exactly one section. Put specific sections
+#    (e.g. medical) above broad ones (e.g. iot).
+#  - Keywords are case-insensitive and match whole words or phrases.
+#    End a keyword with * to match the start of a word:
+#        health*   matches health, healthcare, healthy
+#        ai        matches "ai" but not "aid" or "air"
+#  - A project that matches nothing goes to the domain's `fallback`
+#    section.
+#  - A section with no projects is hidden automatically and appears
+#    once a project matches it.
+#  - To force a project into a section, add it to `overrides`
+#    (category, project id, section slug).
+# =====================================================================
+
+# Previous team members, by name as in the team table (case ignored).
+# They're listed under "Previous team members" on the Team page; their
+# profile pages stay and are marked "Former team member". Everyone
+# else is shown as the current team.
+former_team:
+  - Shubham
+  - Aakash
+
+# Categories hidden from the whole site (their projects too).
+hidden_categories:
+  - mechanical
+
+# Single projects to hide:  - {category: hardware, id: 12}
+hidden_projects:
+  - {category: hardware, id: 16}   # EBike Speed Controller System
+  - {category: hardware, id: 37}   # Guardian Briefcase: An Intelligent Human-Following & Security System
+  - {category: craft, id: 25}      # Leaf and Vegetable Printing Art
+  - {category: craft, id: 26}      # Recycled Bottle Bird Feeder
+  - {category: craft, id: 27}      # Clay Model of the Layers of the Earth
+  - {category: craft, id: 28}      # Paper Quilling Solar System Wall Hanging
+  - {category: craft, id: 29}      # Newspaper Basket and Eco-Craft Collection
+
+# Pin a project to a section, ignoring keywords:
+#   - {category: hardware, id: 2, section: iot}
+overrides:
+  - {category: hardware, id: 2, section: iot}                  # Anti-theft Flooring: ESP32-CAM + website
+  - {category: hardware, id: 51, section: basic-electronics}   # Car Wiper: rain sensor + servo, not a robot
+  - {category: software, id: 36, section: ai-automation}       # WhatsApp Retention Marketing for Cafés ("ai" would match AI/ML first)
+
+# Items shown as a service for businesses instead of a project guide
+# ("Service for businesses", demo call-to-action, no build facts).
+services:
+  - {category: software, id: 36}   # WhatsApp Retention Marketing for Cafés
+
+domains:
+  software:
+    title: Software projects
+    sections:
+      - slug: cyber-security
+        title: Cyber security
+        description: Malware detection, network security, password managers and threat-hunting tools.
+        keywords: [security, cyber*, malware, password*, threat*, encryption, firewall]
+      - slug: ai-ml
+        title: AI / ML projects
+        description: Machine learning, generative AI, RAG, recommendation and computer-vision projects.
+        keywords: [ai, ml, genai, machine learning, deep learning, rag, recommend*, nlp, computer vision, chatbot]
+      - slug: web-apps
+        title: Web apps
+        description: Websites and web applications — Django, Flask, React and full-stack builds.
+        keywords: [webapp, web app, web application, website, django, flask, react, fullstack, full stack, saas]
+      - slug: ai-automation
+        title: AI automations
+        description: Automating everyday work with AI agents, workflows and bots.
+        keywords: [ai automation, ai agent*, agentic, workflow automation, n8n, zapier]
+      - slug: coding-for-kids
+        title: Coding for kids
+        description: Scratch, ScratchJr and beginner Python projects for school students.
+        keywords: [scratch*, coding for kids, turtle*, tkinter, block coding]
+    fallback:
+      slug: other
+      title: Other software projects
+      description: Software projects that don't fit the sections above.
+
+  hardware:
+    title: Hardware projects
+    sections:
+      # Agriculture is checked before Medical: farm projects talk about "plant health".
+      - slug: agriculture
+        title: Agriculture
+        description: Smart irrigation, soil analysis, greenhouse and farm automation.
+        keywords: [agri*, farm*, irrigation, soil quality, soil ph, greenhouse, seed*, poultry, crop*, fertili*]
+      - slug: medical
+        title: Medical & healthcare
+        description: Health monitoring, medicine reminders, elderly care and assistive devices.
+        keywords: [health*, medic*, patient*, elderly, fall detection, spo2, heart rate, respiratory, iv drip, blind, assistive, pill*]
+      - slug: robotics
+        title: Robotics
+        description: Robots, robotic arms and remote-controlled or autonomous vehicles.
+        keywords: [robot*, robotic*, smart car, mini car, bluetooth car, ble-controlled, rover]
+      - slug: iot
+        title: IoT projects
+        description: ESP32 and cloud-connected smart systems for homes, cities and industry.
+        keywords: [iot, esp32, thingspeak, blynk, firebase, cloud*, wi-fi, wifi]
+      - slug: basic-electronics
+        title: Basic electronics
+        description: Arduino and sensor projects — great first builds for beginners.
+        keywords: [arduino*, ldr*, ir sensor, relay*, led*, sensor*, circuit*]
+    fallback:
+      slug: other
+      title: Other hardware projects
+      description: Hardware projects that don't fit the sections above.
+
+  craft:
+    title: Craft projects
+    sections:
+      - slug: pipe-cleaner-art
+        title: Pipe cleaner art
+        description: Flowers, animals, keychains and festive decorations made from fuzzy pipe cleaners.
+        keywords: [pipe cleaner*, chenille]
+    fallback:
+      slug: other
+      title: Other craft projects
+      description: Origami, paper craft, models and other craft projects.

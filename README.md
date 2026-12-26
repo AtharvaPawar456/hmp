@@ -2,46 +2,59 @@
 
 A lightweight static copy of the HandMadeProjects site, hosted on GitHub Pages while the Render.com hosting of the Django app (`mydjtest`) is suspended.
 
-**Live URL:** https://atharvapawar456.github.io/hmp/
+**Live URL:** https://tech.handmadeprojects.in/ (custom domain, set by the `CNAME` file). The old address https://atharvapawar456.github.io/hmp/ redirects there.
 
 - Plain HTML pages styled with Tailwind CSS from its CDN. No other JavaScript, and no Python or build scripts in this repo.
 - `index.html` is the entry page.
-- Lists and cards use small local WebP thumbnails in [assets/thumbs/](assets/thumbs/) (about 20–40 KB each) so pages stay light on mobile data. Tapping a photo opens the full-size original from the `hmp_assets` repo.
+- Lists and cards use small local WebP thumbnails in [assets/thumbs/](assets/thumbs/) (about 15–40 KB each) so pages stay light on mobile data. Tapping a photo opens the full-size original from the `hmp_assets` repo.
 - Forms are replaced by WhatsApp, Call and email buttons.
 
 ## What's included
 
-Home; Projects (7 category cards, each opening that category's list, with a page per guide, 212 in total); College hub (branch cards) and School hub (class cards), each opening its own list; workshops (list and one page each), the shops directory (list and one page each), internships (openings and intern profiles), team (person cards, each opening a profile page), gallery, about, contact, privacy policy, terms of service, and a 404 page.
+Home; **Projects**: Software and Hardware split into sections by tags (e.g. Cyber security, AI/ML, IoT, Medical, Agriculture), then Electrical, Science, Craft and Simulation, with a page per guide; College hub (branch cards) and School hub (class cards); workshops; the shops directory; internships; team (person cards, each opening a profile page); gallery, about, contact, privacy, terms and a 404 page.
 
-Not included, because they need a server: login, admin and the add/edit pages, search, shortlist/compare, enquiry forms.
+The Mechanical category is hidden (see `data/catalog.yaml`). Not included, because they need a server: login, admin and the add/edit pages, search, shortlist/compare, enquiry forms.
+
+## Project sections and hiding: `data/catalog.yaml`
+
+[data/catalog.yaml](data/catalog.yaml) is the platform's dataset. It controls:
+
+- `hidden_categories`: whole categories removed from the site (currently `mechanical`).
+- `hidden_projects`: single projects to remove, e.g. `- {category: hardware, id: 12}`.
+- `domains`: the sections of Software, Hardware and Craft. Each section has a slug, title, description and **keywords** matched against a project's title and tags. A project goes into the **first** section that matches, so put specific sections above broad ones. A keyword ending in `*` matches the start of a word (`health*` → healthcare).
+- `overrides`: pin a project to a section whatever its keywords say.
+- `services`: items shown as a **service for businesses** instead of a project guide ("Service for businesses", a demo call-to-action, no build facts) and left out of the guide count.
+- `former_team`: team members shown under "Previous team members" on the Team page (their profiles stay, marked "Former team member"); everyone else is the current team.
+
+Sections with no projects (currently Web apps and AI automations) are hidden automatically and appear once a project matches. The comments at the top of the file explain the rules. After editing, rebuild (below) and commit.
 
 ## Updating the content
 
-The HTML here is generated from the Django app's database by a generator kept **outside** this repo, in `C:\Users\Atharva Pawar\Documents\GitHub\hmp-tools\build_site.py`. It needs Python 3 and Pillow:
+The HTML here is generated from the Django app's database by a generator kept **outside** this repo, in `C:\Users\Atharva Pawar\Documents\GitHub\hmp-tools\build_site.py`. It needs Python 3, Pillow and PyYAML:
 
 ```
 python build_site.py --src "C:/Users/Atharva Pawar/Documents/GitHub/mydjtest" --out "C:/Users/Atharva Pawar/Documents/GitHub/hmp"
 ```
 
-It deletes and rebuilds only the folders and files it generates, so `README.md`, `CLAUDE.md` and `aispace/` are never touched. Downloaded originals are cached in `hmp-tools/.cache/`, so rebuilds are fast. Commit and push the result to publish it.
+- Site images (logo, favicon, workshop images, project covers) are read from the local `hmp_assets` checkout next to `mydjtest` (`hmp_assets/assets/site/mainapp/`), where mydjtest Task 27 moved them. Use `--assets <path>` if that checkout is elsewhere.
+- The generator reads `data/catalog.yaml` first and stops with a clear message if it's invalid, before anything is changed.
+- It deletes and rebuilds only the folders and files it generates, so `README.md`, `CLAUDE.md`, `CNAME`, `data/` and `aispace/` are never touched. Downloaded originals are cached in `hmp-tools/.cache/`, so rebuilds take under a minute.
 
-Don't edit the generated HTML by hand, because the next build overwrites it.
+Commit and push the result to publish it. Don't edit the generated HTML by hand, because the next build overwrites it.
 
 ## Publishing on GitHub Pages
 
-1. Push to `main`.
-2. In the repo, open **Settings → Pages**, set **Source** to *Deploy from a branch*, then choose branch `main` and folder `/ (root)`.
-3. The site appears at https://atharvapawar456.github.io/hmp/ within a minute or two.
+1. Push to `main`. GitHub deploys it in a few minutes (Settings → Pages: branch `main`, folder `/ (root)`, custom domain `tech.handmadeprojects.in`).
+2. Once GitHub has issued the HTTPS certificate for the domain, tick **Enforce HTTPS** in Settings → Pages.
 
-All internal links are relative, so the site works under the `/hmp/` sub-path. The exception is `404.html`, which uses `/hmp/` links because GitHub Pages can serve it from any depth. If the repo or a custom domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
+Internal links are relative. The exception is `404.html`, which uses root links (`/…`) because GitHub Pages serves it from any depth. Canonical URLs and the sitemap use `SITE_URL` (`https://tech.handmadeprojects.in/`). If the domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
 
 ## Previewing locally
 
 Pages link to folders (`workshops/`), so open them through a local server rather than by double-clicking the files:
 
 ```
-cd ..            # the folder that contains hmp/
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000/hmp/.
+Run it inside `hmp/`, then open http://localhost:8000/.

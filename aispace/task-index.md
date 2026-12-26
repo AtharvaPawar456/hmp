@@ -4,3 +4,10 @@
 |---|-------|--------|------|
 | 1 | Static HTML clone of HMP site for GitHub Pages | Done (2026-12-14) | [archive-task/task-1.md](archive-task/task-1.md) |
 | 2 | Organised Team/Projects pages, light thumbnails, mobile check | Done (2026-12-14) | [archive-task/task-2.md](archive-task/task-2.md) |
+| 3 | Hide Mechanical, tag-based Software/Hardware sections, YAML dataset | In progress | [task-3.md](task-3.md) |
+| 4 | Thumbnail image prompts for 13 hardware projects | Done (2026-12-27) | [archive-task/task-4.md](archive-task/task-4.md) |
+| 5 | Improve About page + image prompt for its photo | Done (2026-12-27) | [archive-task/task-5.md](archive-task/task-5.md) |
+| 6 | Team page: current vs previous members | Done (2026-12-27) | [archive-task/task-6.md](archive-task/task-6.md) |
+| 7 | Real thumbnails for 13 hardware projects (hmp_assets + db) | Done (2026-12-27) | [archive-task/task-7.md](archive-task/task-7.md) |
+| 8 | New "Pipe cleaner art" craft section (10 items) | Done (2026-12-27) | [archive-task/task-8.md](archive-task/task-8.md) |
+| 9 | AI automation item: WhatsApp retention marketing for cafés | Done (2026-12-27) | [archive-task/task-9.md](archive-task/task-9.md) |
