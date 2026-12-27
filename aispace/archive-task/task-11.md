@@ -30,9 +30,9 @@ Projects (the user's grouping):
 - [x] **5. Back up the db and insert** them as software ids 37–56 (and the catalog change for step 2b, if chosen).
 - [x] **6. Image prompts:** one paragraph per project in `img-prompts.md`, headed "#<id> — <title>", 4:3 landscape at 1152×864. Name the image files starting with the id (e.g. `37-ztna.png`), like the hardware batch.
 - [x] **7. Rebuild + verify:** the Cyber security section(s) show all items; link check 0 broken; overflow check at 320/375/768; screenshots reviewed.
-- [ ] **8. ✅ CONFIRMED: publish after the images.** (a) **Recommended:** keep it local until you send the images, then attach them and publish everything at once, so the live site never shows 20 placeholder tiles. (b) Publish now with placeholders, and again when the images are in.
+- [x] **8. ✅ CONFIRMED: publish after the images.** (a) **Recommended:** keep it local until you send the images, then attach them and publish everything at once, so the live site never shows 20 placeholder tiles. (b) Publish now with placeholders, and again when the images are in.
 - [x] **9. Later, when you send the images:** convert to 4:3 JPG, save in `hmp_assets/assets/project_data/software/<Project_Name>/file_1.jpg`, commit + push hmp_assets, point the 20 db rows to them, rebuild, commit + push the site, check live. *(Same steps as tasks 7 and 10.)* — done 2026-12-27 with the new `hmp-tools/attach_images.py` (hmp_assets 260ab78).
-- [ ] **10. Close task.** The db isn't committed unless you ask (as before).
+- [x] **10. Close task.** The db isn't committed unless you ask (as before).
 
 ## Additions requested 2026-12-28 (follow-up)
 
@@ -52,3 +52,5 @@ Findings: the Software description lives in `mainapp_productcategory` (db) and s
 - Verified locally: 303 pages, 16,182 links, 0 broken; no overflow at 320/375/768 on 5 pages; Software page and #47 screenshots reviewed.
 - **Not published** (step 8): the hmp working tree now holds these uncommitted changes until the images arrive.
 - **Waiting for the user's 20 images** (step 9).
+
+Published 2026-12-28 in 533ef74; live check OK.
