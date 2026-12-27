@@ -1,0 +1,73 @@
+category: hardware
+id: 144
+name: Battery Level Indicator
+highlight: "Show remaining battery charge on a row of LEDs."
+tags: [sound and games, lm3914, battery monitor, led bar, voltage divider, reference voltage]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [electrical, extc-ece, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  A battery can fail without warning. This indicator uses an LM3914 display driver to compare the battery voltage with a reference and lights more LEDs for a higher voltage. It is set up for a 12 V battery and shows charge roughly from voltage.
+applications:
+  - "Vehicle and inverter batteries"
+  - "Solar practice kits"
+  - "Lab power packs"
+  - "Learning comparators"
+bom:
+  - {qty: "1", part: "LM3914 dot and bar display driver IC", purpose: "Compares voltage and drives LEDs"}
+  - {qty: "10", part: "LED (red, yellow, green)", purpose: "Charge bar"}
+  - {qty: "2", part: "10 kΩ preset", purpose: "Sets the low and high points"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "Sets LED current"}
+  - {qty: "3", part: "Resistors (10 kΩ to 47 kΩ)", purpose: "Voltage divider"}
+  - {qty: "1", part: "10 µF capacitor", purpose: "Stability"}
+  - {qty: "1", part: "1N4007 diode", purpose: "Reverse polarity protection"}
+  - {qty: "1", part: "Push button", purpose: "Check on demand"}
+  - {qty: "1", part: "Zero PCB and leads with clips", purpose: "Assembly"}
+faq:
+  - q: "Which battery is it for?"
+    a: "A 12 V battery by default. Others need different resistor values."
+  - q: "Is it an exact percentage?"
+    a: "No. Voltage only gives an estimate, best after the battery rests."
+  - q: "Does it drain the battery?"
+    a: "Only while the button is pressed."
+  - q: "Can I use bar mode?"
+    a: "Yes, pin 9 selects bar or dot."
+viva:
+  - q: "What is inside the LM3914?"
+    a: "Ten comparators, a resistor ladder and a voltage reference."
+  - q: "Why is a voltage divider used?"
+    a: "To bring the battery voltage into the input range."
+  - q: "What do RHI and RLO set?"
+    a: "The top and bottom of the measuring range."
+  - q: "Why does voltage not show charge perfectly?"
+    a: "It changes with load, temperature and battery type."
+  - q: "What is the difference between LM3914 and LM3915?"
+    a: "Linear steps against logarithmic steps."
+  - q: "What does the diode do?"
+    a: "It blocks current if the leads are reversed."
+  - q: "Why does bar mode use more current?"
+    a: "Many LEDs are lit at once."
+included: [support, viva-help]
+description:
+  overview: "A ten level voltage indicator for a 12 V battery."
+  features:
+    - "Ten LED charge bar"
+    - "Adjustable range"
+    - "Colour coded levels"
+    - "Reverse connection protection"
+    - "Press to check"
+  tech: "LM3914 display driver, divider, presets and LEDs."
+  steps:
+    - "Calculate the divider"
+    - "Wire the driver and LEDs"
+    - "Set the low and high points with a variable supply"
+    - "Add the protection diode and button"
+    - "Compare with a multimeter"
+  learn:
+    - "Comparators"
+    - "Voltage division"
+    - "Calibration"
+    - "Battery behaviour"
+safety: >-
+  Connect the clips with the correct polarity and never let them touch each other, as a 12 V battery can give a very large short circuit current.

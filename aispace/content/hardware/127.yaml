@@ -1,0 +1,69 @@
+category: hardware
+id: 127
+name: RGB Colour Mixer
+highlight: "Blend red, green and blue light with three potentiometers."
+tags: [led circuits, rgb led, potentiometer, colour mixing, ohm's law, basics]
+difficulty: beginner
+time: "2-4 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  Screens make every colour from red, green and blue light. This circuit uses an RGB LED with a potentiometer for each colour, so turning the knobs changes the mix. It is a simple and visual way to learn current control and additive colour.
+applications:
+  - "Colour theory demonstrations"
+  - "Mood lamp models"
+  - "Physics exhibitions"
+  - "Introductory electronics labs"
+bom:
+  - {qty: "1", part: "Common cathode RGB LED", purpose: "Light source"}
+  - {qty: "3", part: "1 kΩ potentiometer", purpose: "One control per colour"}
+  - {qty: "3", part: "220 Ω resistor", purpose: "Keeps current safe at minimum knob setting"}
+  - {qty: "1", part: "White diffuser (paper or table tennis ball)", purpose: "Blends the colours"}
+  - {qty: "1", part: "4 AA cell holder", purpose: "Power"}
+  - {qty: "1", part: "Toggle switch", purpose: "On and off"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Is programming needed?"
+    a: "No, only knobs and resistors."
+  - q: "Why can I not get pure white easily?"
+    a: "The three colours differ in brightness, so adjust each knob."
+  - q: "Can I turn a colour fully off?"
+    a: "It gets very dim. Adding a switch per colour turns it off completely."
+  - q: "Can I use a common anode LED?"
+    a: "Yes, with the common pin to positive."
+viva:
+  - q: "What are the additive primary colours?"
+    a: "Red, green and blue."
+  - q: "What do red and green light give?"
+    a: "Yellow."
+  - q: "What is a common cathode LED?"
+    a: "All three negative terminals joined together."
+  - q: "Why keep a fixed resistor with each potentiometer?"
+    a: "So current stays limited even when the knob is at zero."
+  - q: "Why does each colour need a different current for balance?"
+    a: "They have different forward voltages and efficiencies."
+  - q: "How is current found?"
+    a: "Supply voltage minus LED forward voltage, divided by the total resistance."
+  - q: "Why use a diffuser?"
+    a: "So the eye sees one mixed colour instead of three dots."
+included: [support, viva-help]
+description:
+  overview: "A three knob colour mixer using one RGB LED."
+  features:
+    - "Separate control of each colour"
+    - "Many shades"
+    - "Diffused light"
+    - "No programming"
+    - "Safe current limits"
+  tech: "An RGB LED, three potentiometers and fixed resistors on a battery supply. An Arduino PWM version is an optional extension."
+  steps:
+    - "Identify the RGB LED pins"
+    - "Wire each colour with a resistor and potentiometer"
+    - "Add the battery and switch"
+    - "Fit the diffuser"
+    - "Record settings for common colours"
+  learn:
+    - "Ohm's law"
+    - "Additive colour mixing"
+    - "LED pin identification"
+    - "Current limiting"

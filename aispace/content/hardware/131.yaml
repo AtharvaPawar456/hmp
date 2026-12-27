@@ -1,0 +1,75 @@
+category: hardware
+id: 131
+name: Emergency Light
+highlight: "Light a battery lamp automatically when the mains power is cut."
+tags: [led circuits, relay, tp4056, emergency light, battery backup, power cut]
+difficulty: beginner
+time: "4-6 hrs"
+branches: [electrical, extc-ece]
+levels: [diploma, be]
+abstract: >-
+  Power cuts can leave a room suddenly dark. This light keeps a lithium ion cell charged from a low voltage adapter and uses a relay to connect the LED to the cell as soon as the adapter output disappears. Circuits never connect to mains directly.
+applications:
+  - "Home and hostel backup lighting"
+  - "Study table lamps"
+  - "Corridor markers"
+  - "Power backup demonstrations"
+bom:
+  - {qty: "1", part: "5 V DC adapter", purpose: "Charging supply and power cut sensing"}
+  - {qty: "1", part: "TP4056 charger module with protection", purpose: "Charges the cell safely"}
+  - {qty: "1", part: "18650 lithium ion cell with holder", purpose: "Backup battery"}
+  - {qty: "1", part: "5 V relay with changeover contact", purpose: "Switches to battery on power cut"}
+  - {qty: "1", part: "1N4007 diode", purpose: "Absorbs relay coil spike"}
+  - {qty: "1", part: "1 W white LED on heat sink", purpose: "Light source"}
+  - {qty: "1", part: "4.7 Ω 0.5 W resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "1 A fuse with holder", purpose: "Protects against shorts"}
+  - {qty: "1", part: "Switch", purpose: "Turns the light off"}
+  - {qty: "1", part: "Small enclosure and wires", purpose: "Safe housing"}
+faq:
+  - q: "Does the circuit touch mains voltage?"
+    a: "No. Only the ready made adapter plugs into mains."
+  - q: "How long does it run?"
+    a: "It depends on the cell capacity and LED current, often several hours."
+  - q: "Can I use any old cell?"
+    a: "No. Use a good cell that is not swollen or damaged."
+  - q: "Why does the light stay off while power is on?"
+    a: "The energised relay keeps the LED disconnected."
+viva:
+  - q: "How is the power cut detected?"
+    a: "The relay coil on the adapter loses power and its normally closed contact closes."
+  - q: "What is a flyback diode?"
+    a: "A diode across a coil that absorbs the voltage spike when it switches off."
+  - q: "How is a lithium ion cell charged?"
+    a: "Constant current first and then constant voltage up to 4.2 V."
+  - q: "Why is protection needed?"
+    a: "Over discharge, over charge and short circuit can damage the cell or cause fire."
+  - q: "Why a fuse?"
+    a: "To break the circuit on a fault."
+  - q: "How is run time estimated?"
+    a: "Cell capacity in mAh divided by load current in mA, allowing for losses."
+  - q: "Why does a 1 W LED need a heat sink?"
+    a: "Heat shortens its life."
+included: [support, viva-help]
+description:
+  overview: "An automatic emergency light with safe low voltage switching."
+  features:
+    - "Turns on during a power cut"
+    - "Charges the cell when power returns"
+    - "Protected lithium ion cell"
+    - "Fused output"
+    - "Manual switch"
+  tech: "A 5 V adapter, TP4056 protected charger, 18650 cell, changeover relay and a white LED."
+  steps:
+    - "Test the charger module with the cell"
+    - "Wire the relay coil to the adapter"
+    - "Connect the LED through the normally closed contact"
+    - "Add fuse and switch"
+    - "Simulate a power cut by unplugging the adapter"
+    - "Fit into a ventilated box"
+  learn:
+    - "Relays"
+    - "Battery charging"
+    - "Protection devices"
+    - "Run time calculation"
+safety: >-
+  Sense power only from the low voltage adapter output, never from mains directly. Use a protected lithium ion charger and a fuse, never short the cell and do not leave a damaged cell charging.

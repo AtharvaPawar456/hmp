@@ -1,0 +1,74 @@
+category: hardware
+id: 148
+name: DC Motor Speed and Direction Controller
+highlight: "Change a DC motor's speed with PWM and reverse it with switches."
+tags: [motor control, dc motor, pwm, l293d, 555 timer, h bridge]
+difficulty: intermediate
+time: "6-8 hrs"
+branches: [electrical, extc-ece, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  Motors need control over both speed and direction. A 555 timer makes a PWM signal that sets speed through the enable pin of an L293D driver, while two switches set the direction. It is a clear introduction to H bridges.
+applications:
+  - "Model conveyor belts"
+  - "Small pumps and fans"
+  - "Toy vehicles"
+  - "Electrical drives practicals"
+bom:
+  - {qty: "1", part: "L293D motor driver IC", purpose: "H bridge"}
+  - {qty: "1", part: "NE555 timer IC", purpose: "PWM generator"}
+  - {qty: "1", part: "100 kΩ potentiometer", purpose: "Speed control"}
+  - {qty: "2", part: "1N4148 diode", purpose: "PWM duty adjustment"}
+  - {qty: "1", part: "6 V DC gear motor", purpose: "Load"}
+  - {qty: "1", part: "7805 voltage regulator", purpose: "5 V for the logic and timer"}
+  - {qty: "1", part: "SPDT toggle switch", purpose: "Direction select"}
+  - {qty: "4", part: "Resistors (1 kΩ to 10 kΩ)", purpose: "Timing and pull down"}
+  - {qty: "3", part: "Capacitors (10 nF to 10 µF)", purpose: "Timing and filtering"}
+  - {qty: "1", part: "9 V adapter or battery pack", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Is an Arduino needed?"
+    a: "No. It can be an optional extension."
+  - q: "Can it run a large motor?"
+    a: "No. The L293D suits small motors up to about 600 mA."
+  - q: "Why does the motor hum at low speed?"
+    a: "The pulses are too short to overcome friction."
+  - q: "Why does the driver get warm?"
+    a: "It drops some voltage, which becomes heat."
+viva:
+  - q: "What is an H bridge?"
+    a: "Four switches that let current flow through the motor either way."
+  - q: "How does PWM control speed?"
+    a: "It changes the average voltage by varying on time."
+  - q: "Why is a regulator used?"
+    a: "The logic pins and timer must work at about 5 V."
+  - q: "What is back EMF?"
+    a: "Voltage a spinning motor generates against the supply."
+  - q: "Why are flyback diodes needed?"
+    a: "To absorb voltage spikes, and the L293D has them built in."
+  - q: "What happens if both inputs are equal?"
+    a: "The motor gets no voltage difference and brakes or stops."
+  - q: "Why is motor supply separate from logic supply?"
+    a: "To reduce noise and give enough current."
+included: [support, viva-help]
+description:
+  overview: "A speed and direction controller for a small DC motor."
+  features:
+    - "Smooth speed control"
+    - "Forward and reverse"
+    - "Stop position"
+    - "Protected driver"
+    - "No programming"
+  tech: "NE555 PWM, L293D H bridge, 7805 regulator and a small gear motor."
+  steps:
+    - "Set up the 5 V supply"
+    - "Build and test the PWM circuit"
+    - "Wire the L293D and motor"
+    - "Add the direction switch"
+    - "Test speed and reversal"
+    - "Mount neatly"
+  learn:
+    - "H bridge operation"
+    - "PWM"
+    - "Voltage regulation"
+    - "Motor behaviour"

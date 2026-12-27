@@ -7,7 +7,12 @@
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/phishing-fraud/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/network-security/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/endpoint-data-security/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/ai-ml/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/genai-llm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/nlp-text/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/computer-vision/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/predictive-analytics/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/recommendation/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/speech-audio/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/ai-automation/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/crop-protection/</loc><lastmod>2026-12-28</lastmod></url>
@@ -19,7 +24,10 @@
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/medical/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/robotics/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/iot/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/basic-electronics/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/led-light-circuits/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/alarms-detectors/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/sound-games-gadgets/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/motors-control/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/electrical/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/simulation/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/science/</loc><lastmod>2026-12-28</lastmod></url>
@@ -61,6 +69,54 @@
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/54-digital-forensics-metadata-extractor/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/55-zero-knowledge-notes-app/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/56-pii-detector-and-redactor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/57-ai-study-notes-generator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/58-mock-interview-coach/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/59-ai-cover-letter-and-resume-tailor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/60-chat-with-your-database/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/61-meeting-minutes-and-action-item-extractor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/62-multi-agent-travel-planner/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/63-ai-code-review-assistant/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/64-personal-knowledge-base-chatbot/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/65-rag-evaluation-dashboard/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/66-college-helpdesk-chatbot/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/67-fake-news-detector/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/68-product-review-sentiment-analyzer/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/69-customer-support-ticket-router/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/70-legal-document-simplifier/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/71-regional-language-translator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/72-automatic-short-answer-grader/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/73-plagiarism-and-paraphrase-detector/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/74-face-recognition-attendance-system/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/75-sign-language-to-text-translator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/76-plant-disease-detector/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/77-helmet-and-number-plate-detection/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/78-handwritten-answer-sheet-digitizer/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/79-invoice-and-receipt-data-extractor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/80-driver-drowsiness-alert/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/81-yoga-and-gym-posture-corrector/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/82-waste-sorting-classifier/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/83-road-pothole-detector/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/84-crowd-counting-and-queue-monitor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/85-virtual-mouse-with-hand-gestures/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/86-student-performance-predictor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/87-house-price-estimator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/88-sales-demand-forecasting/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/89-loan-approval-predictor-with-bias-check/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/90-customer-churn-prediction/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/91-crop-yield-and-recommendation-system/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/92-electricity-consumption-forecaster/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/93-air-quality-prediction/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/94-disease-risk-screening-tool/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/95-used-car-price-predictor/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/96-movie-recommendation-engine/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/97-course-and-career-path-recommender/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/98-recipe-suggester-from-ingredients/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/99-visual-product-search/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/100-music-recommender-by-mood/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/101-voice-controlled-desktop-assistant/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/102-speech-emotion-recognition/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/103-pronunciation-practice-app/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/104-bird-and-animal-sound-identifier/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/2-anti-theft-flooring-system/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/9-robotic-arm-for-material-segregation/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/10-salto-the-jumping-robot/</loc><lastmod>2026-12-28</lastmod></url>
@@ -164,6 +220,35 @@
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/119-vermicompost-bed-monitor/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/120-biogas-plant-monitor/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/121-solar-water-pump-tracker/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/122-led-chaser/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/123-traffic-light-sequencer/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/124-automatic-night-lamp/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/125-led-blinker/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/126-led-dimmer/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/127-rgb-colour-mixer/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/128-electronic-candle/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/129-police-siren-light/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/130-music-reactive-leds/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/131-emergency-light/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/132-clap-switch/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/133-laser-tripwire-alarm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/134-door-open-alarm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/135-touch-switch/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/136-heat-sensor-alarm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/137-rain-alarm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/138-water-overflow-buzzer/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/139-dry-soil-indicator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/140-metal-detector/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/141-vibration-alarm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/142-panic-alarm/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/143-buzz-wire-game/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/144-battery-level-indicator/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/145-electronic-doorbell/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/146-mini-piano/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/147-small-audio-amplifier/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/148-dc-motor-speed-and-direction-controller/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/149-temperature-controlled-fan/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/150-ir-object-counter-turnstile/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/electrical/1-iot-smart-energy-meter-with-esp32-and-blynk/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/electrical/2-pzem-004t-mqtt-energy-meter-with-sms-alerts/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/electrical/3-arduino-mppt-solar-charge-controller/</loc><lastmod>2026-12-28</lastmod></url>

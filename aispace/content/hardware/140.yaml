@@ -1,0 +1,73 @@
+category: hardware
+id: 140
+name: Metal Detector
+highlight: "Find coins and nails with a coil oscillator circuit."
+tags: [alarm circuits, lc oscillator, coil, metal sensing, bc547, resonance]
+difficulty: intermediate
+time: "6-10 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  A metal detector shows how a coil can sense objects without touching them. A transistor LC oscillator is set just at the point of oscillation, and nearby metal absorbs energy and changes it. A second stage turns that change into a buzzer or LED signal at short range.
+applications:
+  - "Finding screws and coins on a table"
+  - "Science exhibitions"
+  - "Demonstrating eddy currents"
+  - "Oscillator experiments"
+bom:
+  - {qty: "1", part: "Enamelled copper wire", purpose: "Hand wound sensing coil"}
+  - {qty: "2", part: "BC547 transistor", purpose: "Oscillator and detector"}
+  - {qty: "2", part: "10 nF capacitor", purpose: "Tank circuit"}
+  - {qty: "1", part: "200 Ω preset", purpose: "Adjusts sensitivity"}
+  - {qty: "4", part: "Resistors (1 kΩ to 47 kΩ)", purpose: "Biasing"}
+  - {qty: "1", part: "Active buzzer", purpose: "Alert"}
+  - {qty: "1", part: "LED with 470 Ω resistor", purpose: "Indicator"}
+  - {qty: "1", part: "9 V battery", purpose: "Power"}
+  - {qty: "1", part: "Stick or cardboard handle", purpose: "Holds the coil"}
+  - {qty: "1", part: "Zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "How deep can it detect?"
+    a: "Only a few centimetres. It is not a treasure finder."
+  - q: "Does it tell gold from iron?"
+    a: "No."
+  - q: "Why is tuning needed?"
+    a: "The sensitive point depends on your coil."
+  - q: "Does soil affect it?"
+    a: "Yes, wet or mineral rich ground can."
+viva:
+  - q: "What is an LC tank circuit?"
+    a: "A coil and capacitor that exchange energy and resonate."
+  - q: "What is the resonant frequency formula?"
+    a: "f equals 1 divided by 2 pi times the square root of L times C."
+  - q: "What are eddy currents?"
+    a: "Circulating currents induced in metal by a changing magnetic field."
+  - q: "How does metal affect the oscillator?"
+    a: "Eddy currents take energy from the coil, so oscillation weakens or stops."
+  - q: "What condition is needed for oscillation?"
+    a: "Loop gain of at least one with positive feedback."
+  - q: "Why set it near the edge of oscillation?"
+    a: "A small loss then makes a clear change."
+  - q: "How does coil size matter?"
+    a: "A larger coil reaches further but misses tiny objects."
+included: [support, viva-help]
+description:
+  overview: "A short range metal sensor built around a hand wound coil."
+  features:
+    - "Detects small metal objects"
+    - "Adjustable sensitivity"
+    - "Buzzer and LED signal"
+    - "Hand held form"
+    - "No programming"
+  tech: "A transistor LC oscillator with a hand wound coil, a detector stage, buzzer and LED."
+  steps:
+    - "Wind and secure the coil"
+    - "Build the oscillator"
+    - "Add the detector stage"
+    - "Tune the preset with no metal nearby"
+    - "Test with coins and nails"
+    - "Fix it to a handle"
+  learn:
+    - "Resonance"
+    - "Electromagnetic induction"
+    - "Oscillator tuning"
+    - "Coil making"

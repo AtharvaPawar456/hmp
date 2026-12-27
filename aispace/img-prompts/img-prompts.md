@@ -166,3 +166,32 @@ File: `149-temperature-controlled-fan.png`
 ### #150 — IR Object Counter Turnstile
 A close-up of a mini turnstile gate model made of acrylic with an IR sensor pair on both sides, a small parcel passing through, a seven-segment display shape glowing red with no readable digits. Technical macro product photo, real components with visible solder joints, wires and chip packages (no readable markings), dark workbench background, dramatic rim lighting and coloured glow, very shallow depth of field, crisp detail, eye-catching, 4:3 landscape, no readable text, no logos, no watermark, not CGI.
 File: `150-ir-object-counter-turnstile.png`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=========================
+
+

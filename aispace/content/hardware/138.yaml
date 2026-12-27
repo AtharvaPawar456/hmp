@@ -1,0 +1,73 @@
+category: hardware
+id: 138
+name: Water Overflow Buzzer
+highlight: "Buzz when the water in a tank reaches the top."
+tags: [alarm circuits, water level, bc547, probe, overflow, transistor switch]
+difficulty: beginner
+time: "2-3 hrs"
+branches: [electrical, extc-ece, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  Overflowing tanks waste water and electricity. This circuit places two probes near the top of a tank, and when water touches both, a transistor switch turns on a buzzer so the pump can be switched off in time.
+applications:
+  - "Overhead tanks"
+  - "Drums and buckets"
+  - "Hostel water storage"
+  - "Sensor practicals"
+bom:
+  - {qty: "1", part: "BC547 transistor", purpose: "Switch"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "Protects the base"}
+  - {qty: "1", part: "100 kΩ resistor", purpose: "Holds the base low"}
+  - {qty: "2", part: "Stainless steel probe wires", purpose: "Sense the water"}
+  - {qty: "1", part: "Active buzzer", purpose: "Alarm"}
+  - {qty: "1", part: "LED with 470 Ω resistor", purpose: "Visual alert"}
+  - {qty: "1", part: "9 V battery", purpose: "Power"}
+  - {qty: "1", part: "Long insulated wire", purpose: "Runs to the tank"}
+  - {qty: "1", part: "Zero PCB and small box", purpose: "Assembly"}
+faq:
+  - q: "Does it stop the pump?"
+    a: "No. It only warns you."
+  - q: "Is it safe in water?"
+    a: "Yes, with battery power only. Never connect the probes to mains."
+  - q: "Why use stainless steel?"
+    a: "It corrodes slowly."
+  - q: "Can it show half and full levels?"
+    a: "Yes, with more probes and transistors."
+viva:
+  - q: "How does the transistor switch on?"
+    a: "Water carries a small current to the base."
+  - q: "What is current gain?"
+    a: "The ratio of collector current to base current."
+  - q: "Why is a pull down resistor used?"
+    a: "To avoid false alarms from stray signals."
+  - q: "Why is the base resistor needed?"
+    a: "To limit current if the probes touch."
+  - q: "What affects the water conductivity?"
+    a: "Dissolved minerals."
+  - q: "Why might pure water fail to trigger it?"
+    a: "It conducts very poorly."
+  - q: "How could you switch off the pump automatically?"
+    a: "With a relay and proper protection, wired by a qualified person."
+included: [support, viva-help]
+description:
+  overview: "A tank full buzzer built with one transistor."
+  features:
+    - "Full level warning"
+    - "Visual indicator"
+    - "Very few components"
+    - "Low power"
+    - "Extendable to more levels"
+  tech: "Water probes, a BC547 transistor switch, buzzer and LED."
+  steps:
+    - "Build the switch on a breadboard"
+    - "Test with a glass of water"
+    - "Extend the probe wires"
+    - "Fix probes at the required height"
+    - "Box the circuit away from water"
+  learn:
+    - "Transistor switching"
+    - "Conductive sensing"
+    - "Wiring to a remote sensor"
+    - "Practical installation"
+safety: >-
+  Run it only from a battery and keep the probes completely separate from any mains or pump wiring. Take care when working at a tank on a roof.

@@ -1,0 +1,75 @@
+category: hardware
+id: 149
+name: Temperature Controlled Fan
+highlight: "Start a small fan automatically when the temperature rises."
+tags: [motor control, temperature fan, thermistor, lm358, comparator, mosfet]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [electrical, extc-ece, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  A fan that runs only when needed saves power. An NTC thermistor senses temperature, an LM358 comparator checks it against a set level and a MOSFET switches the fan on. Hysteresis stops the fan from switching rapidly.
+applications:
+  - "Cooling electronic boxes"
+  - "Battery charger cabinets"
+  - "Desk cooling demonstrations"
+  - "Control system basics"
+bom:
+  - {qty: "1", part: "10 kΩ NTC thermistor", purpose: "Temperature sensor"}
+  - {qty: "1", part: "LM358 op amp IC", purpose: "Comparator"}
+  - {qty: "1", part: "10 kΩ preset", purpose: "Sets switch on temperature"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "Divider"}
+  - {qty: "1", part: "220 kΩ resistor", purpose: "Hysteresis"}
+  - {qty: "1", part: "Logic level N channel MOSFET", purpose: "Switches the fan"}
+  - {qty: "1", part: "12 V DC fan with guard", purpose: "Cooling load"}
+  - {qty: "1", part: "1N4007 diode", purpose: "Protects against motor spikes"}
+  - {qty: "1", part: "12 V DC adapter", purpose: "Power"}
+  - {qty: "1", part: "Zero PCB and small box", purpose: "Assembly"}
+faq:
+  - q: "Does the fan speed change with temperature?"
+    a: "No, it is on or off. Speed control is an extension."
+  - q: "How do I set the temperature?"
+    a: "Turn the preset while checking with a thermometer."
+  - q: "Can it run a ceiling fan?"
+    a: "No. It is for small DC fans."
+  - q: "Where should the sensor go?"
+    a: "Near the part that heats up, not in the fan's own airflow."
+viva:
+  - q: "What is ON OFF control?"
+    a: "Switching the output fully on or off around a set point."
+  - q: "Why is hysteresis needed?"
+    a: "To avoid rapid switching near the set point."
+  - q: "How does the NTC thermistor behave?"
+    a: "Its resistance falls as temperature rises."
+  - q: "Why is a diode placed across the fan?"
+    a: "To absorb the spike from the motor winding."
+  - q: "Why use a MOSFET?"
+    a: "It switches larger current with little drive power."
+  - q: "Is this open loop or closed loop?"
+    a: "Closed loop, because cooling affects the sensed temperature."
+  - q: "What would proportional control do?"
+    a: "Change fan speed in proportion to the temperature error."
+included: [support, viva-help]
+description:
+  overview: "A thermistor based automatic fan switch."
+  features:
+    - "Automatic on and off"
+    - "Adjustable set point"
+    - "No rapid switching"
+    - "Low voltage fan"
+    - "No programming"
+  tech: "NTC thermistor, LM358 comparator, MOSFET switch and 12 V fan."
+  steps:
+    - "Build the sensor divider"
+    - "Wire the comparator"
+    - "Add the MOSFET and fan"
+    - "Set the trip temperature"
+    - "Test by warming the sensor"
+    - "Box with the guard fitted"
+  learn:
+    - "Sensing"
+    - "Comparator design"
+    - "Driving inductive loads"
+    - "Feedback control"
+safety: >-
+  Keep the guard on the fan so fingers and wires stay clear of the blades.

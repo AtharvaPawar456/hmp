@@ -1,0 +1,73 @@
+category: hardware
+id: 128
+name: Electronic Candle
+highlight: "Make a flickering LED candle that goes out when you blow on it."
+tags: [led circuits, cd40106, microphone, candle, oscillator, latch]
+difficulty: beginner
+time: "5-7 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  An electronic candle looks like a flame without any fire. Three slow oscillators combine to make an irregular flicker, and a small microphone senses a puff of air and switches the LED off. A push button lights it again. It is a fun way to learn oscillators and latches.
+applications:
+  - "Festival decorations without fire"
+  - "Birthday table models"
+  - "Stage props"
+  - "Teaching logic gates"
+bom:
+  - {qty: "1", part: "CD40106 hex Schmitt inverter IC", purpose: "Oscillators and latch"}
+  - {qty: "2", part: "BC547 transistor", purpose: "Microphone amplifier and LED driver"}
+  - {qty: "1", part: "Electret microphone", purpose: "Senses the blow"}
+  - {qty: "1", part: "Warm yellow LED", purpose: "The flame"}
+  - {qty: "6", part: "Resistors from 1 kΩ to 1 MΩ", purpose: "Timing and biasing"}
+  - {qty: "3", part: "1 µF capacitor", purpose: "Flicker timing"}
+  - {qty: "1", part: "100 nF capacitor", purpose: "Microphone coupling"}
+  - {qty: "1", part: "Push button", purpose: "Relights the candle"}
+  - {qty: "1", part: "3 AA cell holder", purpose: "Power"}
+  - {qty: "1", part: "Paper or plastic candle tube", purpose: "Body"}
+faq:
+  - q: "Does it use real fire?"
+    a: "No, only an LED."
+  - q: "Why does loud noise sometimes switch it off?"
+    a: "The microphone senses sound too. Lower the sensitivity with the resistors."
+  - q: "Do I need programming?"
+    a: "No."
+  - q: "How is it relit?"
+    a: "By pressing the button."
+viva:
+  - q: "What is a Schmitt trigger?"
+    a: "A gate with two different switching levels for rising and falling input."
+  - q: "How does it form an oscillator?"
+    a: "A resistor from output to input charges and discharges a capacitor between the two levels."
+  - q: "Why combine three oscillators?"
+    a: "Their different rates add into an uneven pattern that looks like a flame."
+  - q: "How does the microphone detect a blow?"
+    a: "Air moving on it produces a voltage which is amplified."
+  - q: "What is a latch?"
+    a: "A circuit that remembers its state until changed."
+  - q: "Why is a coupling capacitor used?"
+    a: "It passes the changing signal and blocks the DC bias."
+  - q: "Why does an electret microphone need a resistor to supply?"
+    a: "Its internal transistor needs a bias current."
+included: [support, viva-help]
+description:
+  overview: "A safe flameless candle that flickers and can be blown out."
+  features:
+    - "Natural looking flicker"
+    - "Blow to switch off"
+    - "Button to relight"
+    - "Battery powered"
+    - "Fits inside a paper candle"
+  tech: "CD40106 oscillators and latch, electret microphone with transistor amplifier and a warm LED. A small microcontroller version is an optional extension."
+  steps:
+    - "Build one oscillator and test it"
+    - "Add the other two and mix them into the LED driver"
+    - "Build the microphone amplifier"
+    - "Make the latch and relight button"
+    - "Tune the blow sensitivity"
+    - "Fit into the candle body"
+  learn:
+    - "Schmitt trigger oscillators"
+    - "Signal amplification"
+    - "Latching logic"
+    - "Product assembly"

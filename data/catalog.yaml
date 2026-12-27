@@ -57,7 +57,14 @@ hidden_projects:
 #   - {category: hardware, id: 2, section: iot}
 overrides:
   - {category: hardware, id: 2, section: iot}                  # Anti-theft Flooring: ESP32-CAM + website
-  - {category: hardware, id: 51, section: basic-electronics}   # Car Wiper: rain sensor + servo, not a robot
+  - {category: hardware, id: 51, section: motors-control}      # Car Wiper: rain sensor + servo, not a robot
+  - {category: hardware, id: 52, section: led-light-circuits}  # existing basic electronics projects, sorted into the new sections
+  - {category: hardware, id: 44, section: alarms-detectors}
+  - {category: hardware, id: 53, section: sound-games-gadgets}
+  - {category: hardware, id: 41, section: motors-control}
+  - {category: hardware, id: 47, section: motors-control}
+  - {category: hardware, id: 48, section: motors-control}
+  - {category: hardware, id: 49, section: motors-control}
   - {category: hardware, id: 20, section: water-irrigation}    # existing agriculture projects, sorted into the new sections
   - {category: hardware, id: 45, section: water-irrigation}
   - {category: hardware, id: 81, section: water-irrigation}
@@ -74,6 +81,13 @@ overrides:
   - {category: software, id: 7, section: network-security}          # Remote Work Security Toolkit
   - {category: software, id: 8, section: network-security}          # AI-Driven Cybersecurity Threat Hunting Tool
   - {category: software, id: 36, section: ai-automation}       # WhatsApp Retention Marketing for Cafés ("ai" would match AI/ML first)
+  - {category: software, id: 25, section: nlp-text}            # Resume Parser (existing AI / ML projects, sorted into the new sections)
+  - {category: software, id: 26, section: genai-llm}           # AI Video Summarization and Quiz Generation
+  - {category: software, id: 27, section: recommendation}      # AI-Powered Recommendation System
+  - {category: software, id: 28, section: genai-llm}           # Question and Answering System using RAG
+  - {category: software, id: 29, section: genai-llm}           # AI-Based Content Planner
+  - {category: software, id: 30, section: genai-llm}           # Keyword Research using GenAI
+  - {category: software, id: 31, section: computer-vision}     # PicQuery Reverse Image Search
 
 # Items shown as a service for businesses instead of a project guide
 # ("Service for businesses", demo call-to-action, no build facts).
@@ -107,10 +121,38 @@ domains:
         title: Other cyber security
         description: More cyber security projects.
         keywords: [security, cyber*, threat*, firewall*]
+      # AI / ML is split into 6 sections (after the cyber sections, so cyber
+      # projects that use ML stay there). New AI projects carry one group tag
+      # (generative ai / nlp / computer vision / predictive analytics /
+      # recommendation system / speech ai); "Other AI / ML" catches the rest.
+      - slug: genai-llm
+        title: Generative AI & LLM apps
+        description: Chatbots, RAG, AI agents and LLM tools for study, work and code.
+        keywords: [generative ai, genai, llm, rag, chatbot, ai agent*]
+      - slug: nlp-text
+        title: NLP & text analytics
+        description: Classifying, summarising, translating and grading text.
+        keywords: [nlp, natural language processing, text classification, sentiment*]
+      - slug: computer-vision
+        title: Computer vision
+        description: Face, gesture, object and document recognition from cameras and images.
+        keywords: [computer vision, image classification, object detection, ocr, opencv]
+      - slug: predictive-analytics
+        title: Prediction & analytics
+        description: Machine learning models that forecast, score and estimate from data.
+        keywords: [predictive analytics, forecasting, regression, classification model]
+      - slug: recommendation
+        title: Recommendation systems
+        description: Engines that suggest films, courses, recipes, music and products.
+        keywords: [recommendation system, recommender*, recommend*]
+      - slug: speech-audio
+        title: Speech & audio AI
+        description: Voice assistants, speech emotion, pronunciation and sound recognition.
+        keywords: [speech ai, speech recognition, voice assistant, audio classification]
       - slug: ai-ml
-        title: AI / ML projects
-        description: Machine learning, generative AI, RAG, recommendation and computer-vision projects.
-        keywords: [ai, ml, genai, machine learning, deep learning, rag, recommend*, nlp, computer vision, chatbot]
+        title: Other AI / ML projects
+        description: Other machine learning and AI projects.
+        keywords: [ai, ml, machine learning, deep learning]
       - slug: web-apps
         title: Web apps
         description: Websites and web applications — Django, Flask, React and full-stack builds.
@@ -171,8 +213,27 @@ domains:
         title: IoT projects
         description: ESP32 and cloud-connected smart systems for homes, cities and industry.
         keywords: [iot, esp32, thingspeak, blynk, firebase, cloud*, wi-fi, wifi]
+      # Basic electronics is split into 4 sections. New projects carry one group
+      # tag (led circuits / alarm circuits / sound and games / motor control);
+      # "Other basic electronics" catches the rest.
+      - slug: led-light-circuits
+        title: LED & light circuits
+        description: LED chasers, blinkers, dimmers, night lamps and light effects — great first builds.
+        keywords: [led circuits]
+      - slug: alarms-detectors
+        title: Alarms & detectors
+        description: Clap and touch switches, tripwires, rain, heat, water and metal detectors.
+        keywords: [alarm circuits]
+      - slug: sound-games-gadgets
+        title: Sound, games & gadgets
+        description: Buzz wire game, doorbell, mini piano, amplifier and other fun gadgets.
+        keywords: [sound and games]
+      - slug: motors-control
+        title: Motors & control
+        description: Motor speed control, fans, counters, trackers and automatic mechanisms.
+        keywords: [motor control]
       - slug: basic-electronics
-        title: Basic electronics
+        title: Other basic electronics
         description: Arduino and sensor projects — great first builds for beginners.
         keywords: [arduino*, ldr*, ir sensor, relay*, led*, sensor*, circuit*]
     fallback:

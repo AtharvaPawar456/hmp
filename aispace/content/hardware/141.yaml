@@ -1,0 +1,73 @@
+category: hardware
+id: 141
+name: Vibration Alarm
+highlight: "Sound a buzzer for a few seconds when a door or box is knocked."
+tags: [alarm circuits, piezo sensor, 555 timer, monostable, knock sensor, bc547]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  Knocks and shaking can be sensed with a thin piezo disc. The small voltage from the disc switches a transistor that triggers a 555 monostable, and the buzzer sounds for a few seconds. It is a good introduction to sensing and timed outputs.
+applications:
+  - "Door knock notifier"
+  - "Cupboard or box tamper warning"
+  - "Vehicle model alarm"
+  - "Sensor practicals"
+bom:
+  - {qty: "1", part: "Piezo disc", purpose: "Senses vibration"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Amplifies the pulse"}
+  - {qty: "1", part: "NE555 timer IC", purpose: "Monostable"}
+  - {qty: "1", part: "1 MΩ resistor", purpose: "Across the piezo disc"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "Holds the trigger high"}
+  - {qty: "1", part: "100 kΩ resistor", purpose: "Sets alarm time"}
+  - {qty: "1", part: "47 µF capacitor", purpose: "Sets alarm time"}
+  - {qty: "1", part: "Active buzzer", purpose: "Alarm"}
+  - {qty: "1", part: "9 V battery", purpose: "Power"}
+  - {qty: "1", part: "Zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "How long does it beep?"
+    a: "About five seconds with the listed values."
+  - q: "Can I set the sensitivity?"
+    a: "Yes, by adding a preset at the input."
+  - q: "Where should the disc be fixed?"
+    a: "Flat on the surface you want to protect."
+  - q: "Will footsteps trigger it?"
+    a: "Sometimes, if sensitivity is high."
+viva:
+  - q: "What is the piezoelectric effect?"
+    a: "Some materials produce voltage when stressed."
+  - q: "Why is a resistor across the disc?"
+    a: "To discharge it and reduce noise."
+  - q: "Why use a transistor?"
+    a: "The 555 trigger needs a clear fall below one third of supply."
+  - q: "What is the alarm time formula?"
+    a: "T is about 1.1 times R times C."
+  - q: "What is it here?"
+    a: "About 5.2 seconds."
+  - q: "Can the disc produce high voltage?"
+    a: "Yes on a hard hit, so a protective Zener diode is wise."
+  - q: "Why monostable and not astable?"
+    a: "We want one timed output for each event."
+included: [support, viva-help]
+description:
+  overview: "A vibration triggered timed alarm."
+  features:
+    - "Detects knocks"
+    - "Timed buzzer"
+    - "Automatic reset"
+    - "Small sensor"
+    - "Battery powered"
+  tech: "Piezo disc, transistor stage, NE555 monostable and buzzer."
+  steps:
+    - "Test the piezo disc with a meter or LED"
+    - "Build the monostable"
+    - "Add the transistor trigger"
+    - "Attach the disc to a surface"
+    - "Tune sensitivity"
+    - "Box the circuit"
+  learn:
+    - "Piezoelectric sensing"
+    - "Monostable timers"
+    - "Signal thresholds"
+    - "Mounting sensors"

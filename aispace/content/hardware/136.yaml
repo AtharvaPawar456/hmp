@@ -1,0 +1,73 @@
+category: hardware
+id: 136
+name: Heat Sensor Alarm
+highlight: "Warn with a buzzer when the temperature rises above a set level."
+tags: [alarm circuits, thermistor, lm358, comparator, temperature alarm, hysteresis]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  Overheating can damage devices and materials. This alarm uses an NTC thermistor in a voltage divider and an op amp as a comparator, which sounds a buzzer when the temperature crosses a level set by a preset. It introduces sensing and threshold design.
+applications:
+  - "Appliance overheating demonstrations"
+  - "Storage box temperature warning"
+  - "Lab practicals"
+  - "Instrumentation basics"
+bom:
+  - {qty: "1", part: "10 kΩ NTC thermistor", purpose: "Temperature sensor"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "Forms the divider"}
+  - {qty: "1", part: "10 kΩ preset", purpose: "Sets the alarm level"}
+  - {qty: "1", part: "LM358 op amp IC", purpose: "Comparator"}
+  - {qty: "1", part: "220 kΩ resistor", purpose: "Adds hysteresis"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Drives the buzzer"}
+  - {qty: "1", part: "Active buzzer", purpose: "Alarm"}
+  - {qty: "1", part: "Red LED with 470 Ω resistor", purpose: "Visual warning"}
+  - {qty: "1", part: "9 V battery", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and wires", purpose: "Assembly"}
+faq:
+  - q: "Can it show the temperature value?"
+    a: "No. It only warns above a set point."
+  - q: "How do I set the level?"
+    a: "Warm the sensor to the wanted temperature beside a thermometer and turn the preset."
+  - q: "Can it detect a fire?"
+    a: "It is a learning model, not a certified fire alarm."
+  - q: "Can I use a different sensor?"
+    a: "An LM35 is a good alternative."
+viva:
+  - q: "What is an NTC thermistor?"
+    a: "A resistor whose resistance falls as temperature rises."
+  - q: "What does a comparator do?"
+    a: "It compares two voltages and drives its output high or low."
+  - q: "Why add hysteresis?"
+    a: "To stop the buzzer chattering near the threshold."
+  - q: "How is hysteresis made?"
+    a: "With a resistor giving positive feedback from output to the non inverting input."
+  - q: "Why is the thermistor response not linear?"
+    a: "Its resistance changes roughly exponentially with temperature."
+  - q: "What is self heating?"
+    a: "Current through the sensor warms it slightly and causes error."
+  - q: "Why drive the buzzer through a transistor?"
+    a: "To protect the op amp and supply enough current."
+included: [support, viva-help]
+description:
+  overview: "A temperature threshold alarm with a thermistor and comparator."
+  features:
+    - "Adjustable trip point"
+    - "Buzzer and LED warning"
+    - "No chattering thanks to hysteresis"
+    - "Sensor on a lead"
+    - "Battery powered"
+  tech: "NTC thermistor divider, LM358 comparator with hysteresis and a transistor buzzer driver."
+  steps:
+    - "Measure thermistor resistance at room temperature"
+    - "Build the divider"
+    - "Wire the comparator and preset"
+    - "Add the buzzer driver"
+    - "Calibrate with a thermometer"
+    - "Test with warm air"
+  learn:
+    - "Temperature sensing"
+    - "Comparators"
+    - "Hysteresis"
+    - "Calibration"

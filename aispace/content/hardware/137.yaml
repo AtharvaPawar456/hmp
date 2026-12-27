@@ -1,0 +1,70 @@
+category: hardware
+id: 137
+name: Rain Alarm
+highlight: "Beep as soon as water drops bridge a sensor plate."
+tags: [alarm circuits, rain sensor, bc547, darlington, buzzer, water sensing]
+difficulty: beginner
+time: "2-3 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  This alarm warns you to bring in clothes when it starts to rain. A sensor plate has two sets of copper tracks close together, and water across them lets a tiny current flow. Two transistors amplify that current and sound a buzzer.
+applications:
+  - "Clothes drying area"
+  - "Open terrace warning"
+  - "Window left open reminder"
+  - "Sensor demonstrations"
+bom:
+  - {qty: "1", part: "Rain sensor plate or zero PCB with interleaved tracks", purpose: "Detects water"}
+  - {qty: "2", part: "BC547 transistor", purpose: "Darlington current amplifier"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "Protects the base"}
+  - {qty: "1", part: "100 kΩ resistor", purpose: "Keeps the base low when dry"}
+  - {qty: "1", part: "Active buzzer", purpose: "Sound alert"}
+  - {qty: "1", part: "LED with 470 Ω resistor", purpose: "Visual alert"}
+  - {qty: "1", part: "9 V battery with switch", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Where should the plate be kept?"
+    a: "Outside, tilted so water runs off, with the circuit kept dry indoors."
+  - q: "Why does it keep beeping after rain stops?"
+    a: "The plate is still wet. Wipe it dry."
+  - q: "Will dew trigger it?"
+    a: "It can."
+  - q: "Is it safe?"
+    a: "Yes, it runs on a small battery."
+viva:
+  - q: "Why does water conduct here?"
+    a: "Dissolved salts and impurities give ions that carry current."
+  - q: "What is a Darlington pair?"
+    a: "Two transistors connected so their current gains multiply."
+  - q: "Why is it needed?"
+    a: "The current through water is very small."
+  - q: "What is the base resistor to ground for?"
+    a: "To stop false triggering when nothing is connected."
+  - q: "Why do the tracks corrode over time?"
+    a: "Electrolysis when current flows through wet tracks."
+  - q: "How can corrosion be reduced?"
+    a: "Use coated or plated tracks and power it only when needed."
+  - q: "What is the turn on voltage of a Darlington pair?"
+    a: "About 1.2 to 1.4 V."
+included: [support, viva-help]
+description:
+  overview: "A rain warning circuit using a touch type water sensor and transistors."
+  features:
+    - "Instant buzzer on rain"
+    - "LED indication"
+    - "Very low standby current"
+    - "Few parts"
+    - "Battery powered"
+  tech: "Interleaved track sensor, BC547 Darlington pair and buzzer."
+  steps:
+    - "Prepare the sensor plate"
+    - "Build the transistor stage"
+    - "Add buzzer and LED"
+    - "Test with water drops"
+    - "Place the circuit in a dry box"
+  learn:
+    - "Conduction in water"
+    - "Darlington amplification"
+    - "Sensor placement"
+    - "Soldering practice"

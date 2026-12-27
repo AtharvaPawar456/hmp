@@ -1,0 +1,74 @@
+category: hardware
+id: 143
+name: Buzz Wire Game
+highlight: "Guide a loop along a bent wire without touching it."
+tags: [sound and games, buzz wire game, 555 timer, monostable, buzzer, exhibition]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  The buzz wire game tests a steady hand. When the loop touches the bent wire, it completes a circuit that triggers a timer, so the buzzer and LED stay on long enough to be noticed. It is a popular stall at exhibitions.
+applications:
+  - "College fest game stalls"
+  - "Science exhibitions"
+  - "Hand steadiness challenges"
+  - "Teaching switches"
+bom:
+  - {qty: "1", part: "Thick bare copper or steel wire", purpose: "Bent game track"}
+  - {qty: "1", part: "Wire loop with handle", purpose: "Player wand"}
+  - {qty: "1", part: "NE555 timer IC", purpose: "Stretches the buzz"}
+  - {qty: "1", part: "Active buzzer", purpose: "Sound"}
+  - {qty: "1", part: "Red LED with 470 Ω resistor", purpose: "Light"}
+  - {qty: "1", part: "100 kΩ resistor", purpose: "Sets buzz time"}
+  - {qty: "1", part: "10 µF capacitor", purpose: "Sets buzz time"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "Holds the trigger high"}
+  - {qty: "1", part: "6 V battery pack with switch", purpose: "Power"}
+  - {qty: "1", part: "Wooden or cardboard base", purpose: "Stand"}
+faq:
+  - q: "Is it safe to touch?"
+    a: "Yes, it runs on small batteries."
+  - q: "Why does a brief touch still buzz?"
+    a: "The timer keeps the output on for about a second."
+  - q: "Can I count mistakes?"
+    a: "Yes, with a counter and display as an extension."
+  - q: "Can the track be made harder?"
+    a: "Yes, bend it more or use a smaller loop."
+viva:
+  - q: "How is the circuit completed?"
+    a: "The loop touching the wire joins the trigger to ground."
+  - q: "Why use a monostable timer?"
+    a: "To turn a very short touch into a clear pulse."
+  - q: "What is the pulse time here?"
+    a: "About 1.1 seconds."
+  - q: "What is the role of the pull up resistor?"
+    a: "It keeps the trigger high until a touch."
+  - q: "Which mode is the 555 in?"
+    a: "Monostable."
+  - q: "Why is a low voltage used?"
+    a: "Players touch the metal."
+  - q: "How would you add a winner signal?"
+    a: "A contact at the end of the track that lights another LED."
+included: [support, viva-help]
+description:
+  overview: "A skill game with sound and light on every touch."
+  features:
+    - "Buzz and light on contact"
+    - "Clear pulse even for quick touches"
+    - "Custom track shape"
+    - "Battery powered"
+    - "Easy to carry"
+  tech: "Bent wire track, loop wand, NE555 monostable, buzzer and LED."
+  steps:
+    - "Shape and fix the wire track"
+    - "Make the loop and handle"
+    - "Build the timer circuit"
+    - "Connect the track and wand"
+    - "Test and decorate"
+  learn:
+    - "Switch contacts"
+    - "Monostable pulses"
+    - "Mechanical construction"
+    - "Circuit testing"
+safety: >-
+  Use only battery power. Cover sharp wire ends with tape and take care while cutting and bending wire.

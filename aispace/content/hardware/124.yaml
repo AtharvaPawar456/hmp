@@ -1,0 +1,73 @@
+category: hardware
+id: 124
+name: Automatic Night Lamp
+highlight: "Switch an LED lamp on automatically after dark using an LDR and a transistor."
+tags: [led circuits, ldr, bc547, voltage divider, night lamp, sensor]
+difficulty: beginner
+time: "2-4 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  This lamp turns on by itself when the room or street gets dark. A light dependent resistor and a preset form a voltage divider, and a transistor switches the LEDs when the divider voltage rises in darkness. It teaches how a simple sensor can control a load.
+applications:
+  - "Bedroom night lamps"
+  - "Staircase marker lights"
+  - "Model street lighting"
+  - "Sensor learning kits"
+bom:
+  - {qty: "1", part: "LDR", purpose: "Senses light"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Switches the LEDs"}
+  - {qty: "1", part: "100 kΩ preset", purpose: "Sets the darkness level"}
+  - {qty: "1", part: "4.7 kΩ resistor", purpose: "Protects the transistor base"}
+  - {qty: "4", part: "White LED", purpose: "Lamp"}
+  - {qty: "4", part: "330 Ω resistor", purpose: "LED current limit"}
+  - {qty: "1", part: "9 V battery or DC adapter", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Will it work with a mains bulb?"
+    a: "Only through a relay module in a closed box under supervision. The default build uses LEDs."
+  - q: "Why does it switch on in daylight indoors?"
+    a: "The preset needs adjusting for your light level."
+  - q: "Does the lamp's own light affect it?"
+    a: "It can cause flicker, so keep the LDR facing away from the LEDs."
+  - q: "Is programming needed?"
+    a: "No."
+viva:
+  - q: "What is an LDR?"
+    a: "A resistor whose resistance falls as light increases."
+  - q: "What is a voltage divider?"
+    a: "Two resistances in series that split the supply voltage in proportion to their values."
+  - q: "Where is the LDR placed here?"
+    a: "Between the base network and ground, so the base voltage rises in the dark."
+  - q: "At about what voltage does the transistor turn on?"
+    a: "When base to emitter voltage is about 0.6 to 0.7 V."
+  - q: "What are cut off and saturation?"
+    a: "Fully off and fully on states used when a transistor is a switch."
+  - q: "Why is a base resistor needed?"
+    a: "To limit base current."
+  - q: "How can flicker near the threshold be removed?"
+    a: "By adding hysteresis, for example with a comparator or Schmitt trigger."
+included: [support, viva-help]
+description:
+  overview: "An automatic night lamp using a light sensor and transistor switch."
+  features:
+    - "Automatic on at dusk"
+    - "Adjustable light threshold"
+    - "Low voltage LED lamp"
+    - "Low parts count"
+    - "Optional relay output"
+  tech: "LDR voltage divider, a BC547 transistor switch and white LEDs. A relay module output or an Arduino version can be added as an extension."
+  steps:
+    - "Measure LDR resistance in light and dark"
+    - "Build the voltage divider"
+    - "Add the transistor stage"
+    - "Connect the LEDs"
+    - "Adjust the preset"
+    - "Fit it in a small case"
+  learn:
+    - "Light sensors"
+    - "Voltage dividers"
+    - "Transistor as a switch"
+    - "Setting thresholds"
+safety: >-
+  The default build runs on low voltage with LEDs. If a mains lamp is switched, use a relay module in a closed box and work under supervision.

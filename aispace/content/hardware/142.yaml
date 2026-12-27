@@ -1,0 +1,72 @@
+category: hardware
+id: 142
+name: Panic Alarm
+highlight: "Start a loud latching siren with one press of a button."
+tags: [alarm circuits, panic button, scr latch, 555 timer, siren, speaker]
+difficulty: beginner
+time: "4-6 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  A panic alarm must keep sounding even if the button is released. A silicon controlled rectifier latches the power on after one press, and two 555 timers create a rising and falling siren tone. A separate reset switch stops it.
+applications:
+  - "Home emergency call for help"
+  - "Shop counter alarm model"
+  - "Lab demonstration"
+  - "Learning latches"
+bom:
+  - {qty: "1", part: "BT169 SCR", purpose: "Latches the siren on"}
+  - {qty: "2", part: "NE555 timer IC", purpose: "Tone and sweep generators"}
+  - {qty: "1", part: "Push button (normally open)", purpose: "Panic button"}
+  - {qty: "1", part: "Push button (normally closed)", purpose: "Reset"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Speaker driver"}
+  - {qty: "1", part: "8 Ω speaker with 47 Ω series resistor", purpose: "Siren sound"}
+  - {qty: "8", part: "Resistors (1 kΩ to 100 kΩ)", purpose: "Timing and gate"}
+  - {qty: "3", part: "Capacitors (10 nF to 47 µF)", purpose: "Timing and coupling"}
+  - {qty: "1", part: "6 V battery pack", purpose: "Power"}
+  - {qty: "1", part: "Zero PCB and box", purpose: "Assembly"}
+faq:
+  - q: "Does it call anyone?"
+    a: "No, it only makes a local sound."
+  - q: "How is it stopped?"
+    a: "With the reset button."
+  - q: "Can the button be far away?"
+    a: "Yes, on a pair of wires."
+  - q: "How loud is it?"
+    a: "Loud enough for a room. A piezo siren module is louder."
+viva:
+  - q: "What is an SCR?"
+    a: "A four layer device that stays on once triggered."
+  - q: "How is it turned off?"
+    a: "By breaking the current through it."
+  - q: "How is the siren effect made?"
+    a: "A slow 555 changes the control voltage of the fast 555, shifting its pitch."
+  - q: "What does pin 5 of the 555 do?"
+    a: "It is the control voltage input that changes the switching levels."
+  - q: "Why is a gate resistor used?"
+    a: "To limit gate current and avoid false triggering."
+  - q: "Why a transistor for the speaker?"
+    a: "To carry the speaker current."
+  - q: "Why is reliability important here?"
+    a: "An alarm must work when needed, so test it regularly."
+included: [support, viva-help]
+description:
+  overview: "A one press siren with latching and reset."
+  features:
+    - "Single press activation"
+    - "Latches until reset"
+    - "Sweeping siren tone"
+    - "Remote button option"
+    - "Battery powered"
+  tech: "BT169 SCR latch, two NE555 timers, transistor driver and speaker."
+  steps:
+    - "Build the tone oscillator"
+    - "Add the slow sweep timer"
+    - "Add the SCR latch and buttons"
+    - "Test latching and reset"
+    - "Box it with a clear button"
+  learn:
+    - "Latching circuits"
+    - "Frequency modulation"
+    - "Speaker driving"
+    - "Reliability testing"

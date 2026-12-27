@@ -1,0 +1,72 @@
+category: hardware
+id: 145
+name: Electronic Doorbell
+highlight: "Make a doorbell tone with a 555 timer and a push button."
+tags: [sound and games, 555 timer, doorbell, astable, tone generator, speaker]
+difficulty: beginner
+time: "2-3 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  A doorbell is a neat use of an oscillator. A 555 timer in astable mode produces an audio frequency tone while the button is pressed, and a capacitor can make the sound continue briefly. Changing resistor or capacitor values changes the pitch.
+applications:
+  - "Battery doorbells"
+  - "Quiz buzzers"
+  - "Desk call bells"
+  - "Sound experiments"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Tone generator"}
+  - {qty: "1", part: "Push button", purpose: "Bell switch"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "R1"}
+  - {qty: "1", part: "47 kΩ resistor", purpose: "R2"}
+  - {qty: "1", part: "10 nF capacitor", purpose: "Sets pitch"}
+  - {qty: "1", part: "100 µF capacitor", purpose: "Speaker coupling"}
+  - {qty: "1", part: "47 Ω 0.5 W resistor", purpose: "Protects the timer output"}
+  - {qty: "1", part: "8 Ω speaker", purpose: "Sound"}
+  - {qty: "1", part: "6 V battery pack", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB", purpose: "Assembly"}
+faq:
+  - q: "Can it replace a mains doorbell?"
+    a: "Use it as a separate battery bell. Do not connect it to mains bell wiring."
+  - q: "Can I change the tone?"
+    a: "Yes, change R2 or the capacitor."
+  - q: "Can it play a tune?"
+    a: "Not with one 555. A melody IC or microcontroller can."
+  - q: "Is it loud?"
+    a: "Moderate, enough for a small home."
+viva:
+  - q: "Which mode is the 555 in?"
+    a: "Astable."
+  - q: "What frequency do these values give?"
+    a: "About 1.4 kHz."
+  - q: "What is the human hearing range?"
+    a: "Roughly 20 Hz to 20 kHz."
+  - q: "How does increasing capacitance affect pitch?"
+    a: "The pitch becomes lower."
+  - q: "Why is a coupling capacitor used?"
+    a: "To keep DC out of the speaker."
+  - q: "Why add a resistor in series with the speaker?"
+    a: "To keep the output current within the timer's limit."
+  - q: "How could the sound last after release?"
+    a: "A capacitor and resistor on the reset pin hold it high for a while."
+included: [support, viva-help]
+description:
+  overview: "A simple push button tone doorbell."
+  features:
+    - "Sound on press"
+    - "Adjustable pitch"
+    - "Short sound tail option"
+    - "Battery powered"
+    - "Small size"
+  tech: "NE555 astable circuit, push button and speaker."
+  steps:
+    - "Build the astable on a breadboard"
+    - "Calculate and check the tone"
+    - "Add the button and speaker"
+    - "Try different values"
+    - "Move to a PCB and box it"
+  learn:
+    - "Audio oscillators"
+    - "Frequency calculation"
+    - "Speaker interfacing"
+    - "PCB assembly"

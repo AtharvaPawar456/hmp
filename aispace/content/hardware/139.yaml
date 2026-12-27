@@ -1,0 +1,71 @@
+category: hardware
+id: 139
+name: Dry Soil Indicator
+highlight: "Light an LED when the soil in a pot is too dry."
+tags: [alarm circuits, soil moisture, bc547, probes, plant watering, indicator]
+difficulty: beginner
+time: "2-3 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  Potted plants often suffer because watering is forgotten. Two probes in the soil and a transistor form a simple moisture indicator. Wet soil conducts and keeps the LED off, while dry soil lets the LED glow as a reminder to water.
+applications:
+  - "House plants"
+  - "Balcony garden pots"
+  - "School garden corners"
+  - "Sensor demonstrations"
+bom:
+  - {qty: "2", part: "Metal probes (stainless steel or galvanised nails)", purpose: "Sense soil moisture"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Switch"}
+  - {qty: "1", part: "100 kΩ preset", purpose: "Sets the dryness level"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "Protects the base"}
+  - {qty: "1", part: "Red LED", purpose: "Dry indicator"}
+  - {qty: "1", part: "470 Ω resistor", purpose: "LED current limit"}
+  - {qty: "1", part: "Push button", purpose: "Powers the circuit only while checking"}
+  - {qty: "1", part: "6 V battery pack", purpose: "Power"}
+  - {qty: "1", part: "Zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Does it water the plant?"
+    a: "No, it only indicates."
+  - q: "Why press a button to check?"
+    a: "It saves the battery and slows probe corrosion."
+  - q: "Do all soils read the same?"
+    a: "No, so set the preset for your pot."
+  - q: "Can I add a buzzer?"
+    a: "Yes."
+viva:
+  - q: "Why does wet soil conduct better?"
+    a: "Water dissolves salts which carry current."
+  - q: "Where are the probes connected?"
+    a: "Between the base and ground, so wet soil pulls the base low and turns the transistor off."
+  - q: "What happens in dry soil?"
+    a: "Probe resistance is high, the base voltage rises and the LED glows."
+  - q: "Why is a preset used?"
+    a: "To set the switching point."
+  - q: "What causes probe corrosion?"
+    a: "Electrolysis from DC current in moist soil."
+  - q: "What affects the reading besides water?"
+    a: "Fertiliser salts, soil type and probe spacing."
+  - q: "How could it be made more accurate?"
+    a: "With a capacitive moisture sensor and a comparator."
+included: [support, viva-help]
+description:
+  overview: "A low cost indicator showing when a pot needs water."
+  features:
+    - "LED glows for dry soil"
+    - "Adjustable level"
+    - "Press to check"
+    - "Battery powered"
+    - "Very simple"
+  tech: "Two soil probes, a preset, a BC547 transistor and an LED."
+  steps:
+    - "Build the transistor circuit"
+    - "Attach the probes"
+    - "Test in dry and wet soil"
+    - "Adjust the preset"
+    - "Mount on a small stick or box"
+  learn:
+    - "Voltage dividers"
+    - "Conductive sensing"
+    - "Corrosion"
+    - "Calibration"

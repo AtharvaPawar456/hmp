@@ -1,0 +1,74 @@
+category: hardware
+id: 135
+name: Touch Switch
+highlight: "Switch a light on for a set time with a touch of a finger."
+tags: [alarm circuits, touch switch, 555 timer, monostable, low voltage, timer]
+difficulty: beginner
+time: "2-3 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  A touch switch needs no moving parts. The trigger pin of a 555 timer is held high by a very large resistor, and touching a small metal plate pulls it low for an instant. The timer then lights an LED lamp for a fixed time and switches off by itself.
+applications:
+  - "Stair or passage lamps"
+  - "Bedside night light"
+  - "Exhibit push points"
+  - "Timer learning"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Monostable timer"}
+  - {qty: "1", part: "Small metal plate or coin", purpose: "Touch point"}
+  - {qty: "1", part: "3.3 MΩ resistor", purpose: "Holds the trigger high"}
+  - {qty: "1", part: "100 kΩ resistor", purpose: "Sets on time"}
+  - {qty: "1", part: "100 µF capacitor", purpose: "Sets on time"}
+  - {qty: "1", part: "10 nF capacitor", purpose: "Steadies the control pin"}
+  - {qty: "2", part: "White LED", purpose: "Lamp"}
+  - {qty: "2", part: "330 Ω resistor", purpose: "LED current limit"}
+  - {qty: "1", part: "9 V battery", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and wires", purpose: "Assembly"}
+faq:
+  - q: "Is it safe to touch?"
+    a: "Yes, when it runs from a battery. The plate must connect only to the low voltage circuit."
+  - q: "How long does the light stay on?"
+    a: "About 11 seconds with the listed values."
+  - q: "Why does it trigger on its own sometimes?"
+    a: "Electrical noise can pull the pin low. Use a short wire to the plate or a smaller pull up resistor."
+  - q: "Can it toggle instead?"
+    a: "Yes, with an added flip flop."
+viva:
+  - q: "What is a monostable circuit?"
+    a: "One with one stable state that produces a single timed pulse when triggered."
+  - q: "What is the on time formula?"
+    a: "T is about 1.1 times R times C."
+  - q: "When does the 555 trigger?"
+    a: "When pin 2 falls below one third of the supply."
+  - q: "Why is such a large resistor used?"
+    a: "So a tiny current through the body can pull the pin low."
+  - q: "How does a finger trigger it?"
+    a: "The body picks up and leaks charge, which disturbs the high impedance input."
+  - q: "How can the time be increased?"
+    a: "Use a larger resistor or capacitor."
+  - q: "Why use the control pin capacitor?"
+    a: "To filter noise on the internal reference."
+included: [support, viva-help]
+description:
+  overview: "A finger touch timed lamp using a 555 monostable."
+  features:
+    - "Touch to switch on"
+    - "Automatic switch off"
+    - "Adjustable time"
+    - "No mechanical button"
+    - "Battery powered"
+  tech: "NE555 monostable with a high resistance trigger input, touch plate and LEDs."
+  steps:
+    - "Build the monostable"
+    - "Test by shorting trigger to ground briefly"
+    - "Add the touch plate"
+    - "Set the on time"
+    - "Mount the plate on a box"
+  learn:
+    - "Monostable timing"
+    - "High impedance inputs"
+    - "Noise effects"
+    - "RC calculation"
+safety: >-
+  Run this from a battery. The touch plate must only ever connect to the low voltage circuit, never to anything linked with mains.

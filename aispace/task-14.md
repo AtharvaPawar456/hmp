@@ -57,10 +57,10 @@ safety: >-                  # ONLY for builds using mains power (230 V), heaters
 
 ## Steps for Claude Opus (after the content is ready)
 
-- [ ] 1. Sonnet agent fills all batches (user runs it; user tells me when it's done).
-- [ ] 2. Validate every file: parses, required keys present, allowed values only, no `|`, no prices, name/id match the db. List problems and any `needs_review` items for the user.
-- [ ] 3. Back up the db; import: abstract, applications (one per line), bom (`qty | part | purpose`), faq / viva_qa (`q | a`), included; description → prodinfo in the guide format (only "rewrite" rows); safety note into prodinfo.
-- [ ] 4. Rebuild; check all 185 pages show the detail sections; link check; screenshots of a few pages per category.
+- [x] 1. Sonnet agent fills all batches (user runs it; user tells me when it's done).
+- [x] 2. Validate every file: parses, required keys present, allowed values only, no `|`, no prices, name/id match the db. List problems and any `needs_review` items for the user.
+- [x] 3. Back up the db; import: abstract, applications (one per line), bom (`qty | part | purpose`), faq / viva_qa (`q | a`), included; description → prodinfo in the guide format (only "rewrite" rows); safety note into prodinfo.
+- [x] 4. Rebuild; check all 185 pages show the detail sections; link check; screenshots of a few pages per category.
 - [ ] 5. **Ask the user before publishing**, then commit + push the site and check live.
 - [ ] 6. Close task.
 
@@ -356,32 +356,40 @@ New projects: write **everything**, in the **Part B format** (highlight, tags, d
 
 | # | Batch | ID | Group tag | Project | Brief | Care | Output file | Done |
 |---|---|---|---|---|---|---|---|---|
-| 1 | B17 | 122 | led circuits | LED Chaser | Running lights built with a 555 timer and a 4017 counter. | - | `aispace/content/hardware/122.yaml` | [ ] |
-| 2 | B17 | 123 | led circuits | Traffic Light Sequencer | Cycle red, yellow and green with adjustable timing. | - | `aispace/content/hardware/123.yaml` | [ ] |
-| 3 | B17 | 124 | led circuits | Automatic Night Lamp | An LDR and transistor switch a light on after dark. | safety: if it switches a mains lamp, it must go through a relay module in a closed box under supervision; the default build uses an LED lamp on low voltage. | `aispace/content/hardware/124.yaml` | [ ] |
-| 4 | B17 | 125 | led circuits | LED Blinker | A first astable circuit using a 555 or two transistors. | - | `aispace/content/hardware/125.yaml` | [ ] |
-| 5 | B17 | 126 | led circuits | LED Dimmer | Control brightness with PWM. | - | `aispace/content/hardware/126.yaml` | [ ] |
-| 6 | B17 | 127 | led circuits | RGB Colour Mixer | Blend colours with three potentiometers. | - | `aispace/content/hardware/127.yaml` | [ ] |
-| 7 | B17 | 128 | led circuits | Electronic Candle | A flickering LED that can be blown out. | - | `aispace/content/hardware/128.yaml` | [ ] |
-| 8 | B17 | 129 | led circuits | Police Siren Light | Alternating red and blue flashes. | - | `aispace/content/hardware/129.yaml` | [ ] |
-| 9 | B17 | 130 | led circuits | Music Reactive LEDs | Lights that pulse with sound. | - | `aispace/content/hardware/130.yaml` | [ ] |
-| 10 | B17 | 131 | led circuits | Emergency Light | Turn on a battery lamp during a power cut. | safety: power-cut sensing uses a low-voltage DC adapter output, never mains directly; correct Li-ion/lead-acid charging and a fuse. | `aispace/content/hardware/131.yaml` | [ ] |
-| 11 | B17 | 132 | alarm circuits | Clap Switch | Toggle a load with two claps. | safety: the default load is low voltage; a mains load only through a relay module in a closed box under supervision. | `aispace/content/hardware/132.yaml` | [ ] |
-| 12 | B17 | 133 | alarm circuits | Laser Tripwire Alarm | Sound a buzzer when a beam is broken. | safety: use a low-power (class 1/2) laser module and never point it at eyes. | `aispace/content/hardware/133.yaml` | [ ] |
-| 13 | B17 | 134 | alarm circuits | Door Open Alarm | A magnetic switch triggers a chime. | - | `aispace/content/hardware/134.yaml` | [ ] |
-| 14 | B17 | 135 | alarm circuits | Touch Switch | Turn a light on with a fingertip. | safety: the touch plate must only ever connect to the low-voltage circuit. | `aispace/content/hardware/135.yaml` | [ ] |
-| 15 | B17 | 136 | alarm circuits | Heat Sensor Alarm | A thermistor warns when temperature rises. | - | `aispace/content/hardware/136.yaml` | [ ] |
-| 16 | B18 | 137 | alarm circuits | Rain Alarm | Beep when water bridges a sensor plate. | - | `aispace/content/hardware/137.yaml` | [ ] |
-| 17 | B18 | 138 | alarm circuits | Water Overflow Buzzer | A simple transistor probe for tanks. | - | `aispace/content/hardware/138.yaml` | [ ] |
-| 18 | B18 | 139 | alarm circuits | Dry Soil Indicator | Light an LED when a plant needs water. | Don't use the words irrigation, farm or crop in tags (they route to the agriculture sections). | `aispace/content/hardware/139.yaml` | [ ] |
-| 19 | B18 | 140 | alarm circuits | Metal Detector | Find coins and nails with a coil oscillator. | - | `aispace/content/hardware/140.yaml` | [ ] |
-| 20 | B18 | 141 | alarm circuits | Vibration Alarm | Sense knocks on a door or box. | - | `aispace/content/hardware/141.yaml` | [ ] |
-| 21 | B18 | 142 | alarm circuits | Panic Alarm | A loud latching siren on one press. | Don't use the words elderly, health or patient in tags (they route to the medical section). | `aispace/content/hardware/142.yaml` | [ ] |
-| 22 | B18 | 143 | sound and games | Buzz Wire Game | Guide a loop along a wire without touching it. | - | `aispace/content/hardware/143.yaml` | [ ] |
-| 23 | B18 | 144 | sound and games | Battery Level Indicator | LEDs show remaining charge. | - | `aispace/content/hardware/144.yaml` | [ ] |
-| 24 | B18 | 145 | sound and games | Electronic Doorbell | A 555 tone generator with a push button. | - | `aispace/content/hardware/145.yaml` | [ ] |
-| 25 | B18 | 146 | sound and games | Mini Piano | Buttons play notes through a speaker. | - | `aispace/content/hardware/146.yaml` | [ ] |
-| 26 | B18 | 147 | sound and games | Small Audio Amplifier | Drive a speaker with an LM386. | - | `aispace/content/hardware/147.yaml` | [ ] |
-| 27 | B18 | 148 | motor control | DC Motor Speed and Direction Controller | Change speed with PWM and reverse with switches. | - | `aispace/content/hardware/148.yaml` | [ ] |
-| 28 | B18 | 149 | motor control | Temperature Controlled Fan | Start a small fan when it gets warm. | - | `aispace/content/hardware/149.yaml` | [ ] |
-| 29 | B18 | 150 | motor control | IR Object Counter Turnstile | Count and gate objects passing a sensor. | - | `aispace/content/hardware/150.yaml` | [ ] |
+| 1 | B17 | 122 | led circuits | LED Chaser | Running lights built with a 555 timer and a 4017 counter. | - | `aispace/content/hardware/122.yaml` | [x] |
+| 2 | B17 | 123 | led circuits | Traffic Light Sequencer | Cycle red, yellow and green with adjustable timing. | - | `aispace/content/hardware/123.yaml` | [x] |
+| 3 | B17 | 124 | led circuits | Automatic Night Lamp | An LDR and transistor switch a light on after dark. | safety: if it switches a mains lamp, it must go through a relay module in a closed box under supervision; the default build uses an LED lamp on low voltage. | `aispace/content/hardware/124.yaml` | [x] |
+| 4 | B17 | 125 | led circuits | LED Blinker | A first astable circuit using a 555 or two transistors. | - | `aispace/content/hardware/125.yaml` | [x] |
+| 5 | B17 | 126 | led circuits | LED Dimmer | Control brightness with PWM. | - | `aispace/content/hardware/126.yaml` | [x] |
+| 6 | B17 | 127 | led circuits | RGB Colour Mixer | Blend colours with three potentiometers. | - | `aispace/content/hardware/127.yaml` | [x] |
+| 7 | B17 | 128 | led circuits | Electronic Candle | A flickering LED that can be blown out. | - | `aispace/content/hardware/128.yaml` | [x] |
+| 8 | B17 | 129 | led circuits | Police Siren Light | Alternating red and blue flashes. | - | `aispace/content/hardware/129.yaml` | [x] |
+| 9 | B17 | 130 | led circuits | Music Reactive LEDs | Lights that pulse with sound. | - | `aispace/content/hardware/130.yaml` | [x] |
+| 10 | B17 | 131 | led circuits | Emergency Light | Turn on a battery lamp during a power cut. | safety: power-cut sensing uses a low-voltage DC adapter output, never mains directly; correct Li-ion/lead-acid charging and a fuse. | `aispace/content/hardware/131.yaml` | [x] |
+| 11 | B17 | 132 | alarm circuits | Clap Switch | Toggle a load with two claps. | safety: the default load is low voltage; a mains load only through a relay module in a closed box under supervision. | `aispace/content/hardware/132.yaml` | [x] |
+| 12 | B17 | 133 | alarm circuits | Laser Tripwire Alarm | Sound a buzzer when a beam is broken. | safety: use a low-power (class 1/2) laser module and never point it at eyes. | `aispace/content/hardware/133.yaml` | [x] |
+| 13 | B17 | 134 | alarm circuits | Door Open Alarm | A magnetic switch triggers a chime. | - | `aispace/content/hardware/134.yaml` | [x] |
+| 14 | B17 | 135 | alarm circuits | Touch Switch | Turn a light on with a fingertip. | safety: the touch plate must only ever connect to the low-voltage circuit. | `aispace/content/hardware/135.yaml` | [x] |
+| 15 | B17 | 136 | alarm circuits | Heat Sensor Alarm | A thermistor warns when temperature rises. | - | `aispace/content/hardware/136.yaml` | [x] |
+| 16 | B18 | 137 | alarm circuits | Rain Alarm | Beep when water bridges a sensor plate. | - | `aispace/content/hardware/137.yaml` | [x] |
+| 17 | B18 | 138 | alarm circuits | Water Overflow Buzzer | A simple transistor probe for tanks. | - | `aispace/content/hardware/138.yaml` | [x] |
+| 18 | B18 | 139 | alarm circuits | Dry Soil Indicator | Light an LED when a plant needs water. | Don't use the words irrigation, farm or crop in tags (they route to the agriculture sections). | `aispace/content/hardware/139.yaml` | [x] |
+| 19 | B18 | 140 | alarm circuits | Metal Detector | Find coins and nails with a coil oscillator. | - | `aispace/content/hardware/140.yaml` | [x] |
+| 20 | B18 | 141 | alarm circuits | Vibration Alarm | Sense knocks on a door or box. | - | `aispace/content/hardware/141.yaml` | [x] |
+| 21 | B18 | 142 | alarm circuits | Panic Alarm | A loud latching siren on one press. | Don't use the words elderly, health or patient in tags (they route to the medical section). | `aispace/content/hardware/142.yaml` | [x] |
+| 22 | B18 | 143 | sound and games | Buzz Wire Game | Guide a loop along a wire without touching it. | - | `aispace/content/hardware/143.yaml` | [x] |
+| 23 | B18 | 144 | sound and games | Battery Level Indicator | LEDs show remaining charge. | - | `aispace/content/hardware/144.yaml` | [x] |
+| 24 | B18 | 145 | sound and games | Electronic Doorbell | A 555 tone generator with a push button. | - | `aispace/content/hardware/145.yaml` | [x] |
+| 25 | B18 | 146 | sound and games | Mini Piano | Buttons play notes through a speaker. | - | `aispace/content/hardware/146.yaml` | [x] |
+| 26 | B18 | 147 | sound and games | Small Audio Amplifier | Drive a speaker with an LM386. | - | `aispace/content/hardware/147.yaml` | [x] |
+| 27 | B18 | 148 | motor control | DC Motor Speed and Direction Controller | Change speed with PWM and reverse with switches. | - | `aispace/content/hardware/148.yaml` | [x] |
+| 28 | B18 | 149 | motor control | Temperature Controlled Fan | Start a small fan when it gets warm. | - | `aispace/content/hardware/149.yaml` | [x] |
+| 29 | B18 | 150 | motor control | IR Object Counter Turnstile | Count and gate objects passing a sensor. | - | `aispace/content/hardware/150.yaml` | [x] |
+
+## Progress (2026-12-28)
+
+- Validation of all 262 files: 0 real problems. Decisions applied at import: `kit` dropped from `included` on 112 files (no page mentions a kit; `report` kept: pages have a "Report Contents" section); #36 (café service) imported without viva questions (the agent's `needs_review` question).
+- Imported (backup `dbbak/db.sqlite3.before-task14`): 185 updated, 77 inserted (software #57–104, hardware #122–150).
+- Rebuild: 422 pages, 23,109 links 0 broken; all 77 new projects in their intended sections; detail sections on all 262 pages; mobile 375 px OK.
+- Images attached for #57–104 and #122–140 (hmp_assets 5720adb). **#141–150 still on the placeholder.**
+- Note: 233 of the content files were already in the folder when the agriculture batch was published, and went into commit 04c9402 with it.

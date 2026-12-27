@@ -1,0 +1,72 @@
+category: hardware
+id: 150
+name: IR Object Counter Turnstile
+highlight: "Count objects passing a sensor and open a small gate for each one."
+tags: [motor control, object counter, ir sensor, servo, turnstile, arduino]
+difficulty: intermediate
+time: "6-10 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  Counting by hand is slow and often wrong. An infrared sensor detects each object, an Arduino Uno counts it, shows the total on a display and moves a servo arm to let it through. It teaches sensing, counting and simple motion control.
+applications:
+  - "Model production line counting"
+  - "Entry gate demonstrations"
+  - "Store item counting"
+  - "Embedded practicals"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Counts and controls"}
+  - {qty: "2", part: "IR obstacle sensor module", purpose: "Detects arrival and passage"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Moves the gate arm"}
+  - {qty: "1", part: "TM1637 four digit display", purpose: "Shows the count"}
+  - {qty: "1", part: "Push button", purpose: "Resets the count"}
+  - {qty: "1", part: "LED with 220 Ω resistor", purpose: "Shows gate open"}
+  - {qty: "1", part: "5 V 2 A adapter", purpose: "Servo and board supply"}
+  - {qty: "1", part: "Cardboard or acrylic gate model", purpose: "Turnstile body"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Connections"}
+faq:
+  - q: "Can it count people at a real door?"
+    a: "It is a model for small objects, not a certified counter."
+  - q: "Why two sensors?"
+    a: "So the gate closes only after the object has passed."
+  - q: "Is the count saved after power off?"
+    a: "Not unless you add saving to EEPROM."
+  - q: "Can bright sunlight affect it?"
+    a: "Yes, strong light can disturb IR sensors."
+viva:
+  - q: "How does an IR obstacle sensor work?"
+    a: "It sends infrared light and detects the reflection from an object."
+  - q: "Why is one object counted once only?"
+    a: "The code counts on the change from clear to blocked and waits until it clears."
+  - q: "What is debouncing?"
+    a: "Ignoring rapid false changes in a signal."
+  - q: "How is a servo controlled?"
+    a: "By the width of pulses sent about every 20 ms."
+  - q: "Why power the servo from a supply with enough current?"
+    a: "Current surges can reset the board."
+  - q: "Why must grounds be common?"
+    a: "So signals share the same reference."
+  - q: "How would you count in both directions?"
+    a: "By the order in which the two sensors are blocked."
+included: [support, viva-help]
+description:
+  overview: "An object counter with a servo gate and digital display."
+  features:
+    - "Counts each object once"
+    - "Digital count display"
+    - "Servo gate arm"
+    - "Reset button"
+    - "Open status LED"
+  tech: "Arduino Uno, IR sensor modules, SG90 servo and TM1637 display. A CD4026 counter with a seven segment display is a non programmed option."
+  steps:
+    - "Build the gate model"
+    - "Mount and adjust the sensors"
+    - "Wire the servo and display"
+    - "Write the counting code"
+    - "Add gate timing and reset"
+    - "Test with many objects"
+  learn:
+    - "Sensor interfacing"
+    - "Edge detection"
+    - "Servo control"
+    - "Mechanical fitting"

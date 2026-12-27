@@ -1,0 +1,73 @@
+category: hardware
+id: 147
+name: Small Audio Amplifier
+highlight: "Drive a small speaker with an LM386 audio amplifier."
+tags: [sound and games, lm386, audio amplifier, speaker, gain, filtering]
+difficulty: intermediate
+time: "4-6 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  A phone or microphone signal is too weak to drive a speaker well. This project builds a small amplifier with the LM386 IC, with a volume control, selectable gain and filtering to reduce noise. It teaches the basics of audio amplification.
+applications:
+  - "Portable mini speaker"
+  - "Intercom experiments"
+  - "Guitar practice amplifier model"
+  - "Audio electronics labs"
+bom:
+  - {qty: "1", part: "LM386 audio amplifier IC", purpose: "Amplifies the signal"}
+  - {qty: "1", part: "10 kΩ potentiometer", purpose: "Volume control"}
+  - {qty: "1", part: "8 Ω speaker", purpose: "Output"}
+  - {qty: "1", part: "220 µF capacitor", purpose: "Output coupling"}
+  - {qty: "1", part: "10 µF capacitor", purpose: "Sets gain and bypass"}
+  - {qty: "1", part: "10 Ω resistor with 47 nF capacitor", purpose: "Keeps the output stable"}
+  - {qty: "2", part: "100 µF and 100 nF capacitor", purpose: "Supply filtering"}
+  - {qty: "1", part: "3.5 mm audio socket", purpose: "Input"}
+  - {qty: "1", part: "9 V battery or adapter", purpose: "Power"}
+  - {qty: "1", part: "Zero PCB and box", purpose: "Assembly"}
+faq:
+  - q: "How loud is it?"
+    a: "Under one watt, suitable for a small room or desk."
+  - q: "Why is there humming or hiss?"
+    a: "Long input wires or poor grounding. Keep wires short."
+  - q: "Can it drive a big speaker?"
+    a: "Not loudly. Use a larger amplifier."
+  - q: "Can I connect a phone?"
+    a: "Yes, through the audio socket."
+viva:
+  - q: "What is the default gain of the LM386?"
+    a: "20, which is about 26 dB."
+  - q: "How is gain raised to 200?"
+    a: "By connecting a 10 µF capacitor between pins 1 and 8."
+  - q: "Why is an output capacitor needed?"
+    a: "The output sits at about half supply, and the capacitor blocks that DC."
+  - q: "What is the resistor and capacitor at the output for?"
+    a: "A Zobel network that prevents oscillation."
+  - q: "Why add supply decoupling?"
+    a: "To stop noise and instability."
+  - q: "What is distortion?"
+    a: "The output no longer matching the shape of the input."
+  - q: "What is clipping?"
+    a: "Flattening of peaks when the amplifier runs out of voltage range."
+included: [support, viva-help]
+description:
+  overview: "A compact low power audio amplifier with volume control."
+  features:
+    - "Volume knob"
+    - "Selectable gain"
+    - "Phone input"
+    - "Filtered supply"
+    - "Portable"
+  tech: "LM386 amplifier IC with coupling, gain and filtering parts and an 8 Ω speaker."
+  steps:
+    - "Study the LM386 pins"
+    - "Build the basic gain of 20 circuit"
+    - "Add volume and filtering"
+    - "Try the higher gain"
+    - "Solder and box it"
+    - "Test for noise and distortion"
+  learn:
+    - "Amplifier gain"
+    - "Coupling and decoupling"
+    - "Noise reduction"
+    - "Soldering"

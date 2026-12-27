@@ -1,0 +1,75 @@
+category: hardware
+id: 134
+name: Door Open Alarm
+highlight: "Play a chime tone when a door is opened, using a magnetic switch."
+tags: [alarm circuits, reed switch, 555 timer, door alarm, magnet, chime]
+difficulty: beginner
+time: "2-4 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  This alarm tells you when a door or drawer opens. A reed switch on the frame and a magnet on the door hold a 555 tone generator off while the door is closed. When the magnet moves away the timer starts and a speaker sounds.
+applications:
+  - "Home entry doors"
+  - "Shop doors"
+  - "Fridge door reminder"
+  - "Drawer monitoring"
+bom:
+  - {qty: "1", part: "Reed switch (normally open)", purpose: "Senses door position"}
+  - {qty: "1", part: "Small magnet", purpose: "Fixed on the door"}
+  - {qty: "1", part: "NE555 or CMOS 555 timer IC", purpose: "Tone generator"}
+  - {qty: "1", part: "8 Ω speaker", purpose: "Sound"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "Pulls the reset pin high"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "Timing R1"}
+  - {qty: "1", part: "47 kΩ resistor", purpose: "Timing R2"}
+  - {qty: "1", part: "10 nF capacitor", purpose: "Tone timing"}
+  - {qty: "1", part: "100 µF capacitor", purpose: "Speaker coupling"}
+  - {qty: "1", part: "47 Ω 0.5 W resistor", purpose: "Limits speaker current to protect the timer"}
+  - {qty: "1", part: "6 V battery pack with switch", purpose: "Power"}
+  - {qty: "1", part: "Small box and wires", purpose: "Housing"}
+faq:
+  - q: "Will it sound while the door stays open?"
+    a: "Yes, until the door closes or you switch it off."
+  - q: "Do I need to drill the door?"
+    a: "No, tape or small screws are enough."
+  - q: "How long do batteries last?"
+    a: "A CMOS 555 uses much less standby current and lasts longer."
+  - q: "Is it a full security system?"
+    a: "No, it is a simple local alert."
+viva:
+  - q: "How does a reed switch work?"
+    a: "Two thin metal strips inside glass touch when a magnet is near."
+  - q: "How is the tone kept off?"
+    a: "The closed reed switch holds the reset pin at ground."
+  - q: "What happens when the door opens?"
+    a: "The reed opens, the resistor pulls reset high and the oscillator runs."
+  - q: "What is the tone frequency here?"
+    a: "About 1.5 kHz."
+  - q: "Why is a coupling capacitor used with the speaker?"
+    a: "To block DC."
+  - q: "What does the reset pin do?"
+    a: "It disables the timer when low."
+  - q: "How would you limit the sound to a few seconds?"
+    a: "Add a monostable stage or an RC timing network."
+included: [support, viva-help]
+description:
+  overview: "A magnetic door alarm with a tone from a speaker."
+  features:
+    - "Instant sound on opening"
+    - "Silent when closed"
+    - "Easy to mount"
+    - "On and off switch"
+    - "Low cost parts"
+  tech: "Reed switch and magnet controlling a 555 astable tone generator with a small speaker."
+  steps:
+    - "Test the reed switch with a meter"
+    - "Build the 555 tone circuit"
+    - "Connect the reed switch to reset"
+    - "Add the speaker"
+    - "Mount on a door"
+    - "Adjust the magnet gap"
+  learn:
+    - "Magnetic sensors"
+    - "Astable tone generation"
+    - "Using the reset pin"
+    - "Practical mounting"

@@ -1,0 +1,72 @@
+category: hardware
+id: 125
+name: LED Blinker
+highlight: "Build a first astable circuit that blinks an LED with a 555 timer."
+tags: [led circuits, 555 timer, astable, rc timing, blinker, basics]
+difficulty: beginner
+time: "2-3 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  Blinking an LED is the first step in learning timing circuits. A 555 timer in astable mode switches its output on and off at a rate set by two resistors and a capacitor. Changing those values changes the blink speed, which can be calculated and checked.
+applications:
+  - "Warning and attention lamps"
+  - "Model vehicle indicators"
+  - "Clock source for other circuits"
+  - "First electronics practical"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Oscillator"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "R1"}
+  - {qty: "1", part: "68 kΩ resistor", purpose: "R2"}
+  - {qty: "1", part: "10 µF electrolytic capacitor", purpose: "Timing"}
+  - {qty: "1", part: "10 nF capacitor", purpose: "Steadies the control pin"}
+  - {qty: "2", part: "LED", purpose: "Indicators"}
+  - {qty: "2", part: "470 Ω resistor", purpose: "LED current limit"}
+  - {qty: "1", part: "9 V battery with clip", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "How fast does it blink?"
+    a: "About once a second with the listed values."
+  - q: "Can I make two LEDs blink alternately?"
+    a: "Yes, connect one from output to ground and one from supply to output."
+  - q: "Is soldering needed?"
+    a: "No, a breadboard is enough."
+  - q: "Can it blink a mains bulb?"
+    a: "Not directly. Keep to low voltage LEDs."
+viva:
+  - q: "What are the three 555 modes?"
+    a: "Astable, monostable and bistable."
+  - q: "What is the frequency formula?"
+    a: "f is about 1.44 divided by (R1 + 2R2) times C."
+  - q: "What is it for these values?"
+    a: "About 1.05 Hz."
+  - q: "Why is the duty cycle above 50 percent?"
+    a: "The capacitor charges through R1 and R2 but discharges only through R2."
+  - q: "Between which voltages does the capacitor swing?"
+    a: "One third and two thirds of the supply."
+  - q: "What is pin 7 used for?"
+    a: "It discharges the timing capacitor."
+  - q: "What does the reset pin do?"
+    a: "When pulled low it stops the output, so it is tied to supply."
+included: [support, viva-help]
+description:
+  overview: "A blinking LED circuit that shows how RC timing works."
+  features:
+    - "Steady blinking"
+    - "Alternate two LED option"
+    - "Calculated frequency"
+    - "Easy to modify"
+    - "Battery powered"
+  tech: "NE555 astable circuit with resistors, capacitor and LEDs. A two transistor multivibrator is an alternative to try."
+  steps:
+    - "Learn the 555 pins"
+    - "Calculate the frequency"
+    - "Build on a breadboard"
+    - "Observe and time the blinks"
+    - "Change values and compare"
+    - "Record results"
+  learn:
+    - "RC time constants"
+    - "Using a 555"
+    - "Calculation and measurement"
+    - "Breadboard wiring"

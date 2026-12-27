@@ -1,0 +1,72 @@
+category: hardware
+id: 122
+name: LED Chaser
+highlight: "Build running lights with a 555 timer and a 4017 decade counter."
+tags: [led circuits, 555 timer, 4017, running lights, counter, breadboard]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  An LED chaser lights a row of LEDs one after another so that the light appears to move. A 555 timer produces clock pulses and a CD4017 decade counter moves its single high output one step on each pulse. A potentiometer changes the speed. It is a popular first circuit for diploma and first year students.
+applications:
+  - "Decorative running lights"
+  - "Display borders and signs"
+  - "Vehicle model indicators"
+  - "Teaching digital counting"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Generates clock pulses"}
+  - {qty: "1", part: "CD4017 decade counter IC", purpose: "Switches the outputs in turn"}
+  - {qty: "10", part: "5 mm LED", purpose: "Running light row"}
+  - {qty: "1", part: "470 Ω resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "555 timing resistor"}
+  - {qty: "1", part: "100 kΩ potentiometer", purpose: "Adjusts speed"}
+  - {qty: "1", part: "10 µF electrolytic capacitor", purpose: "Timing capacitor"}
+  - {qty: "1", part: "9 V battery with clip", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Do I need programming?"
+    a: "No. It works with ICs and discrete parts only."
+  - q: "Why is one resistor enough for ten LEDs?"
+    a: "Only one LED is on at a time, so they can share it."
+  - q: "Can I make the LEDs run back and forth?"
+    a: "Yes, by adding diodes that map counter outputs in both directions."
+  - q: "Can I use fewer LEDs?"
+    a: "Yes, connect the next unused output to the reset pin."
+viva:
+  - q: "What mode is the 555 used in?"
+    a: "Astable mode, which gives a continuous square wave."
+  - q: "How is its frequency found?"
+    a: "f is about 1.44 divided by (R1 + 2R2) times C."
+  - q: "What does the 4017 do on each clock pulse?"
+    a: "On the rising edge it moves the high level to the next of its ten outputs."
+  - q: "Why are pins 13 and 15 connected to ground?"
+    a: "Pin 13 is clock inhibit and pin 15 is reset, and both must be low for counting."
+  - q: "What happens if the potentiometer resistance increases?"
+    a: "The frequency falls, so the light moves more slowly."
+  - q: "What is the carry out pin for?"
+    a: "It gives one pulse for every ten clocks and can drive a second counter."
+  - q: "Why add a capacitor across the supply?"
+    a: "To reduce noise that could cause false counts."
+included: [support, viva-help]
+description:
+  overview: "A ten LED running light built from a 555 clock and a 4017 counter."
+  features:
+    - "Ten LED chasing effect"
+    - "Adjustable speed"
+    - "No programming"
+    - "Length can be changed with the reset pin"
+    - "Runs from a battery"
+  tech: "NE555 in astable mode, CD4017 decade counter, LEDs and a potentiometer on a breadboard or zero PCB. An Arduino version is an optional extension."
+  steps:
+    - "Study the 555 and 4017 pin diagrams"
+    - "Build the astable clock and test it with one LED"
+    - "Connect the clock to the 4017"
+    - "Wire ten LEDs with a common resistor"
+    - "Test the speed control"
+    - "Move the circuit to a PCB"
+  learn:
+    - "Astable operation"
+    - "Decade counting"
+    - "Reading IC pin diagrams"
+    - "Breadboard testing"

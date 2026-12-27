@@ -1,0 +1,73 @@
+category: hardware
+id: 126
+name: LED Dimmer
+highlight: "Control LED brightness smoothly with pulse width modulation from a 555."
+tags: [led circuits, pwm, 555 timer, dimmer, mosfet, duty cycle]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  Dimming an LED by wasting power in a resistor is inefficient. This circuit uses a 555 timer with two diodes and a potentiometer to make pulses whose on time can be varied, and a MOSFET switches the LEDs. The eye sees the average brightness.
+applications:
+  - "LED strip dimming"
+  - "Mood and study lamps"
+  - "Display backlight demonstrations"
+  - "Learning PWM"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "PWM generator"}
+  - {qty: "1", part: "100 kΩ potentiometer", purpose: "Sets duty cycle"}
+  - {qty: "2", part: "1N4148 diode", purpose: "Separate charge and discharge paths"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "Timing resistor"}
+  - {qty: "1", part: "10 nF capacitor", purpose: "Timing"}
+  - {qty: "1", part: "Logic level N channel MOSFET", purpose: "Switches the LEDs"}
+  - {qty: "1", part: "100 Ω resistor", purpose: "Gate resistor"}
+  - {qty: "1", part: "12 V LED strip piece", purpose: "Load"}
+  - {qty: "1", part: "12 V DC adapter", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Does the LED really get less voltage?"
+    a: "No. It is switched fully on and off very fast."
+  - q: "Will it flicker?"
+    a: "At around a kilohertz the eye does not notice."
+  - q: "Can it dim a mains lamp?"
+    a: "No. It is for low voltage DC only."
+  - q: "Can I use an Arduino instead?"
+    a: "Yes, as an optional version using analogWrite."
+viva:
+  - q: "What is PWM?"
+    a: "Varying the on time of a pulse train to control average power."
+  - q: "What is duty cycle?"
+    a: "On time divided by the period."
+  - q: "What do the two diodes do?"
+    a: "They give the capacitor separate charge and discharge paths through the two sides of the potentiometer."
+  - q: "Why does frequency stay nearly constant?"
+    a: "The total resistance in the cycle does not change when the knob turns."
+  - q: "Why is PWM efficient?"
+    a: "The switch is either fully on or off, so it wastes little power."
+  - q: "Why use a MOSFET?"
+    a: "It handles more current than the 555 output and needs almost no steady gate current."
+  - q: "Why not use a very low frequency?"
+    a: "The light would visibly flicker."
+included: [support, viva-help]
+description:
+  overview: "A knob controlled LED dimmer using pulse width modulation."
+  features:
+    - "Smooth brightness control"
+    - "Low heat"
+    - "Drives a short LED strip"
+    - "No programming"
+    - "Waveform can be seen on an oscilloscope"
+  tech: "NE555 PWM circuit with diodes and potentiometer driving a logic level MOSFET. An Arduino PWM version is an optional extension."
+  steps:
+    - "Build the 555 PWM circuit"
+    - "Check output with a small LED"
+    - "Add the MOSFET stage"
+    - "Connect the LED strip and adapter"
+    - "Observe the waveform if possible"
+    - "Mount the knob in a case"
+  learn:
+    - "Pulse width modulation"
+    - "Duty cycle"
+    - "MOSFET switching"
+    - "Efficiency"

@@ -1,0 +1,75 @@
+category: hardware
+id: 133
+name: Laser Tripwire Alarm
+highlight: "Sound an alarm when a laser beam is broken."
+tags: [alarm circuits, laser, ldr, scr latch, intruder alarm, bc547]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical, instrumentation]
+levels: [diploma, be]
+abstract: >-
+  A thin beam can guard a doorway or a box. A low power laser shines on a light dependent resistor, and when something blocks the beam the circuit switches a buzzer on and keeps it sounding until reset. It teaches light sensing and latching.
+applications:
+  - "Doorway monitoring models"
+  - "Cupboard or locker demonstrations"
+  - "Science exhibitions"
+  - "Sensor practicals"
+bom:
+  - {qty: "1", part: "Low power laser module (class 1 or 2)", purpose: "Beam source"}
+  - {qty: "1", part: "LDR in a short black tube", purpose: "Receiver"}
+  - {qty: "1", part: "100 kΩ preset", purpose: "Sets trigger level"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Senses the change"}
+  - {qty: "1", part: "BT169 SCR", purpose: "Latches the alarm"}
+  - {qty: "1", part: "Active buzzer", purpose: "Alarm sound"}
+  - {qty: "1", part: "Push button (normally closed)", purpose: "Reset"}
+  - {qty: "3", part: "Resistors (1 kΩ to 10 kΩ)", purpose: "Base and gate"}
+  - {qty: "1", part: "6 V battery pack", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and two small stands", purpose: "Mounting"}
+faq:
+  - q: "Is the laser safe?"
+    a: "Use only a low power module and never point it at eyes."
+  - q: "Can it work in daylight?"
+    a: "Yes, with a tube around the LDR to block room light."
+  - q: "Why does the alarm continue after the beam returns?"
+    a: "The SCR latches until you press reset."
+  - q: "Can the beam go around a room?"
+    a: "Yes, with small mirrors, though alignment gets harder."
+viva:
+  - q: "What happens to LDR resistance when the beam is broken?"
+    a: "It rises."
+  - q: "How does that trigger the transistor?"
+    a: "The LDR is on the ground side of the base divider, so base voltage rises in the dark."
+  - q: "What is an SCR?"
+    a: "A thyristor that stays on after a gate pulse while enough current flows."
+  - q: "What is holding current?"
+    a: "The minimum anode current needed to stay on."
+  - q: "How is the SCR turned off?"
+    a: "By interrupting its current with the reset button."
+  - q: "Why put the LDR in a tube?"
+    a: "To reduce the effect of room light."
+  - q: "Why use an active buzzer?"
+    a: "It makes a tone with just a DC supply."
+included: [support, viva-help]
+description:
+  overview: "A laser beam alarm with a latching buzzer."
+  features:
+    - "Narrow beam guards one line"
+    - "Latching alarm"
+    - "Reset button"
+    - "Adjustable trigger level"
+    - "Battery powered"
+  tech: "Low power laser module, LDR divider, BC547, BT169 SCR and buzzer."
+  steps:
+    - "Mount laser and LDR facing each other"
+    - "Build the divider and transistor"
+    - "Add the SCR and buzzer"
+    - "Align the beam"
+    - "Set the preset"
+    - "Test by blocking the beam"
+  learn:
+    - "Light sensing"
+    - "Latching with an SCR"
+    - "Alignment and testing"
+    - "Laser safety"
+safety: >-
+  Use a low power class 1 or 2 laser module, never look into the beam or point it at anyone's eyes, and mount it below or away from eye level.

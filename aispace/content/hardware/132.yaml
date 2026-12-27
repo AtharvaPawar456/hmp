@@ -1,0 +1,75 @@
+category: hardware
+id: 132
+name: Clap Switch
+highlight: "Toggle a light on and off with two claps."
+tags: [alarm circuits, clap switch, 555 timer, 4017, cd4013, microphone]
+difficulty: beginner
+time: "5-7 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  A clap switch lets you control a lamp without touching it. A microphone and amplifier detect claps, a counter looks for two claps within a short time and a flip flop changes the output each time that happens. Requiring two claps reduces false switching.
+applications:
+  - "Bedside lamp control"
+  - "Hands free switching demonstrations"
+  - "Accessibility models"
+  - "Learning timers and counters"
+bom:
+  - {qty: "1", part: "Electret microphone", purpose: "Detects claps"}
+  - {qty: "2", part: "BC547 transistor", purpose: "Amplifier and relay driver"}
+  - {qty: "2", part: "NE555 timer IC", purpose: "Cleans each clap pulse and times the window"}
+  - {qty: "1", part: "CD4017 counter IC", purpose: "Counts claps"}
+  - {qty: "1", part: "CD4013 flip flop IC", purpose: "Holds the on or off state"}
+  - {qty: "1", part: "5 V relay module", purpose: "Switches the load"}
+  - {qty: "1", part: "LED lamp (low voltage)", purpose: "Default load"}
+  - {qty: "10", part: "Resistors and capacitors", purpose: "Bias and timing"}
+  - {qty: "1", part: "5 V DC adapter", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Will it switch on noise?"
+    a: "Two sharp sounds close together can trigger it, so set sensitivity carefully."
+  - q: "How fast should I clap?"
+    a: "Two claps within about one and a half seconds."
+  - q: "Can it switch a fan or bulb?"
+    a: "The default load is low voltage. Mains loads need a relay module in a closed box under supervision."
+  - q: "Does it recognise my clap only?"
+    a: "No."
+viva:
+  - q: "Why is an amplifier needed after the microphone?"
+    a: "Its signal is too small to trigger a timer."
+  - q: "What does the first 555 do?"
+    a: "As a monostable it gives one clean pulse per clap."
+  - q: "What is the monostable pulse width formula?"
+    a: "T is about 1.1 times R times C."
+  - q: "Why is a time window used?"
+    a: "So two separate noises far apart do not count."
+  - q: "What does the flip flop do?"
+    a: "With its inverted output fed to the data input it toggles on each clock."
+  - q: "Why is a transistor or module used for the relay?"
+    a: "Logic ICs cannot supply coil current."
+  - q: "What does a relay provide?"
+    a: "Electrical isolation between control circuit and load."
+included: [support, viva-help]
+description:
+  overview: "A double clap switch using a microphone, timers and a flip flop."
+  features:
+    - "Two claps to toggle"
+    - "Adjustable sensitivity"
+    - "Single clap ignored"
+    - "Relay output"
+    - "No programming"
+  tech: "Electret microphone amplifier, two 555 timers, CD4017 counter, CD4013 flip flop and relay module."
+  steps:
+    - "Build and test the microphone amplifier"
+    - "Add the pulse shaping timer"
+    - "Count pulses with the 4017"
+    - "Add the reset window"
+    - "Toggle the flip flop and drive the relay"
+    - "Tune with real claps"
+  learn:
+    - "Monostable operation"
+    - "Counting and toggling"
+    - "Signal conditioning"
+    - "Relay switching"
+safety: >-
+  The default load is a low voltage LED lamp. Switch a mains load only through a relay module in a closed box under supervision.

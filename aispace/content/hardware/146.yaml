@@ -1,0 +1,72 @@
+category: hardware
+id: 146
+name: Mini Piano
+highlight: "Play musical notes with push buttons and a 555 timer."
+tags: [sound and games, 555 timer, piano, musical notes, frequency, speaker]
+difficulty: beginner
+time: "4-6 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  This tiny piano shows that musical notes are just frequencies. Each button connects a different resistance to a 555 oscillator, so each gives its own pitch. Presets let you tune the notes by ear or with a tuner app.
+applications:
+  - "Children's music toy"
+  - "Sound and frequency demonstrations"
+  - "Exhibition stalls"
+  - "Physics practicals"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Tone generator"}
+  - {qty: "8", part: "Push button", purpose: "Piano keys"}
+  - {qty: "8", part: "50 kΩ preset", purpose: "Tunes each note"}
+  - {qty: "1", part: "1 kΩ resistor", purpose: "R1"}
+  - {qty: "1", part: "100 nF capacitor", purpose: "Sets the note range"}
+  - {qty: "1", part: "100 µF capacitor", purpose: "Speaker coupling"}
+  - {qty: "1", part: "47 Ω 0.5 W resistor", purpose: "Protects the timer output"}
+  - {qty: "1", part: "8 Ω speaker", purpose: "Sound"}
+  - {qty: "1", part: "6 V battery pack", purpose: "Power"}
+  - {qty: "1", part: "Zero PCB and box", purpose: "Assembly"}
+faq:
+  - q: "Can it play two notes together?"
+    a: "No, one note at a time."
+  - q: "How do I tune it?"
+    a: "Use a tuner app and turn each preset."
+  - q: "Does it sound like a real piano?"
+    a: "No, it has a buzzy square wave tone."
+  - q: "Can I add more keys?"
+    a: "Yes, with more buttons and presets."
+viva:
+  - q: "What decides the pitch?"
+    a: "The frequency of the output."
+  - q: "What is the frequency of middle C?"
+    a: "About 262 Hz."
+  - q: "What is an octave?"
+    a: "A doubling of frequency."
+  - q: "What resistance is needed for middle C here?"
+    a: "R2 of about 27 kΩ with R1 of 1 kΩ and 100 nF."
+  - q: "Why does the tone sound harsh?"
+    a: "A square wave contains many harmonics."
+  - q: "What happens if two keys are pressed?"
+    a: "The resistances combine and give a different frequency."
+  - q: "Why tune with presets?"
+    a: "Part tolerances make fixed values inaccurate."
+included: [support, viva-help]
+description:
+  overview: "An eight key mini piano built on one timer."
+  features:
+    - "Eight tunable notes"
+    - "One octave scale"
+    - "Speaker output"
+    - "Battery powered"
+    - "No programming"
+  tech: "NE555 astable oscillator with switched timing resistors, buttons and speaker."
+  steps:
+    - "Calculate resistance for each note"
+    - "Build the oscillator"
+    - "Add keys and presets"
+    - "Tune the notes"
+    - "Arrange the keys in a case"
+  learn:
+    - "Sound and frequency"
+    - "Resistor selection"
+    - "Tuning"
+    - "Keypad wiring"

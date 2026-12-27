@@ -1,0 +1,73 @@
+category: hardware
+id: 129
+name: Police Siren Light
+highlight: "Create alternating red and blue double flashes with a 555 and a 4017."
+tags: [led circuits, 555 timer, 4017, flasher, diode logic, strobe effect]
+difficulty: beginner
+time: "3-5 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  This circuit makes the familiar alternating red and blue flash of a siren light, for use in models. A fast 555 clock steps a CD4017 counter, and diodes pick the steps that light each colour, giving two quick flashes on one side and then two on the other.
+applications:
+  - "Toy vehicle models"
+  - "Stage and drama props"
+  - "Exhibition displays"
+  - "Sequencing practice"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Clock"}
+  - {qty: "1", part: "CD4017 decade counter IC", purpose: "Step sequence"}
+  - {qty: "4", part: "1N4148 diode", purpose: "Selects the flash steps"}
+  - {qty: "3", part: "Red LED", purpose: "Red side"}
+  - {qty: "3", part: "Blue LED", purpose: "Blue side"}
+  - {qty: "2", part: "BC547 transistor", purpose: "Drives each LED group"}
+  - {qty: "8", part: "Resistors (470 Ω to 47 kΩ)", purpose: "Timing, base and LED current"}
+  - {qty: "1", part: "1 µF capacitor", purpose: "Timing"}
+  - {qty: "1", part: "9 V battery", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Does it make a siren sound?"
+    a: "No, only light. A tone circuit can be added."
+  - q: "Can I put it on a real vehicle?"
+    a: "No. It is for models, and such lights are restricted on real vehicles."
+  - q: "Can the pattern be changed?"
+    a: "Yes, by moving the diodes to other outputs."
+  - q: "Is coding needed?"
+    a: "No."
+viva:
+  - q: "What gives the double flash?"
+    a: "Two separate counter outputs feed the same colour with a gap between them."
+  - q: "Which steps are used?"
+    a: "For example Q0 and Q2 for red and Q5 and Q7 for blue."
+  - q: "What is the clock rate here?"
+    a: "Roughly 14 Hz with 10 kΩ, 47 kΩ and 1 µF."
+  - q: "Why use transistors?"
+    a: "To drive several LEDs without overloading the counter output."
+  - q: "Why are diodes needed?"
+    a: "To stop one output from driving current into another."
+  - q: "How would you make it faster?"
+    a: "Reduce R2 or the capacitor."
+  - q: "What type of circuit is the counter?"
+    a: "A sequential circuit."
+included: [support, viva-help]
+description:
+  overview: "A red and blue flasher for models using a counter."
+  features:
+    - "Alternating double flashes"
+    - "Adjustable speed"
+    - "Three LEDs per side"
+    - "Pattern easy to change"
+    - "No programming"
+  tech: "NE555 astable clock, CD4017 counter, diodes and transistor drivers."
+  steps:
+    - "Build the clock"
+    - "Add the counter"
+    - "Wire diodes to the chosen outputs"
+    - "Add transistor drivers and LEDs"
+    - "Tune the speed"
+    - "Fit into a model light bar"
+  learn:
+    - "Counter sequencing"
+    - "Transistor drivers"
+    - "Diode logic"
+    - "Pattern design"

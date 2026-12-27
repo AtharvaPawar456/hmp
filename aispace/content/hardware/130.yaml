@@ -1,0 +1,73 @@
+category: hardware
+id: 130
+name: Music Reactive LEDs
+highlight: "Make a row of LEDs rise and fall with the sound around it."
+tags: [led circuits, lm3915, microphone, audio level, lm358, vu meter]
+difficulty: intermediate
+time: "5-8 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  Lights that move with music make sound visible. A microphone picks up the sound, an op amp amplifies it and an LM3915 display driver lights more LEDs as the sound gets louder. It teaches signal amplification and level measurement.
+applications:
+  - "Music corner decorations"
+  - "Party and event models"
+  - "Simple sound level indicator"
+  - "Audio electronics practice"
+bom:
+  - {qty: "1", part: "Electret microphone", purpose: "Picks up sound"}
+  - {qty: "1", part: "LM358 op amp IC", purpose: "Amplifies the signal"}
+  - {qty: "1", part: "LM3915 dot and bar display driver IC", purpose: "Drives LEDs by level"}
+  - {qty: "10", part: "LED (mixed colours)", purpose: "Level display"}
+  - {qty: "1", part: "100 kΩ preset", purpose: "Sensitivity"}
+  - {qty: "1", part: "1.2 kΩ resistor", purpose: "Sets LED current"}
+  - {qty: "5", part: "Resistors (1 kΩ to 100 kΩ)", purpose: "Bias and gain"}
+  - {qty: "3", part: "Capacitors (100 nF to 10 µF)", purpose: "Coupling and filtering"}
+  - {qty: "1", part: "9 V battery or DC adapter", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or zero PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "Does it connect to my phone?"
+    a: "It listens through the microphone. A line input can be added."
+  - q: "Is it a calibrated sound meter?"
+    a: "No, it shows relative loudness only."
+  - q: "Can I use bar or dot mode?"
+    a: "Yes, pin 9 selects it."
+  - q: "Can it drive an LED strip?"
+    a: "Not directly. That needs transistor or MOSFET drivers."
+viva:
+  - q: "Why is an amplifier needed?"
+    a: "The microphone signal is only a few millivolts."
+  - q: "What is the gain of a non inverting op amp?"
+    a: "One plus the feedback resistor divided by the ground resistor."
+  - q: "Why choose LM3915 over LM3914?"
+    a: "Its steps are logarithmic, 3 dB each, which suits sound."
+  - q: "What does the resistor on pin 7 set?"
+    a: "The LED current."
+  - q: "Why are coupling capacitors used?"
+    a: "To pass the audio and block DC."
+  - q: "Why bias the op amp input at a mid voltage on a single supply?"
+    a: "So both halves of the signal can be handled."
+  - q: "What is a decibel?"
+    a: "A logarithmic unit for comparing levels."
+included: [support, viva-help]
+description:
+  overview: "A sound reactive LED bar using a microphone and display driver."
+  features:
+    - "Ten step level display"
+    - "Adjustable sensitivity"
+    - "Bar or dot mode"
+    - "No programming"
+    - "Battery or adapter power"
+  tech: "Electret microphone, LM358 preamplifier and LM3915 logarithmic display driver."
+  steps:
+    - "Build the microphone bias circuit"
+    - "Add the amplifier and check output"
+    - "Wire the LM3915 and LEDs"
+    - "Join the stages"
+    - "Adjust sensitivity with music"
+    - "Mount in a frame"
+  learn:
+    - "Op amp amplification"
+    - "Logarithmic levels"
+    - "Signal coupling"
+    - "Stage by stage testing"

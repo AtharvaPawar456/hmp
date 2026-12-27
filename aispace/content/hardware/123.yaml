@@ -1,0 +1,73 @@
+category: hardware
+id: 123
+name: Traffic Light Sequencer
+highlight: "Cycle red, yellow and green lights with adjustable timing using a 555 and a 4017."
+tags: [led circuits, traffic light, 555 timer, 4017, diode logic, sequencer]
+difficulty: beginner
+time: "4-6 hrs"
+branches: [extc-ece, electrical]
+levels: [diploma, be]
+abstract: >-
+  Traffic lights follow a fixed order, which makes them a good way to learn sequencing. A 555 timer clocks a CD4017 counter, and diodes combine several outputs so that red and green stay on longer than yellow. A potentiometer sets how fast the whole cycle runs.
+applications:
+  - "Road safety models"
+  - "School and college exhibitions"
+  - "Teaching sequential logic"
+  - "Model city layouts"
+bom:
+  - {qty: "1", part: "NE555 timer IC", purpose: "Clock generator"}
+  - {qty: "1", part: "CD4017 decade counter IC", purpose: "Creates the sequence"}
+  - {qty: "10", part: "1N4148 diode", purpose: "Combines counter outputs"}
+  - {qty: "3", part: "10 mm LED (red, yellow, green)", purpose: "Signal lamps"}
+  - {qty: "3", part: "470 Ω resistor", purpose: "LED current limit"}
+  - {qty: "1", part: "10 kΩ resistor", purpose: "555 timing resistor"}
+  - {qty: "1", part: "100 kΩ potentiometer", purpose: "Changes cycle time"}
+  - {qty: "1", part: "100 µF electrolytic capacitor", purpose: "Slow timing"}
+  - {qty: "1", part: "9 V battery or adapter", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Is a microcontroller needed?"
+    a: "No. A counter and diodes do the sequencing."
+  - q: "Can each colour have its own time?"
+    a: "Yes, in steps, by changing how many outputs feed each colour."
+  - q: "Can it control real road signals?"
+    a: "No. It is a low voltage model."
+  - q: "Can I make a four way junction?"
+    a: "Yes, as an extension with more logic."
+viva:
+  - q: "Why are diodes used?"
+    a: "They let several outputs drive one LED without outputs feeding into each other."
+  - q: "What kind of logic do the diodes form?"
+    a: "A diode OR, where any high input turns the LED on."
+  - q: "How is the time for each colour set?"
+    a: "By the number of counter steps given to it multiplied by the clock period."
+  - q: "Which mode is the 555 in?"
+    a: "Astable."
+  - q: "What happens after output Q9?"
+    a: "The counter returns to Q0 and the cycle repeats."
+  - q: "How would you make the cycle slower?"
+    a: "Increase the timing resistance or capacitance."
+  - q: "Why use a resistor with each LED?"
+    a: "To limit current and protect the LED and IC."
+included: [support, viva-help]
+description:
+  overview: "A three colour traffic signal model with timed steps."
+  features:
+    - "Red, green and yellow sequence"
+    - "Longer red and green than yellow"
+    - "Adjustable cycle speed"
+    - "No programming"
+    - "Clear sequence table"
+  tech: "NE555, CD4017, 1N4148 diode logic and LEDs. A step plan such as red on Q0 to Q3, green on Q4 to Q7 and yellow on Q8 and Q9 is used."
+  steps:
+    - "Plan the sequence in a table"
+    - "Build and test the clock"
+    - "Add the counter"
+    - "Wire diodes for each colour"
+    - "Check the order and timing"
+    - "Mount the lamps on a model"
+  learn:
+    - "Sequential circuits"
+    - "Diode OR logic"
+    - "Timing calculation"
+    - "Fault finding"
