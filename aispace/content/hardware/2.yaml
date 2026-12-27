@@ -1,0 +1,50 @@
+category: hardware
+id: 2
+name: Anti-theft Flooring System
+abstract: >-
+  Ordinary burglar alarms tell you that someone is inside, but not where. This system hides piezo sensors under floor tiles, so a step on any tile is located. A servo turns the camera towards that tile, takes a picture and uploads it to a server, where a website shows it with the date and time. It suits students and anyone who wants to protect a room after hours.
+applications:
+  - "Shops and showrooms after closing hours"
+  - "Store rooms holding costly stock"
+  - "Restricted areas in offices and labs"
+  - "Homes left locked during holidays"
+  - "Exhibition and museum display zones"
+bom:
+  - {qty: "1", part: "ESP32-CAM module", purpose: "Takes the picture and uploads it over Wi-Fi"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads the piezo sensors and finds which tile was stepped on"}
+  - {qty: "4", part: "Piezo sensor disc", purpose: "Detects a step on each tile"}
+  - {qty: "4", part: "1 M ohm resistor", purpose: "Bleeds off charge across each piezo disc"}
+  - {qty: "4", part: "5.1 V Zener diode", purpose: "Protects the Arduino inputs from voltage spikes"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Turns the camera towards the active tile"}
+  - {qty: "1", part: "Buzzer", purpose: "Sounds the alarm"}
+  - {qty: "2", part: "LED (red and blue)", purpose: "Shows armed and alert status"}
+  - {qty: "1", part: "5 V 2 A power adapter", purpose: "Powers the camera, servo and boards"}
+  - {qty: "4", part: "Tile or plywood square", purpose: "Forms the sensing floor"}
+  - {qty: "1", part: "Jumper wires and breadboard or zero PCB", purpose: "Makes the connections"}
+faq:
+  - q: "Do I need to break my floor to use this?"
+    a: "No. The project is built as a small demonstration floor on plywood or loose tiles, with the sensors fixed underneath."
+  - q: "Does it need internet?"
+    a: "It needs a Wi-Fi network so that the camera can send pictures to the server. The server can also run on your own laptop on the same network."
+  - q: "Can a pet or a falling object trigger it?"
+    a: "Yes, a heavy enough impact can. You can raise the trigger threshold in the code to ignore light impacts."
+  - q: "Which programming languages are used?"
+    a: "Embedded C for the boards, Python with Flask for the server, Tailwind CSS for the web page and SQLite for the database."
+viva:
+  - q: "Why did you use a piezo sensor to detect steps?"
+    a: "A piezo disc is cheap, thin, needs no power of its own and gives a voltage spike when it is pressed or struck."
+  - q: "Why are a resistor and Zener diode connected to each piezo disc?"
+    a: "A hard step can produce a spike well above 5 V. The resistor drains the charge and the Zener clamps the voltage so the input pin is not damaged."
+  - q: "How does the system know which tile was stepped on?"
+    a: "Each tile has its own sensor on a separate analog input, so the input that crosses the threshold identifies the tile."
+  - q: "How does the camera point to the right tile?"
+    a: "Each tile has a stored servo angle. When a tile triggers, the servo moves to that angle before the picture is taken."
+  - q: "Why is a separate Arduino used along with the ESP32-CAM?"
+    a: "The ESP32-CAM has very few free pins because the camera and card slot use most of them, so the Nano handles the sensors."
+  - q: "How is the picture sent to the server?"
+    a: "The ESP32-CAM sends the JPEG image in an HTTP POST request to the Flask server, which saves the file and records the time in SQLite."
+  - q: "What is the main limitation of this system?"
+    a: "It only detects someone who steps on a fitted tile, and it needs power and Wi-Fi to report the event."
+  - q: "How can false alarms be reduced?"
+    a: "By setting a suitable threshold, checking that the signal is strong enough and ignoring repeat triggers for a few seconds."
+included: [kit, report, support, viva-help]

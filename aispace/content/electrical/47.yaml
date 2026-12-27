@@ -1,0 +1,47 @@
+category: electrical
+id: 47
+name: PWM vs MPPT Charge Controller Comparison
+abstract: >-
+  MPPT controllers are said to collect more energy than PWM ones, but how much depends on conditions. This project runs both on the same type of panel and battery, logs voltage, current and energy over hours and compares the results fairly.
+applications:
+  - "Choosing charge controllers"
+  - "Solar system design"
+  - "Renewable energy lab experiments"
+  - "Cost and benefit study"
+bom:
+  - {qty: "2", part: "Matched solar panel", purpose: "Identical sources"}
+  - {qty: "1", part: "PWM charge controller", purpose: "Controller under test"}
+  - {qty: "1", part: "MPPT charge controller module", purpose: "Controller under test"}
+  - {qty: "2", part: "Battery", purpose: "Charging loads"}
+  - {qty: "1", part: "Arduino board", purpose: "Data logger"}
+  - {qty: "2", part: "INA219 sensor", purpose: "Measures current and voltage"}
+  - {qty: "1", part: "SD card module", purpose: "Saves readings"}
+  - {qty: "1", part: "DC load", purpose: "Discharges batteries between tests"}
+  - {qty: "2", part: "Fuse", purpose: "Protection"}
+faq:
+  - q: "Is MPPT always better?"
+    a: "Usually, but the gain is small when panel voltage is close to battery voltage."
+  - q: "Can I use only one panel?"
+    a: "Yes, test one controller after the other, accepting that sunlight changes."
+  - q: "Do I have to design the controllers?"
+    a: "No, ready modules are acceptable."
+  - q: "How long should I test?"
+    a: "Several hours on more than one day."
+viva:
+  - q: "How does a PWM controller work?"
+    a: "It connects the panel to the battery and switches it, so the panel runs near battery voltage."
+  - q: "Why does MPPT gain more?"
+    a: "It keeps the panel at its best voltage and converts the extra voltage into current."
+  - q: "When is the gain largest?"
+    a: "With cold panels and low battery voltage."
+  - q: "Why must conditions be matched?"
+    a: "Otherwise differences in sunlight hide the controller difference."
+  - q: "How is energy calculated from the log?"
+    a: "Add power multiplied by the time step."
+  - q: "When is PWM a sensible choice?"
+    a: "For small, low cost systems with matching panel voltage."
+  - q: "Why is measurement error important?"
+    a: "A small gain may be within sensor error."
+included: [kit, report, support, viva-help]
+safety: >-
+  Fit fuses on both battery circuits and avoid short circuits.

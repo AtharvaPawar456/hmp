@@ -1,0 +1,43 @@
+category: software
+id: 25
+name: "Resume Parser : AI Project"
+abstract: >-
+  Recruiters spend hours reading resumes, and simple keyword filters miss suitable people. This web application extracts skills and details from resumes with NLP, compares them with a job description using a generative AI model and gives a score with notes. A person should always make the final decision.
+applications:
+  - "College placement cells"
+  - "Recruitment teams in small companies"
+  - "Internship screening"
+  - "Students checking their own resumes"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django with Django REST Framework", purpose: "Web backend and API"}
+  - {qty: "1", part: "NLTK", purpose: "Tokenization and lemmatization"}
+  - {qty: "1", part: "spaCy", purpose: "Named entity recognition"}
+  - {qty: "1", part: "SQLite", purpose: "Database"}
+  - {qty: "1", part: "Generative AI API or local open model", purpose: "Summaries and recruiter notes"}
+  - {qty: "1", part: "PDF and Word text extraction library", purpose: "Reads resume files"}
+faq:
+  - q: "Do I need a paid AI service?"
+    a: "Not necessarily. A free tier or a local open model can be used, with limits."
+  - q: "Can it read scanned resumes?"
+    a: "Only if OCR is added. It works with text based files."
+  - q: "Is the score always right?"
+    a: "No. It is a guide, and a person should review it."
+  - q: "Do I need Django experience?"
+    a: "Basic Python is enough to begin, and Django can be learned during the build."
+viva:
+  - q: "What is named entity recognition?"
+    a: "Finding items such as names, organisations, dates and skills in text."
+  - q: "What is the difference between stemming and lemmatization?"
+    a: "Stemming cuts word endings, while lemmatization finds the dictionary form."
+  - q: "Why is contextual matching better than keywords?"
+    a: "It can recognise related skills and experience written in different words."
+  - q: "How is the score calculated?"
+    a: "By combining factors such as skills match, experience and education with set weights."
+  - q: "What bias risk exists?"
+    a: "The model could favour certain names, colleges or gender, so such details should be excluded and results checked."
+  - q: "How is resume data protected?"
+    a: "With user login, role based access and deletion of files when no longer needed."
+  - q: "What is the role of the generative model?"
+    a: "To summarise resumes and draft notes, not to make hiring decisions."
+included: [report, support, viva-help]

@@ -1,0 +1,45 @@
+category: hardware
+id: 64
+name: Smart Kitchen Safety Monitoring and Automation System
+abstract: >-
+  Gas leaks and kitchen fires can spread quickly when nobody is watching. This system monitors LPG, flame and temperature with an ESP32, sounds an alarm, starts an exhaust fan or valve control through a relay and sends a phone alert. It is a prototype for learning about safety automation.
+applications:
+  - "Home kitchens"
+  - "Restaurant and canteen kitchens"
+  - "Hostel cooking areas"
+  - "Smart home safety demonstrations"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Monitors and sends alerts"}
+  - {qty: "1", part: "MQ-2 gas sensor module", purpose: "Detects gas and smoke"}
+  - {qty: "1", part: "IR flame sensor", purpose: "Detects flame"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Measures temperature"}
+  - {qty: "1", part: "Relay module", purpose: "Switches fan or valve"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Local alarm"}
+  - {qty: "1", part: "DC exhaust fan", purpose: "Ventilates the model"}
+  - {qty: "1", part: "5 V 2 A power adapter", purpose: "Powers the system"}
+  - {qty: "1", part: "Jumper wires and PCB", purpose: "Assembly"}
+faq:
+  - q: "Is it a replacement for a certified gas alarm?"
+    a: "No."
+  - q: "Will a normal gas stove flame set it off?"
+    a: "It can if the flame sensor faces the stove. Position and logic must take this into account."
+  - q: "How do I get phone alerts?"
+    a: "Through Blynk or ThingSpeak over Wi-Fi, or a GSM module."
+  - q: "Can it turn off my gas cylinder?"
+    a: "The model shows the control signal. A real gas valve needs certified parts and a professional."
+viva:
+  - q: "Which sensor detects what?"
+    a: "The MQ sensor detects gas and smoke, the flame sensor detects infrared from fire and the DHT measures temperature."
+  - q: "Why combine several sensors?"
+    a: "It reduces false alarms and catches different kinds of hazards."
+  - q: "Why does an MQ sensor need warm-up and calibration?"
+    a: "Its heated surface must stabilise, and each sensor has a different base resistance."
+  - q: "Why is the ESP32 analog input protected?"
+    a: "The module may output up to 5 V, above the 3.3 V input limit, so a divider is used."
+  - q: "What should happen first during a leak?"
+    a: "Close the gas supply, ventilate and avoid sparks or switches."
+  - q: "Why could a GSM alert be useful?"
+    a: "It still works when Wi-Fi is down."
+included: [kit, report, support, viva-help]
+safety: >-
+  Do not leak gas or light fires to test the system. Use supervised, very small test sources in a ventilated room, and never depend on this prototype for protection.

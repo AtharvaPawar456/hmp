@@ -1,0 +1,42 @@
+category: electrical
+id: 31
+name: Short-Circuit Current Predictor with Neural Networks
+abstract: >-
+  Fault levels change when inverter based renewables join the grid, and repeating detailed studies is slow. This project simulates many fault cases on a test network and trains a neural network to predict short circuit current for new operating conditions, comparing accuracy and speed with normal calculation.
+applications:
+  - "Protection setting studies"
+  - "Planning with high renewable share"
+  - "Fast screening of operating scenarios"
+  - "Machine learning in power systems research"
+bom:
+  - {qty: "1", part: "Computer", purpose: "Simulation and training"}
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandapower or a fault study tool", purpose: "Generates fault results"}
+  - {qty: "1", part: "scikit-learn or TensorFlow", purpose: "Neural network training"}
+  - {qty: "1", part: "NumPy and Pandas", purpose: "Data handling"}
+  - {qty: "1", part: "Test network data", purpose: "System model"}
+faq:
+  - q: "Is any hardware involved?"
+    a: "No."
+  - q: "Can it replace protection engineers?"
+    a: "No. It gives quick estimates that must be verified."
+  - q: "Do I need a GPU?"
+    a: "No. The datasets are small."
+  - q: "How accurate is it?"
+    a: "It depends on the data and model, and you report the measured error."
+viva:
+  - q: "Why does inverter generation change fault current?"
+    a: "Inverters limit their current, unlike synchronous machines which supply large currents."
+  - q: "What are symmetrical and unsymmetrical faults?"
+    a: "Three phase faults affect all phases equally, and line to ground or line to line faults do not."
+  - q: "Why is this a regression problem?"
+    a: "The output is a continuous current value."
+  - q: "Why split data into training, validation and test sets?"
+    a: "To tune the model and judge it on unseen cases."
+  - q: "What is overfitting?"
+    a: "Learning the training data too closely and doing poorly on new data."
+  - q: "Why normalise inputs?"
+    a: "It helps training converge."
+  - q: "Which error measures would you use?"
+    a: "Mean absolute error, root mean square error and percentage error."
+included: [report, support, viva-help]

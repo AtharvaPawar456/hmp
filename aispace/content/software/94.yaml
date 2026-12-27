@@ -1,0 +1,71 @@
+category: software
+id: 94
+name: Disease Risk Screening Tool
+highlight: "Estimate diabetes or heart disease risk from public datasets, for learning only and not diagnosis."
+tags: [predictive analytics, health risk, diabetes, heart disease, classification, explainable ai]
+difficulty: intermediate
+time: "20-30 hrs"
+branches: [computer-it, ai-ds, biomedical]
+levels: [be, final-year]
+abstract: >-
+  Screening questions can show who should talk to a doctor. This project trains models on public health datasets to estimate diabetes or heart disease risk, explains the factors and clearly states that it is for learning only and not a diagnosis.
+applications:
+  - "Learning medical data analysis"
+  - "Biomedical student projects"
+  - "Health awareness demonstrations"
+  - "Model explanation study"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data handling"}
+  - {qty: "1", part: "scikit-learn", purpose: "Models"}
+  - {qty: "1", part: "SHAP", purpose: "Explains the factors"}
+  - {qty: "1", part: "Streamlit", purpose: "Input form"}
+  - {qty: "1", part: "Pima Indians Diabetes and UCI Heart Disease datasets", purpose: "Public data"}
+faq:
+  - q: "Can it tell me if I have a disease?"
+    a: "No. It is for learning only. See a doctor."
+  - q: "Are the datasets right for Indians?"
+    a: "Not necessarily. They are small and from particular groups."
+  - q: "Is my input saved?"
+    a: "It does not need to be."
+  - q: "Which model is used?"
+    a: "Several are compared."
+viva:
+  - q: "Why is recall important in screening?"
+    a: "Missing a person at risk is costly."
+  - q: "What is specificity?"
+    a: "The share of healthy cases correctly identified."
+  - q: "What is calibration?"
+    a: "Whether predicted probabilities match real frequencies."
+  - q: "Why are zero values a problem in the diabetes data?"
+    a: "Some are really missing measurements."
+  - q: "Why cross validate on small data?"
+    a: "A single split can mislead."
+  - q: "What limits generalization?"
+    a: "A small and narrow sample of people."
+  - q: "Why is this not a medical device?"
+    a: "It has not been clinically validated or approved."
+included: [support, viva-help]
+description:
+  overview: "A learning tool that estimates health risk from public data with explanations."
+  features:
+    - "Simple input form"
+    - "Risk estimate with factors"
+    - "Model comparison"
+    - "Calibration and metrics view"
+    - "Clear not a diagnosis notice on every screen"
+  tech: "Python, pandas, scikit-learn, SHAP and Streamlit."
+  steps:
+    - "Explore datasets and fix missing values"
+    - "Split data properly"
+    - "Train and compare models"
+    - "Check recall and calibration"
+    - "Explain predictions"
+    - "Build the form with the notice"
+  learn:
+    - "Health data handling"
+    - "Classification metrics"
+    - "Explainability"
+    - "Ethics in health AI"
+note: >-
+  For learning only. This is not a diagnosis; see a doctor for any health concern.

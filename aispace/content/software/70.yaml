@@ -1,0 +1,72 @@
+category: software
+id: 70
+name: Legal Document Simplifier
+highlight: "Explain rental agreements and policies in plain language and flag unusual clauses."
+tags: [nlp, legal text, simplification, clause detection, plain language, documents]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Legal documents are hard to read for most people. This tool splits a rental agreement or policy into clauses, explains each in plain language and flags unusual or one sided ones for attention. It shows the original text beside each explanation and is not legal advice.
+applications:
+  - "Tenants reading rental agreements"
+  - "Understanding service policies"
+  - "Student legal aid awareness"
+  - "Study of text simplification"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pdfplumber", purpose: "Reads documents"}
+  - {qty: "1", part: "spaCy", purpose: "Splits clauses"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Simplifies text"}
+  - {qty: "1", part: "Sentence-Transformers", purpose: "Compares with standard clauses"}
+  - {qty: "1", part: "Streamlit", purpose: "Interface"}
+  - {qty: "1", part: "CUAD contract dataset", purpose: "Testing and examples"}
+faq:
+  - q: "Is this legal advice?"
+    a: "No. Consult a lawyer for decisions."
+  - q: "Can it judge whether a clause is legal?"
+    a: "No. It only flags things that look unusual."
+  - q: "Which documents work best?"
+    a: "Typed rental agreements and policy text in English."
+  - q: "Is my document kept private?"
+    a: "With a local model it stays on your computer."
+viva:
+  - q: "What is text simplification?"
+    a: "Rewriting text to be easier while keeping the meaning."
+  - q: "How are unusual clauses found?"
+    a: "By comparing with a set of typical clauses and rules for risky terms."
+  - q: "Why show the original text?"
+    a: "So readers can check that meaning was not changed."
+  - q: "What can go wrong in simplification?"
+    a: "Conditions or exceptions may be dropped."
+  - q: "How do you check accuracy?"
+    a: "A reader compares each explanation with the clause, ideally with legal help."
+  - q: "What is a readability score?"
+    a: "An estimate of how easy a text is to read."
+  - q: "Why are numbers and dates checked separately?"
+    a: "Errors in them can cause serious harm."
+included: [support, viva-help]
+description:
+  overview: "A reader aid that explains clauses plainly and marks ones to look at closely."
+  features:
+    - "Upload a document"
+    - "Clause by clause plain explanation"
+    - "Flags for unusual clauses"
+    - "Original text shown side by side"
+    - "Clear not legal advice notice"
+  tech: "Python, pdfplumber, spaCy, Sentence-Transformers, a local model through Ollama or a paid LLM API and Streamlit."
+  steps:
+    - "Collect sample agreements with personal details removed"
+    - "Extract and split clauses"
+    - "Build a set of typical clauses"
+    - "Prompt for plain explanations"
+    - "Flag differences and risky terms"
+    - "Review output with readers and improve"
+  learn:
+    - "Document parsing"
+    - "Text similarity"
+    - "Responsible AI writing"
+    - "Usability testing"
+note: >-
+  This tool is not legal advice. Consult a lawyer for decisions, and always read the original clause.

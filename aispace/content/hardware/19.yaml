@@ -1,0 +1,42 @@
+category: hardware
+id: 19
+name: Radar System
+abstract: >-
+  This radar-style system scans an area with an ultrasonic sensor mounted on a servo and finds the angle and distance of objects. A second servo points a toy soft gun at the detected spot. Each detection is logged with time on ThingSpeak and shown on a website and app, and past positions are used to estimate movement. It is a learning project on sensing and tracking.
+applications:
+  - "Perimeter monitoring demonstrations"
+  - "Intruder alerts at home"
+  - "Robotics and automation teaching"
+  - "Studying object tracking and prediction"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls scanning and uploads data"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Measures distance to objects"}
+  - {qty: "2", part: "SG90 servo motor", purpose: "One sweeps the sensor and one aims the toy gun"}
+  - {qty: "1", part: "Toy soft gun mount", purpose: "Points at the detected object"}
+  - {qty: "1", part: "Resistor divider", purpose: "Reduces the 5 V echo signal to 3.3 V"}
+  - {qty: "1", part: "Buzzer", purpose: "Alerts on detection"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers servos and board"}
+  - {qty: "1", part: "Base board and brackets", purpose: "Mounts the sensor and servos"}
+faq:
+  - q: "Is this a real radar?"
+    a: "No. It uses sound waves from an ultrasonic sensor and copies the way a radar screen displays results."
+  - q: "How far can it detect?"
+    a: "The HC-SR04 works from about 2 cm to around 4 m in good conditions."
+  - q: "Is the gun dangerous?"
+    a: "Use only a harmless soft dart toy and never aim it at faces, people or animals."
+  - q: "How is the future position predicted?"
+    a: "From recent positions and times, the code estimates direction and speed. It is a simple estimate."
+viva:
+  - q: "How is distance calculated with ultrasonic sensing?"
+    a: "Distance equals the echo time multiplied by the speed of sound, divided by two for the return trip."
+  - q: "Why is a voltage divider used on the echo pin?"
+    a: "The sensor outputs 5 V, while ESP32 inputs are rated for 3.3 V."
+  - q: "How is the object's position described?"
+    a: "By the servo angle and the measured distance, which are polar coordinates."
+  - q: "How do you convert them to x and y?"
+    a: "x is distance times cosine of the angle and y is distance times sine of the angle."
+  - q: "What causes wrong readings?"
+    a: "Soft or slanted surfaces that do not return the echo, narrow objects and temperature changes."
+  - q: "Why wait between pings?"
+    a: "To let earlier echoes die out so they are not read as the next one."
+included: [kit, report, support, viva-help]

@@ -1,0 +1,43 @@
+category: simulation
+id: 56
+name: Automated Parking Gate Controller
+abstract: >-
+  Manual parking gates are slow and counting cars by eye leads to mistakes. This Proteus simulation uses an Arduino Nano with two IR sensors to open a servo gate at entry and exit, keeps a vehicle count and shows it on an I2C LCD, without needing hardware.
+applications:
+  - "Embedded systems laboratory training"
+  - "Small private parking concepts"
+  - "Smart city parking prototypes"
+  - "Introduction to sensor and actuator control"
+bom:
+  - {qty: "1", part: "Proteus Design Suite", purpose: "Circuit simulation"}
+  - {qty: "1", part: "Arduino IDE", purpose: "Writes and compiles the code"}
+  - {qty: "1", part: "Arduino Nano (simulated model)", purpose: "Controller"}
+  - {qty: "2", part: "IR sensor (simulated)", purpose: "Entry and exit detection"}
+  - {qty: "1", part: "SG90 servo motor (simulated)", purpose: "Gate arm"}
+  - {qty: "1", part: "16x2 LCD with I2C module (simulated)", purpose: "Shows the count"}
+  - {qty: "2", part: "Resistor", purpose: "Circuit support"}
+faq:
+  - q: "Do I need to buy components?"
+    a: "No. The project runs in simulation. Hardware is optional."
+  - q: "Is Proteus free?"
+    a: "It is licensed software with a demo version. Check your college lab."
+  - q: "Can the same code run on a real Nano?"
+    a: "Usually yes, with small changes for real sensor behaviour."
+  - q: "Is it suitable for beginners?"
+    a: "Yes, with basic Arduino knowledge."
+viva:
+  - q: "How does the simulation load the program?"
+    a: "The compiled HEX file is attached to the Arduino model in Proteus."
+  - q: "How is the vehicle count updated?"
+    a: "It increases on an entry detection and decreases on an exit detection."
+  - q: "What is an interrupt?"
+    a: "A signal that makes the controller run a special function at once."
+  - q: "Why prevent the count going below zero or above capacity?"
+    a: "To keep it realistic and stop entry when full."
+  - q: "How do you avoid counting one car twice?"
+    a: "Wait until the sensor clears before accepting another detection."
+  - q: "What is I2C?"
+    a: "A two wire serial bus using data and clock lines."
+  - q: "How does a servo set the gate angle?"
+    a: "By the width of the PWM pulses it receives."
+included: [report, support, viva-help]

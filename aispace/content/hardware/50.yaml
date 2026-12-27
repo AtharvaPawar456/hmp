@@ -1,0 +1,42 @@
+category: hardware
+id: 50
+name: Smart Water Level Indicator Using Arduino
+abstract: >-
+  Tanks often overflow or run dry because no one can see inside. This indicator reads a water level sensor with an Arduino Nano, shows low, medium and high levels on three LEDs and sounds a buzzer when the tank is full. It is a low-cost starter project in water management.
+applications:
+  - "Overhead tanks in homes"
+  - "Farm water reservoirs"
+  - "Small industrial liquid tanks"
+  - "Water saving awareness models"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads the level and drives outputs"}
+  - {qty: "1", part: "Water level sensor", purpose: "Measures water depth"}
+  - {qty: "3", part: "LED (red, yellow and green)", purpose: "Shows the level"}
+  - {qty: "3", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Warns of overflow"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the circuit"}
+  - {qty: "1", part: "Breadboard or PCB and jumper wires", purpose: "Assembly"}
+  - {qty: "1", part: "Transparent container", purpose: "Model tank"}
+faq:
+  - q: "Can it switch off the motor automatically?"
+    a: "Not in this build. A relay can be added for pump control."
+  - q: "Will the sensor fit a big tank?"
+    a: "The small sensor covers only a few centimetres. Large tanks need float switches or an ultrasonic sensor."
+  - q: "Does it use much power?"
+    a: "Very little."
+  - q: "Is it good for a first Arduino project?"
+    a: "Yes."
+viva:
+  - q: "How does the sensor measure level?"
+    a: "Water bridges its parallel tracks, and more immersion gives a lower resistance and a higher reading."
+  - q: "Why does the sensor corrode over time?"
+    a: "Current through water causes electrolysis, so power it only while reading."
+  - q: "What is an ADC?"
+    a: "An analog to digital converter that turns a voltage into a number, 0 to 1023 on the Nano."
+  - q: "How are the three levels decided?"
+    a: "By comparing the reading with calibrated thresholds."
+  - q: "What is the advantage of an ultrasonic level sensor?"
+    a: "It does not touch the water."
+  - q: "Why can readings differ with different water?"
+    a: "Dissolved salts change conductivity."
+included: [kit, report, support, viva-help]

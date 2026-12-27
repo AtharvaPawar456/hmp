@@ -1,0 +1,43 @@
+category: hardware
+id: 76
+name: IoT-Based Smart Locker System with Remote Access
+abstract: >-
+  A lost key can leave valuables exposed. This locker opens with an RFID card, fingerprint or keypad code and can be unlocked remotely by an authorised person through a mobile app. An ESP32 controls a servo lock and records access.
+applications:
+  - "Corporate document lockers"
+  - "Student and gym lockers"
+  - "Smart home storage"
+  - "Parcel drop boxes"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls access and IoT link"}
+  - {qty: "1", part: "RC522 RFID module", purpose: "Card authentication"}
+  - {qty: "1", part: "R307 fingerprint sensor", purpose: "Biometric check"}
+  - {qty: "1", part: "4x4 matrix keypad", purpose: "PIN entry"}
+  - {qty: "1", part: "High-torque servo motor", purpose: "Moves the lock"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Guides the user"}
+  - {qty: "1", part: "Buzzer", purpose: "Signals wrong attempts"}
+  - {qty: "1", part: "5 V 2 A power adapter", purpose: "Powers the system"}
+  - {qty: "1", part: "Locker box with latch", purpose: "Physical body"}
+faq:
+  - q: "Do all three checks have to pass?"
+    a: "This is set in the program. You can require two or more for higher security."
+  - q: "Can I open it from another city?"
+    a: "Yes, when both the locker and your phone are online."
+  - q: "Is it theft proof?"
+    a: "No. It is a prototype and the box and latch decide the physical strength."
+  - q: "What happens in a power cut?"
+    a: "It cannot operate without backup power, so keep a mechanical override."
+viva:
+  - q: "What are the three kinds of authentication factors?"
+    a: "Something you know, something you have and something you are."
+  - q: "Which factor does each input use?"
+    a: "The PIN is knowledge, the card is possession and the fingerprint is identity."
+  - q: "What is Blynk used for?"
+    a: "To build the mobile controls and send commands to the board."
+  - q: "What risk does remote unlock add?"
+    a: "A stolen account or weak password could open the locker."
+  - q: "How would you secure it?"
+    a: "Strong login, lockout after repeated failures, encrypted links and access logs."
+  - q: "Why must the servo supply be stable?"
+    a: "A current surge can reset the controller."
+included: [kit, report, support, viva-help]

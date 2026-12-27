@@ -1,0 +1,46 @@
+category: electrical
+id: 9
+name: Microgrid Energy Manager (Islanded / Grid-Connected)
+abstract: >-
+  A microgrid must keep essential loads running even when the main grid fails. This energy manager watches grid, solar and battery, switches between grid-connected and islanded modes, sheds less important loads and protects the battery. The logic can be simulated first and then built.
+applications:
+  - "Campus and hostel microgrids"
+  - "Hospitals and critical loads"
+  - "Remote communities"
+  - "Power systems research"
+bom:
+  - {qty: "1", part: "Microcontroller board", purpose: "Supervisory controller"}
+  - {qty: "4", part: "Relay or contactor", purpose: "Source and load switching"}
+  - {qty: "1", part: "Solar source or emulator", purpose: "Renewable input"}
+  - {qty: "1", part: "Battery pack with BMS", purpose: "Storage"}
+  - {qty: "4", part: "Current and voltage sensor set", purpose: "Monitoring"}
+  - {qty: "4", part: "Low-voltage load", purpose: "Critical and non-critical loads"}
+  - {qty: "1", part: "LCD or dashboard display", purpose: "Shows mode"}
+  - {qty: "2", part: "Fuse", purpose: "Protection"}
+faq:
+  - q: "Is this connected to the real grid?"
+    a: "The demonstration should emulate the grid with a power supply."
+  - q: "Do I need Simulink?"
+    a: "It is recommended to test the logic first."
+  - q: "Can it export power?"
+    a: "Grid export needs a certified grid-tie inverter and permission. It is outside this demonstration."
+  - q: "How are priorities set?"
+    a: "Each load is marked critical or non-critical in the program."
+viva:
+  - q: "What is islanding?"
+    a: "A part of the network running on its own sources, separated from the main grid."
+  - q: "What is load shedding?"
+    a: "Disconnecting lower priority loads when supply is short."
+  - q: "Why are interlocks used?"
+    a: "To prevent two sources being connected together wrongly."
+  - q: "What must be checked before reconnecting to the grid?"
+    a: "Voltage, frequency and phase must match."
+  - q: "What is state of charge?"
+    a: "The remaining battery charge as a percentage of capacity."
+  - q: "Why is anti-islanding required in grid-tied inverters?"
+    a: "So they do not energise lines that workers believe are dead."
+  - q: "How is the operating mode decided?"
+    a: "From grid availability, generation, load and battery level."
+included: [kit, report, support, viva-help]
+safety: >-
+  Use low-voltage emulated sources for the demonstration. Any connection to mains needs qualified supervision and approval.

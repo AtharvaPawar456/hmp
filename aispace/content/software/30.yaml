@@ -1,0 +1,43 @@
+category: software
+id: 30
+name: Keyword Research using Genai
+abstract: >-
+  Writers and marketers need to know what people search for. From a seed word, this web app gathers available trend data, analyses it with NLTK and uses generative AI to suggest related keywords, questions and content ideas with charts.
+applications:
+  - "Bloggers"
+  - "Small business marketing"
+  - "Students studying digital marketing"
+  - "Market research"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django", purpose: "Web app and login"}
+  - {qty: "1", part: "NLTK", purpose: "Tokenizing and tagging"}
+  - {qty: "1", part: "Hugging Face Transformers or LLM API", purpose: "Keyword ideas"}
+  - {qty: "1", part: "Chart.js and Matplotlib", purpose: "Visual charts"}
+  - {qty: "1", part: "Tailwind CSS", purpose: "Styling"}
+  - {qty: "1", part: "SQLite", purpose: "Stores searches"}
+faq:
+  - q: "Does it show exact search volumes?"
+    a: "No. Free sources give only relative or partial signals."
+  - q: "Can it scrape any website?"
+    a: "Only where the site's terms allow. Prefer official APIs."
+  - q: "Do I need marketing knowledge?"
+    a: "No, the basics are explained while building."
+  - q: "Is it free to run?"
+    a: "It can use free tools, within their limits."
+viva:
+  - q: "What is a seed keyword?"
+    a: "The starting word used to find related terms."
+  - q: "What is POS tagging?"
+    a: "Labelling each word as noun, verb and so on."
+  - q: "What is co-occurrence analysis?"
+    a: "Finding words that often appear together."
+  - q: "What is semantic similarity?"
+    a: "How close two terms are in meaning."
+  - q: "What is a long tail keyword?"
+    a: "A longer, specific search phrase with less competition."
+  - q: "Why cache results?"
+    a: "To reduce repeated requests and respect API limits."
+  - q: "Why is AI output checked?"
+    a: "Generated keywords may not be searched by real people."
+included: [report, support, viva-help]

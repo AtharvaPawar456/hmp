@@ -1,0 +1,46 @@
+category: electrical
+id: 1
+name: IoT Smart Energy Meter with ESP32 and Blynk
+abstract: >-
+  Ordinary meters show how much power was used only when the bill arrives. This smart meter samples mains voltage with a ZMPT101B and current with an SCT-013 clamp, and the ESP32 computes real power, power factor and energy in kWh. Readings and limit alerts appear on the Blynk app. It suits students learning AC measurement and IoT.
+applications:
+  - "Home energy monitoring"
+  - "Hostel and paying guest electricity sharing"
+  - "Small shop consumption tracking"
+  - "Energy audit practice"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Samples signals and uploads data"}
+  - {qty: "1", part: "ZMPT101B voltage sensor module", purpose: "Senses mains voltage with isolation"}
+  - {qty: "1", part: "SCT-013 current clamp", purpose: "Senses load current without cutting wires"}
+  - {qty: "1", part: "Burden resistor and bias network", purpose: "Shifts the clamp signal into the ADC range"}
+  - {qty: "1", part: "16x2 I2C LCD", purpose: "Shows readings"}
+  - {qty: "1", part: "5 V relay module", purpose: "Switches a load"}
+  - {qty: "1", part: "Isolated 5 V power supply", purpose: "Powers the electronics"}
+  - {qty: "1", part: "Insulated enclosure with terminals", purpose: "Protects the wiring"}
+faq:
+  - q: "Can this replace the utility meter for billing?"
+    a: "No. It is for monitoring and learning."
+  - q: "How accurate is it?"
+    a: "Accuracy depends on calibration against a reference meter or multimeter."
+  - q: "Do I have to cut my house wiring?"
+    a: "The clamp goes around one insulated conductor. Voltage sensing still connects to mains, so take qualified help."
+  - q: "Is the Blynk app free?"
+    a: "Blynk has a free plan with limits."
+viva:
+  - q: "How is real power calculated?"
+    a: "By averaging the product of instantaneous voltage and current samples over whole cycles."
+  - q: "What is power factor?"
+    a: "The ratio of real power to apparent power."
+  - q: "Why must the current signal be biased?"
+    a: "The ADC reads only positive voltages, so the AC signal is centred at half the supply."
+  - q: "What is the job of the burden resistor?"
+    a: "It converts the clamp's secondary current into a voltage."
+  - q: "What is RMS value?"
+    a: "The equivalent DC value giving the same heating effect."
+  - q: "Why clamp only one conductor?"
+    a: "Live and neutral currents are opposite and their fields cancel."
+  - q: "How is energy in kWh obtained?"
+    a: "By integrating real power over time."
+included: [kit, report, support, viva-help]
+safety: >-
+  This build connects to 230 V mains. Do all wiring with power off, keep it enclosed and work under qualified supervision.

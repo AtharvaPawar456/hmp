@@ -1,0 +1,44 @@
+category: hardware
+id: 11
+name: MIT Transform Smart Desk
+abstract: >-
+  This desk concept turns ordinary data into something you can see and touch. Servo motors raise rods as a physical bar graph of profit figures, and an LED matrix shows emoji faces to match the result. An ESP32 receives the values from a Flask web server, and a buzzer adds game-like feedback. It is a student version that builds selected features of the original idea.
+applications:
+  - "Physical display of sales or profit data in offices"
+  - "Gamified study or work desks"
+  - "Exhibition and reception showpieces"
+  - "Teaching data visualisation in an engaging way"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Receives data and controls the desk"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Helper controller for LEDs and buzzer"}
+  - {qty: "5", part: "SG90 servo motor", purpose: "Raises and lowers the bar rods"}
+  - {qty: "1", part: "PCA9685 servo driver", purpose: "Drives several servos from two pins"}
+  - {qty: "1", part: "MAX7219 LED matrix module", purpose: "Shows emoji expressions"}
+  - {qty: "2", part: "LED (red and blue)", purpose: "Indicates loss or gain"}
+  - {qty: "1", part: "Buzzer", purpose: "Plays reward and alert sounds"}
+  - {qty: "1", part: "5 V 4 A power supply", purpose: "Powers the servos and boards"}
+  - {qty: "5", part: "Rod or block with guide", purpose: "Forms each moving bar"}
+  - {qty: "1", part: "Small desk top or plywood box", purpose: "Holds the mechanism"}
+faq:
+  - q: "Is it a full size desk that changes shape?"
+    a: "No. It is a small desktop model, and only some parts of the original MIT concept are implemented."
+  - q: "Where does the graph data come from?"
+    a: "You enter or store values on the web page, and the server sends them to the ESP32."
+  - q: "Do I need web development experience?"
+    a: "Basic HTML and Python help. The web page is small and can be learned while building."
+  - q: "Can I show my own data?"
+    a: "Yes. Any set of numbers can be scaled to the height of the bars."
+viva:
+  - q: "What is a shape display?"
+    a: "It is a surface or set of pins that moves to represent information physically, so data can be seen and touched."
+  - q: "How is a number converted into bar height?"
+    a: "The value is scaled from the data range to the servo angle range, for example using the map function."
+  - q: "Why use a PCA9685 driver?"
+    a: "It produces stable PWM for up to 16 servos over I2C and saves microcontroller pins."
+  - q: "Why is a separate power supply used for servos?"
+    a: "Several servos moving together draw more current than the board can supply."
+  - q: "How does the ESP32 get data from the server?"
+    a: "It connects to Wi-Fi and sends HTTP requests to the Flask server, which replies with the values."
+  - q: "What is gamification?"
+    a: "Using game features such as sounds, rewards and expressions to make a task more engaging."
+included: [kit, report, support, viva-help]

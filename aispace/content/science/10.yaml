@@ -1,0 +1,44 @@
+category: science
+id: 10
+name: Electromagnet Crane Model
+abstract: >-
+  A magnet that can be switched on and off is very useful. In this model you wind wire around an iron nail and hang it from a small cardboard crane. With the switch on it lifts paper clips, and with the switch off it drops them. You can test how more turns make it stronger.
+applications:
+  - "Science exhibitions"
+  - "Lessons on electromagnetism"
+  - "Model of scrapyard cranes"
+  - "Fair test experiments"
+bom:
+  - {qty: "1", part: "Large iron nail (10 cm)", purpose: "Core of the electromagnet"}
+  - {qty: "1", part: "Insulated copper wire (3 to 4 m, thin)", purpose: "Coil"}
+  - {qty: "2", part: "AA cell with holder", purpose: "Power"}
+  - {qty: "1", part: "Small slide or push switch", purpose: "Turns the magnet on and off"}
+  - {qty: "1", part: "Cardboard tube or ice cream sticks", purpose: "Crane tower"}
+  - {qty: "1", part: "String and pencil", purpose: "Winding drum"}
+  - {qty: "1", part: "Set of paper clips and pins", purpose: "Load to lift"}
+  - {qty: "1", part: "Glue and tape", purpose: "Assembly"}
+faq:
+  - q: "Why does the wire or cell get warm?"
+    a: "Current flows easily through a short coil. Switch it off after a few seconds."
+  - q: "How many clips can it lift?"
+    a: "It depends on the turns, the cells and the nail. Counting them is your experiment."
+  - q: "Is a ready kit needed?"
+    a: "Most items are easy to find at a stationery or electrical shop."
+  - q: "How long does it take?"
+    a: "About three to four hours."
+viva:
+  - q: "What is an electromagnet?"
+    a: "A magnet made by passing current through a coil, usually around an iron core."
+  - q: "How can you make it stronger?"
+    a: "Use more turns or more current."
+  - q: "Why use an iron nail?"
+    a: "Iron becomes strongly magnetic and increases the field."
+  - q: "Why does it drop the clips when switched off?"
+    a: "Without current, the magnetic field nearly disappears."
+  - q: "Why must the wire have insulation?"
+    a: "Otherwise turns touch and current skips the coil."
+  - q: "Where are electromagnets used?"
+    a: "In scrapyard cranes, electric bells and motors."
+included: [support, viva-help]
+safety: >-
+  Keep the switch on only for short periods because the coil and cells can heat up. Ask an adult for help with cutting.

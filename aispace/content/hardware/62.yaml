@@ -1,0 +1,48 @@
+category: hardware
+id: 62
+name: Automated Seed Sowing Robot for Precision Farming
+abstract: >-
+  Sowing by hand is tiring and places seeds unevenly. This robot drives along a row and drops seeds at regular spacing from a servo-controlled hopper, avoids obstacles with ultrasonic sensing and records its position with GPS. It is a low-cost prototype aimed at small farm research.
+applications:
+  - "Small and medium farm trials"
+  - "Organic farming demonstrations"
+  - "Agricultural robotics research"
+  - "Greenhouse bed sowing"
+bom:
+  - {qty: "1", part: "Arduino Mega or ESP32 board", purpose: "Main controller"}
+  - {qty: "4", part: "DC gear motor with wheels", purpose: "Drives the robot"}
+  - {qty: "2", part: "L298N motor driver", purpose: "Controls motors"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Detects obstacles"}
+  - {qty: "2", part: "Servo motor (SG90 or MG995)", purpose: "Meters seeds and lowers the furrow tool"}
+  - {qty: "1", part: "NEO-6M GPS module", purpose: "Logs position"}
+  - {qty: "1", part: "Seed hopper", purpose: "Holds seeds"}
+  - {qty: "1", part: "Chassis frame", purpose: "Carries the parts"}
+  - {qty: "1", part: "Li-ion battery pack with protection", purpose: "Power"}
+  - {qty: "1", part: "Furrow opener and soil cover piece", purpose: "Makes and closes the seed row"}
+faq:
+  - q: "Which seeds can it sow?"
+    a: "Small and medium dry seeds that suit the hopper opening. Adjust the metering part for each type."
+  - q: "Can GPS place seeds to the centimetre?"
+    a: "No. A basic module is accurate to a few metres, so spacing comes from motion and timing or wheel encoders."
+  - q: "Will it run on a real field?"
+    a: "On level, soft, prepared soil in small trials. Rough land needs a stronger design."
+  - q: "Does it need internet?"
+    a: "No."
+viva:
+  - q: "How is seed spacing controlled?"
+    a: "By releasing a seed after a set travel distance, measured by time or wheel encoders."
+  - q: "Why are encoders better than timing?"
+    a: "Timing changes with battery voltage and soil, while encoders measure actual wheel rotation."
+  - q: "What determines sowing depth?"
+    a: "The height of the furrow opener."
+  - q: "Why use two motor drivers?"
+    a: "To handle the current of four motors."
+  - q: "How does GPS find position?"
+    a: "It times signals from several satellites and calculates distance to each."
+  - q: "What is the advantage of precision sowing?"
+    a: "Less seed waste, less crowding and more even growth."
+  - q: "What limits low-cost field robots?"
+    a: "Traction, battery life, weather protection and positioning accuracy."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep hands clear of moving wheels and tools, and charge the lithium battery with a suitable charger.

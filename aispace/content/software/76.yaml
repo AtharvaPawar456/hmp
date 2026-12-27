@@ -1,0 +1,72 @@
+category: software
+id: 76
+name: Plant Disease Detector
+highlight: "Identify crop diseases from a leaf photo and suggest next steps."
+tags: [computer vision, plant disease, agriculture, transfer learning, image classification, mobile]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Crop diseases spread fast and early notice helps. This app takes a leaf photo, classifies it as healthy or a likely disease with a confidence value and suggests basic next steps. The result is a first check, to be confirmed with an agriculture officer.
+applications:
+  - "Farmer first check tools"
+  - "Agriculture education"
+  - "Nursery and garden monitoring"
+  - "Image classification study"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "TensorFlow or PyTorch", purpose: "Model training"}
+  - {qty: "1", part: "MobileNet or EfficientNet pre-trained model", purpose: "Transfer learning"}
+  - {qty: "1", part: "OpenCV", purpose: "Image preparation"}
+  - {qty: "1", part: "Flask or FastAPI", purpose: "Server"}
+  - {qty: "1", part: "React or Android app", purpose: "Photo upload"}
+  - {qty: "1", part: "PlantVillage dataset", purpose: "Training images"}
+faq:
+  - q: "Which crops are covered?"
+    a: "Those in the training data, such as tomato, potato and others in PlantVillage."
+  - q: "Will it work on field photos?"
+    a: "Less well than on clean leaf images unless trained with field photos."
+  - q: "Does it recommend pesticides?"
+    a: "It gives general steps only. Ask an agriculture officer before any treatment."
+  - q: "Can it work offline?"
+    a: "Yes, a small model can run on a phone."
+viva:
+  - q: "What is transfer learning?"
+    a: "Reusing a model trained on a large dataset for a new task."
+  - q: "Why augment images?"
+    a: "To handle different angles and light."
+  - q: "What is a confusion matrix used for?"
+    a: "To see which diseases get mixed up."
+  - q: "Why can lab trained models fail in fields?"
+    a: "Backgrounds and lighting differ from the training images."
+  - q: "What should happen with low confidence?"
+    a: "Say it is unsure and ask for a clearer photo or expert."
+  - q: "Why choose MobileNet for phones?"
+    a: "It is small and fast."
+  - q: "What is overfitting?"
+    a: "Doing well on training images but poorly on new ones."
+included: [support, viva-help]
+description:
+  overview: "A leaf photo classifier with simple next step advice."
+  features:
+    - "Camera or gallery upload"
+    - "Disease or healthy result with confidence"
+    - "Plain next step suggestions"
+    - "Unsure reply for poor images"
+    - "History of checks"
+  tech: "Python, TensorFlow or PyTorch with MobileNet or EfficientNet, OpenCV, Flask or FastAPI and a web or Android front end."
+  steps:
+    - "Get and split the dataset"
+    - "Augment images"
+    - "Train with transfer learning"
+    - "Check errors per class"
+    - "Write advice text for each class"
+    - "Build the app and test on real photos"
+  learn:
+    - "Transfer learning"
+    - "Model evaluation"
+    - "Mobile or web deployment"
+    - "Limits of datasets"
+note: >-
+  The suggestion is only a first check. Confirm the disease and any treatment with an agriculture officer.

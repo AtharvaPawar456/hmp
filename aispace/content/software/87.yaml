@@ -1,0 +1,70 @@
+category: software
+id: 87
+name: House Price Estimator
+highlight: "Predict house prices from location and features and compare several regression models."
+tags: [predictive analytics, regression, house price, feature engineering, data science, web app]
+difficulty: beginner
+time: "15-25 hrs"
+branches: [computer-it, ai-ds, civil]
+levels: [diploma, be, final-year]
+abstract: >-
+  House prices depend on area, size and location. This project cleans a public housing dataset, trains several regression models, compares their errors and offers a web form that estimates a price. It is a good first project in data science.
+applications:
+  - "Learning regression"
+  - "Real estate data study"
+  - "Portfolio projects"
+  - "Comparing model performance"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas and NumPy", purpose: "Data handling"}
+  - {qty: "1", part: "scikit-learn", purpose: "Regression models"}
+  - {qty: "1", part: "XGBoost", purpose: "Boosted model"}
+  - {qty: "1", part: "Matplotlib or Seaborn", purpose: "Charts"}
+  - {qty: "1", part: "Streamlit", purpose: "Prediction form"}
+  - {qty: "1", part: "Kaggle house price dataset", purpose: "Data"}
+faq:
+  - q: "Will it give the true market price?"
+    a: "No. It is an estimate from past data."
+  - q: "Does it cover my city?"
+    a: "Only if the dataset includes it."
+  - q: "Which model is best?"
+    a: "The project compares them and shows the errors."
+  - q: "Is a GPU needed?"
+    a: "No."
+viva:
+  - q: "What is regression?"
+    a: "Predicting a continuous number."
+  - q: "What are MAE and RMSE?"
+    a: "Average absolute error and root mean squared error."
+  - q: "Why split train and test data?"
+    a: "To check performance on unseen data."
+  - q: "What is cross validation?"
+    a: "Testing on several different splits."
+  - q: "What is feature engineering?"
+    a: "Making useful inputs from raw data."
+  - q: "How are categorical values like locality handled?"
+    a: "By encoding them as numbers, such as one hot encoding."
+  - q: "Why remove outliers carefully?"
+    a: "Extreme values can distort the model, but some are real."
+included: [support, viva-help]
+description:
+  overview: "A regression project that estimates house prices and compares models."
+  features:
+    - "Data cleaning and charts"
+    - "Several regression models"
+    - "Error comparison"
+    - "Feature importance"
+    - "Web form for prediction"
+  tech: "Python, pandas, scikit-learn, XGBoost, Matplotlib and Streamlit."
+  steps:
+    - "Load and explore data"
+    - "Handle missing values and outliers"
+    - "Create features"
+    - "Train and compare models"
+    - "Choose the best with cross validation"
+    - "Build the form"
+  learn:
+    - "Data cleaning"
+    - "Regression models"
+    - "Model comparison"
+    - "Deploying a simple app"

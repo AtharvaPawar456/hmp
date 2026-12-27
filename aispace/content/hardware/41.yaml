@@ -1,0 +1,43 @@
+category: hardware
+id: 41
+name: Automatic Rain-Sensing Cloth Shade System
+abstract: >-
+  Sudden rain can soak washing before anyone reaches it. In this model a rain sensor tells an Arduino Nano that water has arrived, and a servo moves the cloth stand under a shelter while a buzzer and LED alert the family. It is a low-cost, easy mini project for diploma and engineering students.
+applications:
+  - "Protecting clothes drying outdoors"
+  - "Covering grain or food drying in the open"
+  - "Automatic window or vent cover concepts"
+  - "Smart home demonstrations"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Controls the system"}
+  - {qty: "1", part: "Rain sensor module", purpose: "Detects raindrops"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Moves the cloth stand"}
+  - {qty: "1", part: "Buzzer", purpose: "Alerts when rain starts"}
+  - {qty: "2", part: "LED", purpose: "Shows dry or rain status"}
+  - {qty: "2", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "Battery or 5 V adapter", purpose: "Powers the circuit"}
+  - {qty: "1", part: "Cardboard shelter and stand model", purpose: "Demonstration setup"}
+  - {qty: "1", part: "Jumper wires and mounting hardware", purpose: "Assembly"}
+faq:
+  - q: "Can it move real clothes?"
+    a: "The model uses a small servo. A full size stand needs a geared motor and limit switches."
+  - q: "Will it bring clothes back out when rain stops?"
+    a: "The code can do this after the sensor stays dry for a set time."
+  - q: "Do dew or splashes trigger it?"
+    a: "They can. Adjust the sensitivity on the sensor module."
+  - q: "Is coding difficult?"
+    a: "No. The program is short and beginner friendly."
+viva:
+  - q: "How does a rain sensor work?"
+    a: "Water bridging the tracks on its board lowers the resistance, which changes the output voltage."
+  - q: "What is the difference between its digital and analog outputs?"
+    a: "The digital output switches at a set threshold, and the analog output shows how wet the board is."
+  - q: "Why does the sensor board corrode?"
+    a: "Current through wet tracks causes electrolysis, so it can be powered only when reading."
+  - q: "How does the servo know its position?"
+    a: "It has an internal potentiometer and control circuit that follow the PWM command."
+  - q: "Why add a delay before reopening?"
+    a: "To avoid moving back and forth during short pauses in rain."
+  - q: "How would you scale this up?"
+    a: "Use a DC geared motor with a driver, limit switches and a weatherproof frame."
+included: [kit, report, support, viva-help]

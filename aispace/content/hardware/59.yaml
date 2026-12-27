@@ -1,0 +1,48 @@
+category: hardware
+id: 59
+name: Smart Respiratory Monitoring System using IoT Sensors
+abstract: >-
+  People with asthma or lung disease benefit from knowing how their breathing changes. This system measures airflow with a sensor to estimate breathing rate and pattern, records room temperature and humidity, and shows both on an OLED screen and an online dashboard. It is a student research prototype, not a medical diagnostic device.
+applications:
+  - "Home monitoring research for asthma and COPD"
+  - "Biomedical instrumentation laboratories"
+  - "Telehealth concept demonstrations"
+  - "Study of environmental triggers"
+  - "Breathing exercise feedback"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads sensors and uploads data"}
+  - {qty: "1", part: "Airflow sensor suited to breathing", purpose: "Detects inhale and exhale"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Measures room temperature and humidity"}
+  - {qty: "1", part: "0.96 inch OLED display", purpose: "Shows breathing rate"}
+  - {qty: "2", part: "Push button", purpose: "Starts and stops a session"}
+  - {qty: "1", part: "Buzzer", purpose: "Alerts on abnormal values"}
+  - {qty: "1", part: "Disposable or washable mouthpiece with tube", purpose: "Guides breath to the sensor"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the device"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Connections"}
+faq:
+  - q: "Can it diagnose asthma?"
+    a: "No. Only a doctor with approved equipment can diagnose."
+  - q: "Is it safe to breathe into?"
+    a: "Use a clean mouthpiece for each person and do not restrict normal breathing."
+  - q: "Do I need a biomedical background?"
+    a: "Basic electronics and programming are enough, and the report covers the body terms."
+  - q: "Can a family member see readings remotely?"
+    a: "Yes, through the cloud dashboard when the device is online."
+viva:
+  - q: "How is breathing rate calculated?"
+    a: "By counting breathing cycles in the airflow signal over a time window and converting to breaths per minute."
+  - q: "What is a normal adult resting breathing rate?"
+    a: "About 12 to 20 breaths per minute."
+  - q: "Why record humidity and temperature?"
+    a: "Very dry, humid or cold air can trigger breathing problems in some people."
+  - q: "Which protocols can send the data?"
+    a: "HTTP or MQTT over Wi-Fi."
+  - q: "Why is MQTT popular in IoT?"
+    a: "It is lightweight and uses publish and subscribe, which suits frequent small messages."
+  - q: "How do you remove noise from the signal?"
+    a: "With a moving average or low-pass filter and a threshold with hysteresis."
+  - q: "Why is this not a certified medical device?"
+    a: "It has not been calibrated against medical standards or tested clinically."
+included: [kit, report, support, viva-help]
+safety: >-
+  This is not for diagnosis or emergency use. Keep the mouthpiece hygienic and power the device only from a low-voltage supply.

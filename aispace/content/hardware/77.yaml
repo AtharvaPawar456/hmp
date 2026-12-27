@@ -1,0 +1,46 @@
+category: hardware
+id: 77
+name: Smart Wearable Navigation Assistant for Blind People
+abstract: >-
+  Walking safely is hard when obstacles cannot be seen. This waist belt uses three ultrasonic sensors to watch the front, left and right, and warns the wearer with vibration on that side. A mobile app can turn the information into voice guidance. It is an assistive prototype that works alongside, not instead of, a white cane.
+applications:
+  - "Mobility aid research for visually impaired people"
+  - "Assistive technology exhibitions"
+  - "Wearable electronics study"
+  - "Social innovation projects"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads sensors and drives feedback"}
+  - {qty: "1", part: "ESP32 development board", purpose: "Wireless link to the phone"}
+  - {qty: "3", part: "HC-SR04 ultrasonic sensor", purpose: "Detects obstacles in three directions"}
+  - {qty: "3", part: "Coin vibration motor", purpose: "Gives directional touch alerts"}
+  - {qty: "3", part: "Transistor with diode", purpose: "Drives each motor"}
+  - {qty: "2", part: "LED", purpose: "Status"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Urgent warning"}
+  - {qty: "1", part: "Rechargeable battery with charging circuit", purpose: "Power"}
+  - {qty: "1", part: "Custom PCB", purpose: "Holds the electronics"}
+  - {qty: "1", part: "Waist belt", purpose: "Wearable mount"}
+faq:
+  - q: "Can it replace a white cane or guide dog?"
+    a: "No. It is an additional aid and a prototype."
+  - q: "Will it detect holes and stairs going down?"
+    a: "Not reliably with forward facing sensors. That needs a downward sensor."
+  - q: "Which languages can the app speak?"
+    a: "The design supports several languages. Ask which are included before you choose it."
+  - q: "Does vibration work without the phone?"
+    a: "Yes, obstacle alerts run on the belt itself."
+viva:
+  - q: "Why are three sensors used?"
+    a: "To tell the wearer on which side the obstacle is."
+  - q: "Why give vibration instead of only sound?"
+    a: "It does not block hearing, which blind users rely on."
+  - q: "How does vibration show distance?"
+    a: "Faster or stronger pulses mean a closer obstacle."
+  - q: "Why are the sensors triggered one after another?"
+    a: "To avoid one sensor hearing another's echo."
+  - q: "Why use a transistor for the motors?"
+    a: "A pin cannot supply enough current, and the diode protects against spikes."
+  - q: "What should be tested with users?"
+    a: "Comfort, ease of understanding alerts, false warnings and battery life."
+  - q: "What is the role of the ESP32?"
+    a: "It sends obstacle data to the app over Bluetooth or internet."
+included: [kit, report, support, viva-help]

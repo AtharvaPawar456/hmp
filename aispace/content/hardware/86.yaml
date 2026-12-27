@@ -1,0 +1,44 @@
+category: hardware
+id: 86
+name: Smart Library Book Tracking and Automated Return System using RFID
+abstract: >-
+  Manual issue registers are slow and books go missing. This system reads RFID tags on books and member cards, updates a database to mark each book as issued or returned and shows the result on an OLED screen.
+applications:
+  - "School and college libraries"
+  - "Public libraries"
+  - "Office document rooms"
+  - "Equipment lending counters"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads tags and talks to the server"}
+  - {qty: "1", part: "RC522 RFID reader", purpose: "Identifies books and members"}
+  - {qty: "10", part: "RFID tag or card", purpose: "Labels books and members"}
+  - {qty: "1", part: "0.96 inch I2C OLED display", purpose: "Shows status"}
+  - {qty: "1", part: "Buzzer", purpose: "Confirms scans"}
+  - {qty: "2", part: "Push button", purpose: "Selects issue or return"}
+  - {qty: "1", part: "5 V power supply", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Do I need a server?"
+    a: "Yes. XAMPP or WAMP on a laptop is enough for the demonstration."
+  - q: "Does it calculate fines?"
+    a: "Due dates and fines can be added in the database program."
+  - q: "Can it detect books taken out of the gate?"
+    a: "Not with the short range reader. Exit gates need long range UHF equipment."
+  - q: "Can one reader handle a stack of books?"
+    a: "No. Scan them one at a time."
+viva:
+  - q: "Which tables would the database have?"
+    a: "Members, books and transactions."
+  - q: "How does the system know whether to issue or return?"
+    a: "From the selected mode or the current status of the book."
+  - q: "Why is RFID faster than barcodes?"
+    a: "It needs no line of sight alignment."
+  - q: "What frequency does the RC522 use?"
+    a: "13.56 MHz."
+  - q: "What is the job of the PHP API?"
+    a: "To receive requests from the ESP32 and update the database."
+  - q: "How do you stop an unknown card being used?"
+    a: "Accept only IDs registered in the database."
+  - q: "Why store a transaction history?"
+    a: "To track borrowing and overdue books."
+included: [kit, report, support, viva-help]

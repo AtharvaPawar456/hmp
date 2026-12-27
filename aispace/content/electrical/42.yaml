@@ -1,0 +1,46 @@
+category: electrical
+id: 42
+name: Hybrid Battery-Supercapacitor Power Smoothing
+abstract: >-
+  Renewable power changes quickly, and rapid current swings age batteries. This project pairs a supercapacitor with a battery and splits the demand with a low pass filter, so the supercapacitor takes fast changes and the battery handles steady energy.
+applications:
+  - "Solar and wind output smoothing"
+  - "EV regenerative braking study"
+  - "Microgrid power quality"
+  - "Battery life research"
+bom:
+  - {qty: "1", part: "Supercapacitor bank with balancing", purpose: "Handles fast power changes"}
+  - {qty: "1", part: "Battery with BMS", purpose: "Supplies steady energy"}
+  - {qty: "2", part: "Bidirectional DC-DC converter", purpose: "Controls each store"}
+  - {qty: "1", part: "Microcontroller or DSP board", purpose: "Runs the filter and control loops"}
+  - {qty: "4", part: "Current and voltage sensor", purpose: "Feedback"}
+  - {qty: "1", part: "DC source and variable load", purpose: "Creates fluctuations"}
+  - {qty: "2", part: "Fuse", purpose: "Protection"}
+  - {qty: "1", part: "Computer with MATLAB or Simulink", purpose: "Simulation"}
+faq:
+  - q: "Can it be a simulation only project?"
+    a: "Yes, hardware is optional if your guide accepts simulation."
+  - q: "Why not use only a bigger battery?"
+    a: "It still suffers fast current stress. The study compares both."
+  - q: "Does it give exact battery life?"
+    a: "It gives estimates from a model."
+  - q: "Which data is used?"
+    a: "Solar or wind power profiles."
+viva:
+  - q: "Why combine a battery and supercapacitor?"
+    a: "The battery has high energy density and the supercapacitor high power density."
+  - q: "How is the power reference split?"
+    a: "A low pass filter gives the slow part, and the remainder is the fast part."
+  - q: "What does the filter cut-off decide?"
+    a: "How much of the fluctuation each store takes."
+  - q: "Why manage supercapacitor state of charge?"
+    a: "So it has room to absorb or supply the next change."
+  - q: "How is energy stored in a capacitor calculated?"
+    a: "Half C V squared."
+  - q: "Why are converters needed for each store?"
+    a: "Voltages differ and power must be controlled independently."
+  - q: "Why balance series supercapacitors?"
+    a: "Differences in cells could cause one to exceed its voltage rating."
+included: [kit, report, support, viva-help]
+safety: >-
+  Supercapacitors and batteries can deliver huge currents if shorted. Fuse them, discharge safely and use insulated tools.

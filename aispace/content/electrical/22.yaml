@@ -1,0 +1,47 @@
+category: electrical
+id: 22
+name: Series Arc Fault Detector
+abstract: >-
+  A loose joint or damaged cable can arc quietly and start a fire while normal breakers do not trip. This detector senses high-frequency noise on the line current, extracts arc features and trips a relay. Thresholds are tuned with a supervised test arc.
+applications:
+  - "Residential wiring protection research"
+  - "Industrial panels"
+  - "Solar DC and AC wiring study"
+  - "Electrical fire prevention research"
+bom:
+  - {qty: "1", part: "High-frequency current transformer", purpose: "Picks up arc noise"}
+  - {qty: "1", part: "Band-pass filter with op-amps", purpose: "Isolates the arc frequency band"}
+  - {qty: "1", part: "Arduino or STM32 board", purpose: "Analyses and decides"}
+  - {qty: "1", part: "Relay", purpose: "Trips the circuit"}
+  - {qty: "1", part: "Isolated power supply", purpose: "Powers electronics"}
+  - {qty: "1", part: "Enclosed arc test setup", purpose: "Controlled test source"}
+  - {qty: "1", part: "Test load such as a heater or motor", purpose: "Line current"}
+  - {qty: "1", part: "MCB and RCCB", purpose: "Lab protection"}
+  - {qty: "1", part: "LED indicator", purpose: "Shows a detection event"}
+faq:
+  - q: "Is it a certified AFCI?"
+    a: "No. It is a research prototype."
+  - q: "Why does it sometimes trip without an arc?"
+    a: "Motors and switching supplies create similar noise. Tuning reduces this."
+  - q: "Do I need signal processing knowledge?"
+    a: "Basic filters and FFT are used and explained in the study."
+  - q: "Which software analyses the signal?"
+    a: "MATLAB or Python, with firmware on Arduino or STM32."
+viva:
+  - q: "What is a series arc fault?"
+    a: "An arc across a break or loose contact in one conductor, in series with the load."
+  - q: "Why do MCBs miss series arcs?"
+    a: "The current is limited by the load, so it stays below the trip level."
+  - q: "Which features indicate an arc?"
+    a: "Broadband high-frequency noise, flat shoulders near zero crossings and irregular cycle to cycle changes."
+  - q: "Why use a band-pass filter?"
+    a: "To remove the 50 Hz component and keep the arc band."
+  - q: "What is nuisance tripping?"
+    a: "Tripping when there is no real fault."
+  - q: "What is the Nyquist condition?"
+    a: "The sampling rate must be more than twice the highest signal frequency."
+  - q: "How would you validate the detector?"
+    a: "Count correct detections and false trips over many tests with different loads."
+included: [kit, report, support, viva-help]
+safety: >-
+  Arc testing on mains can cause fire, burns and shock. It must be done only in an electrical lab under expert supervision with an enclosed arc setup.

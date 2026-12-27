@@ -1,0 +1,70 @@
+category: software
+id: 88
+name: Sales Demand Forecasting
+highlight: "Predict next month's stock needs for a small shop."
+tags: [predictive analytics, demand forecasting, time series, inventory, retail, dashboard]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Shops lose money from empty shelves and unsold stock. This project studies past sales, forecasts next month's demand for each item and suggests reorder quantities with a simple dashboard. It compares a basic method with stronger forecasting models.
+applications:
+  - "Kirana and small retail shops"
+  - "Pharmacy stock planning"
+  - "Canteen ingredient planning"
+  - "Learning time series analysis"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Sales data handling"}
+  - {qty: "1", part: "statsmodels or Prophet", purpose: "Forecasting"}
+  - {qty: "1", part: "XGBoost", purpose: "Feature based model"}
+  - {qty: "1", part: "Streamlit and Plotly", purpose: "Dashboard"}
+  - {qty: "1", part: "SQLite", purpose: "Sales records"}
+  - {qty: "1", part: "Kaggle store item demand dataset", purpose: "Data"}
+faq:
+  - q: "Can it use my shop's sales?"
+    a: "Yes, from a CSV with date, item and quantity."
+  - q: "How much history is needed?"
+    a: "At least a year is better for seasonal effects."
+  - q: "Does it predict festivals?"
+    a: "Only if holiday information is added."
+  - q: "Are forecasts exact?"
+    a: "No, they are estimates with a range."
+viva:
+  - q: "What is a time series?"
+    a: "Values recorded over time."
+  - q: "What are trend and seasonality?"
+    a: "Long term direction and repeating patterns."
+  - q: "Why split by time and not randomly?"
+    a: "The model must not learn from the future."
+  - q: "What is a naive forecast?"
+    a: "Using the last value, a baseline to beat."
+  - q: "What is MAPE?"
+    a: "Mean absolute percentage error, which is unreliable near zero sales."
+  - q: "What is safety stock?"
+    a: "Extra stock kept for unexpected demand."
+  - q: "Why can new items not be forecast well?"
+    a: "They have no sales history."
+included: [support, viva-help]
+description:
+  overview: "A sales forecasting and reorder helper for a small shop."
+  features:
+    - "CSV sales upload"
+    - "Item wise forecast with range"
+    - "Baseline comparison"
+    - "Reorder suggestion using stock and safety level"
+    - "Charts of trends"
+  tech: "Python, pandas, statsmodels or Prophet, XGBoost, SQLite, Streamlit and Plotly."
+  steps:
+    - "Clean sales data"
+    - "Explore trend and seasonality"
+    - "Build a baseline"
+    - "Train forecasting models"
+    - "Test on recent months"
+    - "Compute reorder quantities and dashboard"
+  learn:
+    - "Time series basics"
+    - "Forecast evaluation"
+    - "Inventory concepts"
+    - "Dashboard building"

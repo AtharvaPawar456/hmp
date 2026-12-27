@@ -1,0 +1,46 @@
+category: science
+id: 29
+name: Arduino Pulse Rate Monitor
+abstract: >-
+  Smartwatches show your heart rate using light. This project uses an optical pulse sensor, an Arduino Uno and a small OLED screen to detect each beat, calculate beats per minute and draw the waveform. You compare your pulse at rest and after exercise.
+applications:
+  - "Biology and physics exhibitions"
+  - "Lessons on the circulatory system"
+  - "Studying effects of exercise"
+  - "Introduction to biomedical devices"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Controller"}
+  - {qty: "1", part: "Pulse sensor module", purpose: "Detects beats"}
+  - {qty: "1", part: "0.96 inch I2C OLED display", purpose: "Shows BPM and wave"}
+  - {qty: "1", part: "LED", purpose: "Blinks with each beat"}
+  - {qty: "1", part: "220 ohm resistor", purpose: "Protects the LED"}
+  - {qty: "1", part: "Breadboard with jumper wires", purpose: "Connections"}
+  - {qty: "1", part: "Velcro strap", purpose: "Holds the finger steady"}
+  - {qty: "1", part: "USB power bank", purpose: "Power"}
+faq:
+  - q: "Is it medically accurate?"
+    a: "No. It is for learning, not diagnosis."
+  - q: "Why is the reading jumping?"
+    a: "Keep the finger still, press gently and avoid bright light."
+  - q: "Which library is used?"
+    a: "PulseSensor Playground, or your own peak detection code."
+  - q: "How long does it take?"
+    a: "Four to five hours."
+viva:
+  - q: "What is photoplethysmography?"
+    a: "Measuring blood volume changes with light."
+  - q: "Why does the signal change with each beat?"
+    a: "Blood volume in the finger rises and falls, changing how much light is reflected."
+  - q: "How is BPM calculated?"
+    a: "60 divided by the time between two beats in seconds."
+  - q: "What is a normal resting pulse for teenagers?"
+    a: "About 60 to 100 beats per minute."
+  - q: "Why does pulse rise after jogging?"
+    a: "Muscles need more oxygen, so the heart pumps faster."
+  - q: "Why sample about 500 times a second?"
+    a: "To find the peaks of each beat accurately."
+  - q: "Which pins does the OLED use?"
+    a: "SDA and SCL of the I2C bus."
+included: [support, viva-help]
+safety: >-
+  Power it only from a battery or power bank when on the body, and stop exercising if you feel unwell.

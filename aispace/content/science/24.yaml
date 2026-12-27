@@ -1,0 +1,46 @@
+category: science
+id: 24
+name: Arduino Automatic Plant Watering System
+abstract: >-
+  Plants often dry out when people forget to water them. This system reads soil moisture with a sensor and an Arduino Uno switches a small pump on through a relay when the soil is too dry. It introduces feedback control used in modern farming.
+applications:
+  - "Potted plants at home"
+  - "School garden corner"
+  - "Smart agriculture exhibitions"
+  - "Learning sensors and relays"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Controller"}
+  - {qty: "1", part: "Capacitive soil moisture sensor v1.2", purpose: "Measures moisture"}
+  - {qty: "1", part: "5 V single channel relay module", purpose: "Switches the pump"}
+  - {qty: "1", part: "Mini submersible pump (3 V to 5 V) with pipe", purpose: "Waters the plant"}
+  - {qty: "1", part: "16x2 I2C LCD (optional)", purpose: "Shows readings"}
+  - {qty: "1", part: "Breadboard with jumper wires", purpose: "Connections"}
+  - {qty: "1", part: "Potted plant and water container", purpose: "Test setup"}
+  - {qty: "1", part: "USB power bank", purpose: "Power"}
+faq:
+  - q: "Do I need to know programming?"
+    a: "Basic Arduino is enough, and the program is short."
+  - q: "Why are my readings different from others?"
+    a: "Each sensor and soil is different, so calibrate in dry and wet soil."
+  - q: "Can the pump run dry?"
+    a: "No, keep it covered with water."
+  - q: "How long does it take?"
+    a: "Five to six hours."
+viva:
+  - q: "What is feedback control?"
+    a: "Measuring the result and using it to decide the next action."
+  - q: "How does a capacitive sensor work?"
+    a: "Water changes the capacitance of the soil around the probe, which changes the output voltage."
+  - q: "Why is it better than a resistive probe?"
+    a: "It does not corrode as quickly."
+  - q: "What is the job of the relay?"
+    a: "It lets the Arduino switch the pump without supplying its current."
+  - q: "What is calibration here?"
+    a: "Recording readings in dry and wet soil to set the threshold."
+  - q: "Does a higher reading mean wetter soil with this sensor?"
+    a: "No, the value usually falls as soil gets wetter."
+  - q: "What happens with two thresholds?"
+    a: "The pump does not switch rapidly on and off."
+included: [support, viva-help]
+safety: >-
+  Keep water away from the Arduino and power bank.

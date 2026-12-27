@@ -1,0 +1,41 @@
+category: craft
+id: 56
+name: Pipe Cleaner Lily Bouquet
+abstract: >-
+  Fresh flowers wilt, but these lilies stay bright. Six pointed petals are joined to a green stem, yellow stamens are added and three to five flowers are wrapped into a bouquet.
+applications:
+  - "Mother's Day gift"
+  - "Teachers' Day gift"
+  - "Home decoration"
+  - "Craft fair display"
+bom:
+  - {qty: "20", part: "Red, pink or orange pipe cleaner", purpose: "Petals"}
+  - {qty: "10", part: "Green pipe cleaner", purpose: "Stems and leaves"}
+  - {qty: "3", part: "Yellow pipe cleaner", purpose: "Stamens"}
+  - {qty: "1", part: "Floral tape or green ribbon", purpose: "Wraps the bouquet"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+faq:
+  - q: "How many flowers are in the bouquet?"
+    a: "Three to five, as you like."
+  - q: "Can I use two petal colours?"
+    a: "Yes, it looks more natural."
+  - q: "How long does it take?"
+    a: "About one to two hours for a bunch."
+  - q: "Will it lose shape?"
+    a: "Gently bend it back, as the wire inside holds the form."
+viva:
+  - q: "How many petals does each lily have?"
+    a: "Six."
+  - q: "What are stamens?"
+    a: "The parts of a flower that carry pollen."
+  - q: "Why curl the petal tips back?"
+    a: "To give the trumpet shape of a lily."
+  - q: "Why wrap the stems together?"
+    a: "To hold the bouquet firmly."
+  - q: "What helps pollen move between flowers?"
+    a: "Insects, birds and wind."
+  - q: "Why do we use long stems?"
+    a: "To make a tall and graceful bouquet."
+included: [support, viva-help]
+safety: >-
+  Take care with sharp wire ends and get an adult's help when cutting.

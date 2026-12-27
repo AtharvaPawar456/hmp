@@ -1,0 +1,69 @@
+category: software
+id: 104
+name: Bird and Animal Sound Identifier
+highlight: "Recognize bird and animal species from short recordings."
+tags: [speech ai, sound classification, bird call, spectrogram, deep learning, wildlife]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, extc-ece, instrumentation]
+levels: [be, final-year]
+abstract: >-
+  Many animals are heard before they are seen. This project turns short recordings into spectrograms and classifies the likely species from a chosen set, with confidence values. It can support nature study and student work on audio classification.
+applications:
+  - "Nature and birdwatching study"
+  - "Campus biodiversity surveys"
+  - "Environment education"
+  - "Audio classification practice"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "librosa", purpose: "Spectrograms"}
+  - {qty: "1", part: "TensorFlow or PyTorch", purpose: "Model"}
+  - {qty: "1", part: "Pre-trained audio or image CNN", purpose: "Transfer learning"}
+  - {qty: "1", part: "Streamlit", purpose: "Upload and record screen"}
+  - {qty: "1", part: "Xeno-canto recordings and ESC-50 dataset", purpose: "Training data"}
+faq:
+  - q: "How many species can it identify?"
+    a: "A chosen set with enough recordings, not every species."
+  - q: "Does wind or traffic matter?"
+    a: "Yes, noise lowers accuracy."
+  - q: "Can I record outdoors?"
+    a: "Yes, a phone works, but keep a respectful distance from animals."
+  - q: "What about unknown sounds?"
+    a: "Low confidence is shown as unsure."
+viva:
+  - q: "What is a mel spectrogram?"
+    a: "A time and frequency picture on a scale close to human hearing."
+  - q: "Why can image models work on audio?"
+    a: "A spectrogram can be treated like a picture."
+  - q: "Why split recordings into windows?"
+    a: "Calls are short and recordings long."
+  - q: "What is noise augmentation?"
+    a: "Mixing noise into training audio to make the model robust."
+  - q: "How are overlapping calls handled?"
+    a: "With multi label output."
+  - q: "Why check recording licences?"
+    a: "Public recordings have terms of use."
+  - q: "Why is an unsure class useful?"
+    a: "The model should not force a species name."
+included: [support, viva-help]
+description:
+  overview: "A sound classifier for a chosen set of bird and animal calls."
+  features:
+    - "Upload or record audio"
+    - "Species guess with confidence"
+    - "Spectrogram view"
+    - "Unsure result for unclear sounds"
+    - "Observation log"
+  tech: "Python, librosa, TensorFlow or PyTorch with a pre-trained CNN and Streamlit."
+  steps:
+    - "Choose species and collect recordings"
+    - "Cut into windows and clean"
+    - "Make spectrograms"
+    - "Train with augmentation"
+    - "Test on separate recordings"
+    - "Build the app"
+  learn:
+    - "Audio signal basics"
+    - "Transfer learning"
+    - "Data licensing"
+    - "Model evaluation"

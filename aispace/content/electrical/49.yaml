@@ -1,0 +1,48 @@
+category: electrical
+id: 49
+name: DC-DC Boost Converter for Solar Charger
+abstract: >-
+  A small solar panel often gives less voltage than a battery needs. This project designs, simulates and builds a boost converter, studies duty cycle, inductor ripple and efficiency, and uses feedback to charge a battery safely.
+applications:
+  - "Low voltage solar charging"
+  - "Portable chargers"
+  - "LED drivers"
+  - "Power electronics laboratory"
+bom:
+  - {qty: "1", part: "MOSFET", purpose: "Switch"}
+  - {qty: "1", part: "Fast or Schottky diode", purpose: "Blocks reverse flow"}
+  - {qty: "1", part: "Power inductor", purpose: "Stores energy"}
+  - {qty: "3", part: "Capacitor", purpose: "Input and output filtering"}
+  - {qty: "1", part: "PWM controller IC or Arduino Nano", purpose: "Generates PWM"}
+  - {qty: "2", part: "Feedback resistor", purpose: "Senses output"}
+  - {qty: "1", part: "Small solar panel", purpose: "Input"}
+  - {qty: "1", part: "Battery with protection", purpose: "Load"}
+  - {qty: "1", part: "Heat sink", purpose: "Cooling"}
+  - {qty: "1", part: "LTspice or Proteus software", purpose: "Simulation"}
+faq:
+  - q: "Can I just buy a boost module?"
+    a: "A module works, but the project is about designing one and measuring it."
+  - q: "Is simulation necessary?"
+    a: "It saves parts and shows expected waveforms first."
+  - q: "Why does the output shoot up?"
+    a: "A boost converter with no load or feedback can reach high voltage. Always keep feedback and a load."
+  - q: "Which software is used?"
+    a: "LTspice or Proteus."
+viva:
+  - q: "What is the ideal boost output?"
+    a: "Input voltage divided by one minus the duty cycle."
+  - q: "What happens when the switch is on?"
+    a: "Current builds up in the inductor and the diode blocks."
+  - q: "What happens when it turns off?"
+    a: "The inductor adds its voltage to the input and charges the output."
+  - q: "What is continuous conduction mode?"
+    a: "Inductor current never falls to zero."
+  - q: "Why can it not reach very high gains in practice?"
+    a: "Losses grow sharply at high duty cycle."
+  - q: "What causes output ripple?"
+    a: "Capacitor charging and discharging and its series resistance."
+  - q: "Why regulate current for charging?"
+    a: "To protect the battery."
+included: [kit, report, support, viva-help]
+safety: >-
+  A boost converter can produce higher voltage than expected. Use feedback, fuses and battery protection.

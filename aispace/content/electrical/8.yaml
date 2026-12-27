@@ -1,0 +1,48 @@
+category: electrical
+id: 8
+name: Hybrid Wind-Solar Power Generator
+abstract: >-
+  Solar and wind often fill each other's gaps across the day and seasons. This project charges one battery from a small turbine and a PV panel, protects it with a dump load, logs each source and supplies AC loads through an inverter.
+applications:
+  - "Rural electrification"
+  - "Street lighting"
+  - "Telecom and remote sites"
+  - "Renewable energy research"
+bom:
+  - {qty: "1", part: "Small wind turbine", purpose: "Wind source"}
+  - {qty: "1", part: "Solar panel", purpose: "Solar source"}
+  - {qty: "1", part: "Hybrid charge controller", purpose: "Charges the battery from both"}
+  - {qty: "1", part: "12 V battery", purpose: "Storage"}
+  - {qty: "1", part: "Dump load resistor", purpose: "Absorbs excess wind power"}
+  - {qty: "2", part: "Current sensor", purpose: "Per-source current"}
+  - {qty: "2", part: "Voltage divider", purpose: "Per-source voltage"}
+  - {qty: "1", part: "Arduino board", purpose: "Data logging"}
+  - {qty: "1", part: "Inverter", purpose: "AC output"}
+  - {qty: "2", part: "Fuse", purpose: "Protection"}
+faq:
+  - q: "How can wind be shown indoors?"
+    a: "With a pedestal fan."
+  - q: "How much power will it give?"
+    a: "Small turbines give much less than their rating in light wind. Log and report actual values."
+  - q: "Do the blades pose a risk?"
+    a: "Yes, keep clear while they spin."
+  - q: "Can it run a fan or TV?"
+    a: "Only small loads within the battery and inverter limits."
+viva:
+  - q: "Why is a dump load needed for wind?"
+    a: "A turbine with no load can overspeed, so surplus power is diverted to a resistor."
+  - q: "How does wind power depend on speed?"
+    a: "On the cube of wind speed."
+  - q: "What is the Betz limit?"
+    a: "No turbine can capture more than about 59 percent of the wind's power."
+  - q: "Why rectify the turbine output?"
+    a: "Many small turbines generate three-phase AC, and a battery needs DC."
+  - q: "Why is hybrid supply more reliable?"
+    a: "The sources rarely drop to zero at the same times."
+  - q: "What is capacity factor?"
+    a: "Actual energy produced divided by the maximum possible at rated power."
+  - q: "What is logged and why?"
+    a: "Voltage and current of each source to show its contribution."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep hands away from turbine blades, secure the tower and fuse the battery. Take qualified help for the 230 V output.

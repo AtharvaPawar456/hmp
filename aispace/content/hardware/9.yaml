@@ -1,0 +1,49 @@
+category: hardware
+id: 9
+name: Robotic ARM for Material Segregation
+abstract: >-
+  Sorting mixed scrap by hand is slow and can be unsafe. This project is a servo-driven robotic arm that picks up objects and separates them into metal and non-metal, then sorts the non-metal items by colour. An ESP32 controls the motions and reports to a Flask web server with a simple dashboard. It suits final-year students interested in robotics and automation.
+applications:
+  - "Recycling and scrap sorting units"
+  - "Small manufacturing lines separating mixed parts"
+  - "Warehouses sorting items by colour code"
+  - "Laboratory demonstrations of pick-and-place automation"
+  - "E-waste pre-sorting trials"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Main controller and Wi-Fi link"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Handles indicators and helper inputs"}
+  - {qty: "1", part: "Robotic arm frame (4 DOF)", purpose: "Carries the joints and gripper"}
+  - {qty: "4", part: "MG996R or SG90 servo motor", purpose: "Moves the base, shoulder, elbow and gripper"}
+  - {qty: "1", part: "Inductive proximity sensor", purpose: "Detects metal objects"}
+  - {qty: "1", part: "TCS3200 colour sensor", purpose: "Identifies the colour of non-metal objects"}
+  - {qty: "1", part: "IR object sensor", purpose: "Senses that an object is waiting at the pick point"}
+  - {qty: "1", part: "OLED display", purpose: "Shows the detected category"}
+  - {qty: "1", part: "4x4 keypad", purpose: "Gives manual commands and mode selection"}
+  - {qty: "1", part: "Buzzer and red and blue LEDs", purpose: "Signals status and errors"}
+  - {qty: "1", part: "5 V high-current power supply or battery pack", purpose: "Powers the servos separately from the board"}
+  - {qty: "3", part: "Collection bin", purpose: "Holds the sorted objects"}
+faq:
+  - q: "What materials can it separate?"
+    a: "It separates metal from non-metal and then sorts non-metal objects by colour. It works on small, light objects that fit the gripper."
+  - q: "Can it lift heavy objects?"
+    a: "No. It uses hobby servos, so it is meant for light demonstration objects."
+  - q: "Do I need knowledge of kinematics?"
+    a: "Basic angles are enough. Positions are taught as fixed servo angles for each pick and drop point."
+  - q: "Can I control it from a website?"
+    a: "Yes. The Flask server and web page show the sorting data and communicate with the ESP32 over Wi-Fi."
+viva:
+  - q: "Which sensor detects metal and how does it work?"
+    a: "An inductive proximity sensor. Its oscillating magnetic field loses energy in a nearby metal through eddy currents, which switches the output."
+  - q: "How does the colour sensor identify colours?"
+    a: "The TCS3200 lights the object and reads red, green and blue filtered photodiodes, giving a frequency for each that is compared with calibrated values."
+  - q: "Why are servos powered from a separate supply?"
+    a: "Servos draw large current surges that would cause voltage dips and reset the ESP32. A common ground is still required."
+  - q: "How is a servo position controlled?"
+    a: "By a PWM signal of about 50 Hz, where a pulse width of roughly 1 to 2 ms sets the angle."
+  - q: "What does degree of freedom mean?"
+    a: "It is the number of independent movements the arm can make, here about one for each joint servo."
+  - q: "Why should the colour sensor be shielded from room light?"
+    a: "Ambient light changes the readings, so a small hood keeps lighting constant and the calibration valid."
+  - q: "How would you improve sorting accuracy?"
+    a: "Calibrate thresholds, average several readings, fix the object position and move the arm smoothly to avoid dropping items."
+included: [kit, report, support, viva-help]

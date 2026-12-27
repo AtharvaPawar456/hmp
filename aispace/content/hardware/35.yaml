@@ -1,0 +1,44 @@
+category: hardware
+id: 35
+name: Smart IoT-Based Door Access and Monitoring System
+abstract: >-
+  This smart door opens for authorised RFID tags and can also be unlocked from a mobile app. A servo moves the lock, an OLED screen and buzzer give feedback, and every access attempt is recorded on ThingSpeak so the owner can review it. It suits diploma and engineering students building their first security system.
+applications:
+  - "Home entry control"
+  - "Office and coworking access"
+  - "Hostel and dormitory entry"
+  - "Restricted laboratory access"
+  - "Small business entry logs"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Checks tags and connects to the cloud"}
+  - {qty: "1", part: "RC522 RFID reader module", purpose: "Reads RFID tags"}
+  - {qty: "3", part: "RFID card or key fob", purpose: "Identifies users"}
+  - {qty: "1", part: "Servo motor", purpose: "Operates the lock"}
+  - {qty: "1", part: "OLED display", purpose: "Shows user and status messages"}
+  - {qty: "1", part: "Buzzer", purpose: "Alerts on invalid tags"}
+  - {qty: "2", part: "LED (red and green)", purpose: "Shows denied or granted"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers the system"}
+  - {qty: "1", part: "Model door with latch", purpose: "Demonstration setup"}
+faq:
+  - q: "What if I lose a card?"
+    a: "Remove its ID from the authorised list so it no longer opens the door."
+  - q: "Can cards be copied?"
+    a: "Low-cost cards can be cloned, so do not rely on them alone for valuable areas."
+  - q: "Does it work without internet?"
+    a: "Card access can work from the stored list. Remote unlock and cloud logs need internet."
+  - q: "Can I use an ESP8266 instead?"
+    a: "Yes, with pin changes, though the ESP32 has more pins and resources."
+viva:
+  - q: "What is the working frequency of the RC522?"
+    a: "13.56 MHz."
+  - q: "How is a passive RFID tag powered?"
+    a: "By energy induced from the reader's magnetic field through its coil antenna."
+  - q: "Which interface does the RC522 use here?"
+    a: "SPI, powered at 3.3 V."
+  - q: "Why log failed attempts as well?"
+    a: "Repeated failures can show someone trying to break in."
+  - q: "What is the difference between authentication and authorisation?"
+    a: "Authentication identifies the card, and authorisation decides whether that identity may enter."
+  - q: "What does ThingSpeak provide?"
+    a: "Cloud storage and charts for the data sent by the device."
+included: [kit, report, support, viva-help]

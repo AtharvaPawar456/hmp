@@ -1,0 +1,70 @@
+category: software
+id: 73
+name: Plagiarism and Paraphrase Detector
+highlight: "Find copied or reworded passages across student submissions."
+tags: [nlp, plagiarism detection, paraphrase, text similarity, sentence embeddings, education]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Copy checking by eye is slow, and reworded copies are easy to miss. This system compares student submissions with each other and with a reference set, finds matching and paraphrased passages and shows them side by side. A teacher decides what counts as copying.
+applications:
+  - "Assignment checking"
+  - "Project report review"
+  - "Coaching class tests"
+  - "Study of text similarity"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pdfplumber and python-docx", purpose: "Reads submissions"}
+  - {qty: "1", part: "scikit-learn", purpose: "Word overlap comparison"}
+  - {qty: "1", part: "Sentence-Transformers", purpose: "Finds paraphrases"}
+  - {qty: "1", part: "FAISS", purpose: "Fast passage search"}
+  - {qty: "1", part: "Streamlit or Flask", purpose: "Report viewer"}
+  - {qty: "1", part: "PAN plagiarism or Quora question pairs dataset", purpose: "Evaluation"}
+faq:
+  - q: "Does it search the whole internet?"
+    a: "No. It compares within the files and sources you give it."
+  - q: "Is a high match proof of copying?"
+    a: "No. Quotes and common phrases can match, so a teacher checks."
+  - q: "Can it catch translated copying?"
+    a: "Only with a multilingual model, and less reliably."
+  - q: "Which files are supported?"
+    a: "PDF, Word and text."
+viva:
+  - q: "What is an n-gram?"
+    a: "A run of n words in order, used to find direct copying."
+  - q: "How are paraphrases detected?"
+    a: "Sentences with close embeddings are flagged even if words differ."
+  - q: "What is cosine similarity?"
+    a: "A measure of how close two vectors point, used for text meaning."
+  - q: "Why ignore references and quotes?"
+    a: "They are expected to match and would raise false alarms."
+  - q: "How is the threshold chosen?"
+    a: "By testing on labelled pairs to balance misses and false flags."
+  - q: "Why use FAISS?"
+    a: "Comparing every passage with every other one is slow."
+  - q: "What fairness step is needed?"
+    a: "Let students explain before any action is taken."
+included: [support, viva-help]
+description:
+  overview: "A tool that finds similar and reworded passages across a set of submissions."
+  features:
+    - "Upload many submissions"
+    - "Direct copy and paraphrase matching"
+    - "Side by side highlighted report"
+    - "Exclude quotes and references"
+    - "Similarity matrix for the class"
+  tech: "Python, pdfplumber, scikit-learn, Sentence-Transformers, FAISS and Streamlit or Flask."
+  steps:
+    - "Extract text from submissions"
+    - "Split into sentences and passages"
+    - "Match exact phrases"
+    - "Match meaning with embeddings"
+    - "Tune thresholds on labelled pairs"
+    - "Build the report screen"
+  learn:
+    - "Text similarity"
+    - "Vector search"
+    - "Threshold tuning"
+    - "Fair use of automated results"

@@ -1,0 +1,72 @@
+category: software
+id: 61
+name: Meeting Minutes and Action Item Extractor
+highlight: "Transcribe a meeting recording and list decisions, owners and due dates."
+tags: [generative ai, meeting minutes, transcription, action items, whisper, summarization]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Notes taken by hand miss important points. This tool transcribes a recorded meeting, separates speakers where possible, writes a short summary and lists decisions and action items with owner and due date. Users can correct the result before sharing. It suits teams, clubs and project groups.
+applications:
+  - "Project team meetings"
+  - "College committee and club meetings"
+  - "Online classes and seminars"
+  - "Small office reviews"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Whisper", purpose: "Speech to text"}
+  - {qty: "1", part: "pyannote.audio", purpose: "Speaker separation"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Summary and action items"}
+  - {qty: "1", part: "FFmpeg", purpose: "Audio conversion"}
+  - {qty: "1", part: "Streamlit or React", purpose: "Interface"}
+  - {qty: "1", part: "AMI Meeting Corpus", purpose: "Test recordings"}
+faq:
+  - q: "Does it work with Indian English or mixed languages?"
+    a: "It works reasonably with clear audio, but mixed languages and noise raise errors."
+  - q: "Can it tell who spoke?"
+    a: "Speaker labels are estimates, and you can rename and correct them."
+  - q: "Do I need permission to record?"
+    a: "Yes, from everyone in the meeting."
+  - q: "Can it run offline?"
+    a: "Yes, with local models."
+viva:
+  - q: "What is speaker diarization?"
+    a: "Finding who spoke when."
+  - q: "How is transcription quality measured?"
+    a: "Word error rate."
+  - q: "Why process long audio in chunks?"
+    a: "Models and memory have size limits."
+  - q: "How are action items extracted?"
+    a: "The model is asked for a fixed structure with task, owner and date."
+  - q: "What if no date is said?"
+    a: "It is left blank rather than guessed."
+  - q: "Why keep a link to the timestamp?"
+    a: "So each decision can be checked in the audio."
+  - q: "What privacy step is needed?"
+    a: "Consent, limited access and deleting recordings when no longer needed."
+included: [support, viva-help]
+description:
+  overview: "A meeting assistant that turns audio into a transcript, summary and action list."
+  features:
+    - "Upload or record audio"
+    - "Transcript with timestamps and speaker labels"
+    - "Summary and decision list"
+    - "Action items with owner and due date"
+    - "Edit and export"
+  tech: "Python, FFmpeg, Whisper for transcription, pyannote.audio for speaker labels, a local model through Ollama or a paid LLM API for extraction and Streamlit or React for the interface."
+  steps:
+    - "Collect test recordings with consent"
+    - "Convert and transcribe audio"
+    - "Add speaker labels"
+    - "Prompt the model for structured minutes"
+    - "Link items to timestamps"
+    - "Build the review screen and export"
+  learn:
+    - "Audio processing"
+    - "Structured output from models"
+    - "Evaluating transcripts"
+    - "Responsible recording"
+note: >-
+  Record only with everyone's consent, tell people how the recording will be used and delete it when it is no longer needed.

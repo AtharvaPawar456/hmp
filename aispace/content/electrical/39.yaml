@@ -1,0 +1,42 @@
+category: electrical
+id: 39
+name: Off-Grid Rural Power System Design
+abstract: >-
+  Many villages need a reliable supply where the grid is weak or absent. This design project surveys village loads, studies solar and wind resources, sizes PV, turbine and battery, designs cables and protection and compares options for cost and reliability.
+applications:
+  - "Rural electrification planning"
+  - "NGO and government proposals"
+  - "System sizing practice"
+  - "Techno-economic study"
+bom:
+  - {qty: "1", part: "Computer", purpose: "Design work"}
+  - {qty: "1", part: "HOMER Pro or a spreadsheet", purpose: "Sizing and economics"}
+  - {qty: "1", part: "Python (optional)", purpose: "Custom analysis"}
+  - {qty: "1", part: "Weather and irradiance dataset", purpose: "Resource assessment"}
+  - {qty: "1", part: "Load survey sheet", purpose: "Village demand"}
+  - {qty: "1", part: "AutoCAD (optional)", purpose: "Layout drawings"}
+faq:
+  - q: "Is hardware needed?"
+    a: "No. It is a design study, and a small pilot is optional."
+  - q: "Is HOMER free?"
+    a: "HOMER Pro is paid with a trial. A spreadsheet or Python can be used instead."
+  - q: "Can I use my own village data?"
+    a: "Yes, that makes the study stronger."
+  - q: "Which branches suit it?"
+    a: "Electrical students interested in power system planning."
+viva:
+  - q: "What is a load profile?"
+    a: "Demand plotted against time of day."
+  - q: "How is daily energy demand found?"
+    a: "Sum of each load's power times its hours of use."
+  - q: "What are days of autonomy?"
+    a: "Days the battery can supply demand without generation."
+  - q: "How is battery capacity sized?"
+    a: "Daily energy times autonomy divided by depth of discharge and efficiency."
+  - q: "What is cost of energy?"
+    a: "Total lifetime cost divided by total energy delivered."
+  - q: "Why is voltage drop checked in cables?"
+    a: "Long runs can deliver too low a voltage."
+  - q: "Why choose a hybrid system?"
+    a: "Combining sources can reduce battery size and improve reliability."
+included: [report, support, viva-help]

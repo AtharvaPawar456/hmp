@@ -1,0 +1,43 @@
+category: hardware
+id: 48
+name: Smart Dual-Axis Solar Tracker System
+abstract: >-
+  The sun moves across the sky and also changes height with the seasons. This dual-axis tracker uses four LDRs and two servos to turn a small panel both sideways and up or down, keeping it square to the light. It is a model for studying how tracking improves solar energy capture.
+applications:
+  - "Solar energy laboratory work"
+  - "Concepts for rooftop and field tracking"
+  - "Comparing fixed, single and dual axis panels"
+  - "Sustainability exhibitions"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Runs the tracking logic"}
+  - {qty: "4", part: "LDR", purpose: "Sense light from four sides"}
+  - {qty: "4", part: "10 k ohm resistor", purpose: "Form voltage dividers"}
+  - {qty: "2", part: "SG90 servo motor", purpose: "Move azimuth and elevation"}
+  - {qty: "1", part: "Small solar panel", purpose: "Collects light"}
+  - {qty: "2", part: "LED", purpose: "Shows status"}
+  - {qty: "1", part: "Buzzer", purpose: "Gives alerts"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers servos and board"}
+  - {qty: "1", part: "Cardboard pan and tilt frame", purpose: "Mechanical support"}
+faq:
+  - q: "Is it much better than single axis?"
+    a: "Usually the extra gain is small and depends on place and season. Your readings will show it."
+  - q: "Do I need a mechanical background?"
+    a: "No. The frame is simple to assemble."
+  - q: "Can I test it without sunlight?"
+    a: "Yes, move a torch around the sensors."
+  - q: "Is it ready for rooftop use?"
+    a: "No. It is a lightweight indoor model."
+viva:
+  - q: "What are azimuth and elevation?"
+    a: "Azimuth is the horizontal direction of the sun and elevation is its angle above the horizon."
+  - q: "Why four LDRs?"
+    a: "Averaging top and bottom pairs and left and right pairs gives the error on each axis."
+  - q: "What is cosine loss?"
+    a: "The drop in captured light as the panel turns away from facing the sun directly."
+  - q: "How do you avoid jitter?"
+    a: "Use a tolerance band, average readings and move in small steps."
+  - q: "What limits the servo movement?"
+    a: "Most turn about 180 degrees, so angles are constrained in software."
+  - q: "What is a drawback of dual-axis tracking in practice?"
+    a: "Higher cost, more maintenance and more space between panels."
+included: [kit, report, support, viva-help]

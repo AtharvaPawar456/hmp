@@ -1,0 +1,45 @@
+category: electrical
+id: 5
+name: Automatic Solar Tracker
+abstract: >-
+  A fixed panel loses energy when the sun is off to one side. This tracker compares light on LDR sensors and turns the panel with servo or stepper motors until it faces the brightest direction, with limit switches and a return to east at night. Logging shows the gain over a fixed panel.
+applications:
+  - "Residential solar systems"
+  - "Solar water heating concepts"
+  - "Renewable energy laboratories"
+  - "Comparative energy studies"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Control logic"}
+  - {qty: "4", part: "LDR", purpose: "Sense sun direction"}
+  - {qty: "4", part: "10 k ohm resistor", purpose: "Voltage dividers"}
+  - {qty: "2", part: "Servo or stepper motor", purpose: "Moves the panel"}
+  - {qty: "2", part: "Limit switch", purpose: "Protects the mechanism"}
+  - {qty: "1", part: "Solar panel", purpose: "Collects energy"}
+  - {qty: "1", part: "Voltage and current sensor", purpose: "Logs output"}
+  - {qty: "1", part: "Frame with pivot", purpose: "Mechanical support"}
+  - {qty: "1", part: "5 V or 12 V supply", purpose: "Powers motors and board"}
+faq:
+  - q: "Single or dual axis?"
+    a: "Both are possible. Choose based on your mechanical work and budget."
+  - q: "How much gain will I see?"
+    a: "It varies with season and weather. Your logged data will show it."
+  - q: "Can it turn a big panel?"
+    a: "Only with geared motors and a strong frame."
+  - q: "Does it work on cloudy days?"
+    a: "It may move little, as light is spread out."
+viva:
+  - q: "How does it find the sun?"
+    a: "By balancing the readings of LDRs on opposite sides of a divider."
+  - q: "Why use a dead band?"
+    a: "To avoid jitter and wasted motor energy."
+  - q: "Why are limit switches used?"
+    a: "To stop the mechanism before it strains wires or motors."
+  - q: "Servo or stepper, what is the difference?"
+    a: "A servo holds a commanded angle with feedback, while a stepper moves in fixed steps."
+  - q: "What is closed loop control?"
+    a: "Using feedback from sensors to correct the output."
+  - q: "How do you compare tracked and fixed output fairly?"
+    a: "Use identical panels and loads at the same time and place."
+  - q: "What is net energy gain?"
+    a: "Extra energy captured minus energy used by the tracker."
+included: [kit, report, support, viva-help]

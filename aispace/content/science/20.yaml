@@ -1,0 +1,46 @@
+category: science
+id: 20
+name: Smart Dustbin with Arduino and Ultrasonic Sensor
+abstract: >-
+  Touching a dustbin lid is not clean. This dustbin opens by itself when your hand comes near. An ultrasonic sensor measures the distance, an Arduino Uno makes the decision and a servo motor lifts the lid, then closes it after three seconds.
+applications:
+  - "Homes and classrooms"
+  - "Hospitals and clinics"
+  - "Cleanliness exhibitions"
+  - "First Arduino coding project"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Runs the program"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Detects the hand"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Lifts the lid"}
+  - {qty: "1", part: "Small dustbin with hinged lid", purpose: "The bin"}
+  - {qty: "1", part: "Set of jumper wires", purpose: "Connections"}
+  - {qty: "1", part: "USB power bank", purpose: "Power"}
+  - {qty: "1", part: "Glue gun", purpose: "Fixes sensor and servo"}
+  - {qty: "5", part: "Cable tie", purpose: "Holds parts"}
+faq:
+  - q: "Do I need to know coding?"
+    a: "No. The program is short and a good way to start."
+  - q: "Why does the lid not lift?"
+    a: "The lid may be too heavy for the SG90. Use a small, light lid."
+  - q: "Can the opening distance be changed?"
+    a: "Yes, change the number in the code. It is set to 20 cm."
+  - q: "How long does it take?"
+    a: "Five to six hours."
+viva:
+  - q: "How does the ultrasonic sensor measure distance?"
+    a: "It sends a sound pulse and times the echo."
+  - q: "Why divide by two?"
+    a: "The sound travels to the hand and back."
+  - q: "Which pins are used?"
+    a: "Trigger and echo on pins 9 and 10, and the servo signal on pin 6."
+  - q: "What is a servo motor?"
+    a: "A motor that can turn to a chosen angle."
+  - q: "Why wait three seconds before closing?"
+    a: "To give time to drop the waste."
+  - q: "What is the speed of sound in air?"
+    a: "About 343 metres per second at room temperature."
+  - q: "How can it be improved?"
+    a: "Add a second sensor inside to show when the bin is full."
+included: [support, viva-help]
+safety: >-
+  An adult should handle the hot glue gun.

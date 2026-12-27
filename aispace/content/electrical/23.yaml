@@ -1,0 +1,44 @@
+category: electrical
+id: 23
+name: Ball and Beam PID Balancer
+abstract: >-
+  Keeping a ball still on a tilting beam is a classic control problem. An Arduino measures the ball's position with a distance sensor and uses a PID controller to tilt the beam with a servo, so students can see stability, overshoot and tuning in real time.
+applications:
+  - "Control engineering laboratories"
+  - "Teaching PID tuning"
+  - "Studying system modelling"
+  - "Technical exhibitions"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Runs the PID loop"}
+  - {qty: "1", part: "Servo motor", purpose: "Tilts the beam"}
+  - {qty: "1", part: "VL53L0X or HC-SR04 distance sensor", purpose: "Measures ball position"}
+  - {qty: "1", part: "Beam and pivot frame", purpose: "Mechanism"}
+  - {qty: "1", part: "Ball", purpose: "Controlled object"}
+  - {qty: "1", part: "Potentiometer", purpose: "Sets the target position"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the servo"}
+  - {qty: "1", part: "Jumper wires", purpose: "Connections"}
+faq:
+  - q: "Is MATLAB required?"
+    a: "No. It is optional for modelling."
+  - q: "Why does the ball keep oscillating?"
+    a: "The gains need tuning, mainly by adding damping."
+  - q: "Which sensor is better?"
+    a: "The VL53L0X has a narrow beam and is usually steadier than an ultrasonic sensor for a small ball."
+  - q: "Is prior control theory needed?"
+    a: "It helps, and the project is a good way to learn it."
+viva:
+  - q: "What does each PID term do?"
+    a: "Proportional reacts to present error, integral removes steady error and derivative damps motion."
+  - q: "Why is this system unstable in open loop?"
+    a: "A small tilt makes the ball accelerate continuously."
+  - q: "What is the set point?"
+    a: "The desired ball position."
+  - q: "What is overshoot?"
+    a: "How far the response goes beyond the target before settling."
+  - q: "Why filter the sensor before the derivative term?"
+    a: "Differentiation magnifies noise."
+  - q: "What is integral windup?"
+    a: "The integral growing too large while the output is saturated, causing large overshoot."
+  - q: "Why is a fixed sampling time important?"
+    a: "PID gains depend on the time step."
+included: [kit, report, support, viva-help]

@@ -1,0 +1,47 @@
+category: hardware
+id: 78
+name: Smart IV Drip Rate Monitoring and Alert System
+abstract: >-
+  Nurses cannot watch every saline bottle all the time. This system counts drops with an IR sensor, weighs the bottle with a load cell, shows the drip rate and remaining fluid and alerts staff when the flow changes or the bottle is nearly empty. It is a student prototype, not an approved medical device.
+applications:
+  - "Ward monitoring research"
+  - "Biomedical engineering projects"
+  - "Home care monitoring concepts"
+  - "Smart hospital demonstrations"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Calculates and sends alerts"}
+  - {qty: "1", part: "IR transmitter and receiver pair", purpose: "Counts drops"}
+  - {qty: "1", part: "Load cell (5 kg)", purpose: "Weighs the bottle"}
+  - {qty: "1", part: "HX711 amplifier", purpose: "Reads the load cell"}
+  - {qty: "1", part: "0.96 inch I2C OLED display", purpose: "Shows rate and volume"}
+  - {qty: "1", part: "Active buzzer", purpose: "Local alarm"}
+  - {qty: "1", part: "5 V power adapter", purpose: "Power"}
+  - {qty: "1", part: "Acrylic mounting frame", purpose: "Holds sensors and bottle"}
+  - {qty: "1", part: "Practice IV set with water", purpose: "Test setup"}
+faq:
+  - q: "Does it control the flow?"
+    a: "No. It only monitors and alerts."
+  - q: "Can it be used on patients?"
+    a: "No. Use water and a practice set."
+  - q: "How accurate is the volume?"
+    a: "Good enough for alerts after calibration with known weights."
+  - q: "How are nurses alerted?"
+    a: "Through the buzzer and a dashboard notification over Wi-Fi."
+viva:
+  - q: "How are drops counted?"
+    a: "A falling drop interrupts the infrared beam and each pulse is counted."
+  - q: "How is flow rate converted to mL per hour?"
+    a: "Drops per minute divided by the drop factor of the set, multiplied by 60."
+  - q: "Why is an HX711 needed?"
+    a: "The load cell output is tiny and needs amplification and high resolution conversion."
+  - q: "How is remaining volume found?"
+    a: "Measured weight minus the empty bottle weight, since 1 mL of saline weighs about 1 g."
+  - q: "Why use two sensing methods?"
+    a: "Each checks the other, so a failed sensor is noticed."
+  - q: "What can cause false drop counts?"
+    a: "Ambient light, splashes or a misaligned chamber."
+  - q: "Why must monitoring not replace staff checks?"
+    a: "A sensor or network failure could hide a dangerous condition."
+included: [kit, report, support, viva-help]
+safety: >-
+  Never connect this prototype to a patient. Test only with water and keep liquid away from the electronics.

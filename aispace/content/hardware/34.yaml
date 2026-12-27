@@ -1,0 +1,44 @@
+category: hardware
+id: 34
+name: Smart Biometric Door Access System with IoT Integration
+abstract: >-
+  Keys can be lost or copied, but fingerprints stay with their owner. This door system unlocks a servo lock for an enrolled fingerprint and allows the owner to unlock it remotely from a mobile app. Access attempts are logged on ThingSpeak, and alerts are sent for wrong fingers or a doorbell press. It suits students interested in security and IoT.
+applications:
+  - "Homes and apartments"
+  - "Office access control"
+  - "Hostel room entry"
+  - "Server and store rooms"
+  - "Small shops and warehouses"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls access and Wi-Fi"}
+  - {qty: "1", part: "R307 fingerprint sensor", purpose: "Verifies the user"}
+  - {qty: "1", part: "Servo motor", purpose: "Locks and unlocks the latch"}
+  - {qty: "1", part: "OLED display", purpose: "Shows access messages"}
+  - {qty: "1", part: "Buzzer", purpose: "Warns of failed attempts"}
+  - {qty: "1", part: "Push button", purpose: "Works as the doorbell"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers the unit"}
+  - {qty: "1", part: "Model door with latch", purpose: "Demonstration setup"}
+  - {qty: "1", part: "Jumper wires", purpose: "Makes the connections"}
+faq:
+  - q: "How many fingerprints can be stored?"
+    a: "It depends on the sensor module, and common ones store a few hundred or more."
+  - q: "What if the fingerprint is not recognised?"
+    a: "The owner can unlock the door from the app."
+  - q: "Can I fit it on my house door?"
+    a: "It is a prototype. A real door needs a stronger lock, a mechanical key and backup power."
+  - q: "Is my fingerprint uploaded to the cloud?"
+    a: "No. Templates stay in the sensor, and only the access result is logged."
+viva:
+  - q: "How does an optical fingerprint sensor work?"
+    a: "It images the finger's ridges, extracts features into a template and compares them with stored templates."
+  - q: "What are FAR and FRR?"
+    a: "False acceptance rate is how often a wrong finger is accepted, and false rejection rate is how often a right one is refused."
+  - q: "How does the sensor talk to the ESP32?"
+    a: "Through a serial UART link."
+  - q: "Why is an auto lock feature used?"
+    a: "So the door is not left open after a set time."
+  - q: "How should remote unlock be secured?"
+    a: "With user login, encrypted communication and a log of every command."
+  - q: "What is the risk of a servo based latch?"
+    a: "It is weak against force and depends on power, so it suits demonstration better than high security."
+included: [kit, report, support, viva-help]

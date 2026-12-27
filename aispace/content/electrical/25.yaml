@@ -1,0 +1,45 @@
+category: electrical
+id: 25
+name: Smartphone ECG Monitor with AD8232 and ESP32
+abstract: >-
+  An ECG shows the electrical activity of the heart. This project picks it up with an AD8232 front end, samples it on an ESP32, filters it, detects R peaks and shows heart rate and waveform on a phone. It is for learning and is not a medical device.
+applications:
+  - "Biomedical engineering laboratories"
+  - "Signal processing study"
+  - "Telemedicine prototypes"
+  - "Heart rate demonstrations"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Samples and streams data"}
+  - {qty: "1", part: "AD8232 ECG module", purpose: "Amplifies and filters the signal"}
+  - {qty: "3", part: "ECG electrode pad", purpose: "Picks up the signal"}
+  - {qty: "1", part: "Electrode lead set", purpose: "Connects pads to module"}
+  - {qty: "1", part: "Li-ion battery with protection", purpose: "Isolated power"}
+  - {qty: "1", part: "Enclosure", purpose: "Holds the parts"}
+  - {qty: "1", part: "Phone app or web dashboard", purpose: "Displays results"}
+faq:
+  - q: "Can it diagnose heart disease?"
+    a: "No. Only a doctor with approved equipment can."
+  - q: "Why must it run on battery?"
+    a: "For safety and lower mains noise."
+  - q: "Why is my signal noisy?"
+    a: "Movement, dry skin and poor electrode contact are the usual causes."
+  - q: "Can I export the data?"
+    a: "Yes."
+viva:
+  - q: "What are P, QRS and T waves?"
+    a: "Atrial depolarisation, ventricular depolarisation and ventricular recovery."
+  - q: "How is BPM calculated?"
+    a: "60 divided by the R to R interval in seconds."
+  - q: "Why is the signal filtered?"
+    a: "To remove baseline drift, muscle noise and 50 Hz mains pickup."
+  - q: "Why is an instrumentation amplifier used?"
+    a: "It amplifies the tiny difference signal while rejecting common noise."
+  - q: "What sampling rate is reasonable?"
+    a: "Around 250 to 500 samples per second."
+  - q: "What is the typical ECG amplitude on skin?"
+    a: "About 1 mV."
+  - q: "How are R peaks detected?"
+    a: "With a threshold on the filtered derivative and a short refractory period, as in the Pan-Tompkins approach."
+included: [kit, report, support, viva-help]
+safety: >-
+  Power it only from a battery while electrodes are on a person, and never connect them while charging or linked to mains equipment.

@@ -1,0 +1,46 @@
+category: hardware
+id: 74
+name: Smart Forest Fire Detection and Alert System
+abstract: >-
+  Forest fires grow large before anyone sees them in remote areas. This sensor node watches temperature, smoke and flame, adds its GPS location and sends an alert by LoRa or GSM when fire signs appear. It is a low-power prototype for disaster management research.
+applications:
+  - "Wildlife sanctuaries and forests"
+  - "Plantations and farms"
+  - "Remote storage yards"
+  - "Disaster management studies"
+bom:
+  - {qty: "1", part: "ESP32 microcontroller", purpose: "Processes sensor data"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Temperature and humidity"}
+  - {qty: "1", part: "MQ-2 smoke sensor", purpose: "Detects smoke"}
+  - {qty: "1", part: "IR flame sensor", purpose: "Detects flame"}
+  - {qty: "1", part: "NEO-6M GPS module", purpose: "Gives location"}
+  - {qty: "2", part: "SX1278 LoRa module or SIM800L GSM module", purpose: "Sends alerts over long range"}
+  - {qty: "1", part: "16x2 LCD display", purpose: "Shows status"}
+  - {qty: "1", part: "Buzzer", purpose: "Local alarm"}
+  - {qty: "1", part: "Li-ion battery with voltage regulator", purpose: "Power in the field"}
+  - {qty: "1", part: "Weatherproof enclosure", purpose: "Protection"}
+faq:
+  - q: "How large an area can one node cover?"
+    a: "Only the area close to the sensors. A forest needs many nodes."
+  - q: "Should I choose LoRa or GSM?"
+    a: "LoRa suits places with no mobile network and needs a receiver. GSM needs network coverage."
+  - q: "Can it run on solar power?"
+    a: "Yes, with a panel and charger added."
+  - q: "Will hot weather cause false alarms?"
+    a: "Using more than one sensor together lowers the chance."
+viva:
+  - q: "Why is LoRa suitable for forests?"
+    a: "It gives long range at very low power without mobile coverage."
+  - q: "What is the trade-off of LoRa?"
+    a: "Very low data rate."
+  - q: "Why use sensor fusion?"
+    a: "Heat alone or smoke alone can mislead, but together they give a stronger sign of fire."
+  - q: "Why is the MQ-2 a concern on battery?"
+    a: "Its heater draws much current, so it may need to be switched on in cycles."
+  - q: "What is deep sleep used for?"
+    a: "To cut power use between readings."
+  - q: "Why send GPS coordinates?"
+    a: "So that responders can reach the exact place."
+included: [kit, report, support, viva-help]
+safety: >-
+  Test with very small, controlled sources only. Never light fires outdoors, and handle the lithium battery with care.

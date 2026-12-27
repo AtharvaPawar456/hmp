@@ -1,0 +1,42 @@
+category: craft
+id: 54
+name: Pipe Cleaner Letter Flower Stem
+abstract: >-
+  A flower with a name initial makes a warm personal gift. You loop pink petals, coil a centre, twist a long green stem with leaves and tie on a bent letter with a small bow.
+applications:
+  - "Friendship Day and birthday gifts"
+  - "Bookmark style keepsakes"
+  - "Spelling a name with a row of stems"
+  - "Classroom craft period"
+bom:
+  - {qty: "1", part: "Pink pipe cleaner", purpose: "Petals"}
+  - {qty: "1", part: "Purple or yellow pipe cleaner", purpose: "Flower centre"}
+  - {qty: "3", part: "Green pipe cleaner", purpose: "Stem and leaves"}
+  - {qty: "1", part: "Pipe cleaner of any colour", purpose: "Initial letter"}
+  - {qty: "1", part: "Thin ribbon", purpose: "Bow"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+faq:
+  - q: "Can I use any letter?"
+    a: "Yes. Straight letters are easiest, and curved ones need a little care."
+  - q: "Will it last long?"
+    a: "Yes, it does not wilt. Store it so it is not squashed."
+  - q: "How long does it take?"
+    a: "Around 20 to 30 minutes."
+  - q: "Can it be used as a bookmark?"
+    a: "Keep the flower at the top and the stem flat."
+viva:
+  - q: "Why do we twist the stem tightly?"
+    a: "So the flower does not fall off."
+  - q: "What are the parts of a plant shown here?"
+    a: "Flower, stem and leaves."
+  - q: "Why draw the letter in pencil first?"
+    a: "It gives a shape to follow while bending."
+  - q: "What do leaves do on a real plant?"
+    a: "They make food using sunlight."
+  - q: "How did you make the petals?"
+    a: "By bending small loops and joining them into a ring."
+  - q: "Which colour did you use for the stem and why?"
+    a: "Green, because real stems are usually green."
+included: [support, viva-help]
+safety: >-
+  An adult should cut the pipe cleaners, as the wire ends are sharp.

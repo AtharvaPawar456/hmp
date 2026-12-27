@@ -1,0 +1,70 @@
+category: software
+id: 82
+name: Waste Sorting Classifier
+highlight: "Identify plastic, paper, metal and wet waste from a camera image."
+tags: [computer vision, waste classification, recycling, transfer learning, image classification, environment]
+difficulty: intermediate
+time: "20-30 hrs"
+branches: [computer-it, ai-ds, civil, extc-ece]
+levels: [diploma, be, final-year]
+abstract: >-
+  Mixed waste is difficult to recycle. This project classifies an item seen by a camera as plastic, paper, metal or wet waste and shows which bin it belongs in. It can later drive a simple sorting mechanism. It suits students interested in environment and vision.
+applications:
+  - "Smart bin demonstrations"
+  - "School awareness kiosks"
+  - "Recycling studies"
+  - "Image classification learning"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "TensorFlow or PyTorch", purpose: "Training"}
+  - {qty: "1", part: "MobileNet pre-trained model", purpose: "Transfer learning"}
+  - {qty: "1", part: "OpenCV", purpose: "Camera input"}
+  - {qty: "1", part: "Webcam", purpose: "Input"}
+  - {qty: "1", part: "Streamlit or Raspberry Pi display", purpose: "Output"}
+  - {qty: "1", part: "TrashNet and Kaggle waste classification datasets", purpose: "Training data"}
+faq:
+  - q: "Is a bin with motors included?"
+    a: "The core project is the classifier. A moving bin is an extension."
+  - q: "Can it handle many items at once?"
+    a: "No. Show one item, or add object detection."
+  - q: "Why does it get some items wrong?"
+    a: "Dirty, crushed or mixed items look different from training images."
+  - q: "Which categories are used?"
+    a: "Plastic, paper, metal and wet waste, with more possible with data."
+viva:
+  - q: "What is image classification?"
+    a: "Assigning a label to an image."
+  - q: "What is data augmentation?"
+    a: "Making varied copies of images by flipping, rotating and changing light."
+  - q: "Why use a pre-trained model?"
+    a: "It needs less data and time."
+  - q: "What is class imbalance?"
+    a: "Some categories having far fewer images."
+  - q: "What is a validation set?"
+    a: "Data used to tune the model, separate from the final test."
+  - q: "How would you use it in a real bin?"
+    a: "Send the class to a controller that moves a flap."
+  - q: "Why add an unsure option?"
+    a: "To avoid sorting wrongly with low confidence."
+included: [support, viva-help]
+description:
+  overview: "A camera classifier that tells which waste bin an item belongs in."
+  features:
+    - "Live camera classification"
+    - "Bin suggestion with confidence"
+    - "Unsure class for low confidence"
+    - "Counts per category"
+    - "Option to add your own images"
+  tech: "Python, TensorFlow or PyTorch with MobileNet, OpenCV and Streamlit or a Raspberry Pi display."
+  steps:
+    - "Collect and label images"
+    - "Add your own local samples"
+    - "Train with transfer learning"
+    - "Check per class accuracy"
+    - "Connect the live camera"
+    - "Test with real items"
+  learn:
+    - "Transfer learning"
+    - "Data preparation"
+    - "Model evaluation"
+    - "Applying AI to environment problems"

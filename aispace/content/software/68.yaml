@@ -1,0 +1,68 @@
+category: software
+id: 68
+name: Product Review Sentiment Analyzer
+highlight: "Summarize what customers like and dislike about a product, feature by feature."
+tags: [nlp, sentiment analysis, product reviews, aspect extraction, text mining, dashboard]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Reading thousands of reviews is slow. This tool finds product features such as battery or delivery in review text, decides whether each mention is positive or negative and shows a summary chart with example sentences. It helps shoppers, sellers and students of text analysis.
+applications:
+  - "Sellers improving products"
+  - "Shoppers comparing items"
+  - "Market research"
+  - "Hotel and restaurant feedback"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "spaCy", purpose: "Finds feature terms"}
+  - {qty: "1", part: "Hugging Face Transformers", purpose: "Sentiment model"}
+  - {qty: "1", part: "pandas", purpose: "Data handling"}
+  - {qty: "1", part: "Plotly", purpose: "Charts"}
+  - {qty: "1", part: "Streamlit", purpose: "Dashboard"}
+  - {qty: "1", part: "Public product review dataset from Kaggle", purpose: "Data"}
+faq:
+  - q: "Can it understand sarcasm?"
+    a: "Often not. Such reviews may be misread."
+  - q: "Does it work for Hinglish?"
+    a: "Partly, with a multilingual model and testing."
+  - q: "Can I upload my own reviews?"
+    a: "Yes, as a CSV file."
+  - q: "Can I scrape a shopping site?"
+    a: "Only if its terms allow. Public datasets are safer."
+viva:
+  - q: "What is aspect based sentiment analysis?"
+    a: "Finding the opinion about each feature rather than the whole review."
+  - q: "How are aspects found?"
+    a: "From frequent nouns, a list of features or a trained model."
+  - q: "What is tokenization?"
+    a: "Splitting text into words or pieces."
+  - q: "How is negation handled?"
+    a: "Context aware models learn that not good is negative."
+  - q: "How do you evaluate it?"
+    a: "By precision, recall and F1 on hand labelled reviews."
+  - q: "What is class imbalance?"
+    a: "Far more positive than negative examples, which can mislead the model."
+included: [support, viva-help]
+description:
+  overview: "A feature wise opinion summary of product reviews."
+  features:
+    - "CSV upload"
+    - "Feature detection"
+    - "Positive and negative scores per feature"
+    - "Example sentences for each"
+    - "Comparison of two products"
+  tech: "Python, spaCy, a Hugging Face sentiment model, pandas, Plotly and Streamlit."
+  steps:
+    - "Get and clean reviews"
+    - "Extract feature terms"
+    - "Score sentiment per mention"
+    - "Aggregate and chart results"
+    - "Label a sample by hand and measure accuracy"
+    - "Build the dashboard"
+  learn:
+    - "NLP pipelines"
+    - "Sentiment analysis"
+    - "Data visualization"
+    - "Model evaluation"

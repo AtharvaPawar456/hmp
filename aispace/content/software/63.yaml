@@ -1,0 +1,69 @@
+category: software
+id: 63
+name: AI Code Review Assistant
+highlight: "Comment on pull requests with likely bugs, style issues and suggested fixes."
+tags: [generative ai, code review, pull request, static analysis, developer tools, llm]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Reviewing code takes time and small problems slip through. This assistant reads the changed lines in a pull request, runs a linter, asks a language model for likely bugs and posts short comments with suggested fixes. A human reviewer still decides what to merge.
+applications:
+  - "Student team projects"
+  - "Small software teams"
+  - "Coding class feedback"
+  - "Open source maintenance"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Git hosting webhook and REST API", purpose: "Receives pull requests and posts comments"}
+  - {qty: "1", part: "LLM API or local code model", purpose: "Reviews changes"}
+  - {qty: "1", part: "Ruff, Pylint or ESLint", purpose: "Static checks"}
+  - {qty: "1", part: "FastAPI", purpose: "Webhook service"}
+  - {qty: "1", part: "SQLite", purpose: "Stores past reviews"}
+faq:
+  - q: "Does it replace a human reviewer?"
+    a: "No. It gives a first pass."
+  - q: "Which languages does it support?"
+    a: "It can review most, with stronger checks for those whose linter you add."
+  - q: "Is my code sent outside?"
+    a: "With a hosted API yes. A local model keeps it on your machine."
+  - q: "Can it give wrong comments?"
+    a: "Yes, so comments are suggestions."
+viva:
+  - q: "What is a pull request?"
+    a: "A request to merge changes, with review before merging."
+  - q: "What is static analysis?"
+    a: "Checking code without running it."
+  - q: "Why review only the diff with some context?"
+    a: "To focus on changes and stay within model limits."
+  - q: "What is a webhook?"
+    a: "A message sent by a service to your server when something happens."
+  - q: "How do you reduce noisy comments?"
+    a: "Set a confidence or severity filter and limit comments per file."
+  - q: "How can pull request text mislead the model?"
+    a: "Comments in code could contain instructions, so treat code as data and never run it."
+  - q: "How do you measure usefulness?"
+    a: "By the share of comments that developers accept."
+included: [support, viva-help]
+description:
+  overview: "A bot that reviews pull request changes and suggests fixes."
+  features:
+    - "Reacts automatically to new pull requests"
+    - "Linter results combined with model review"
+    - "Line level comments with suggested code"
+    - "Severity filter"
+    - "Review history"
+  tech: "Python, FastAPI webhooks, the Git hosting REST API, Ruff or ESLint, a local code model through Ollama or a paid LLM API and SQLite."
+  steps:
+    - "Create a test repository and webhook"
+    - "Fetch the changed files and lines"
+    - "Run linters on the changes"
+    - "Prompt the model with diff and context"
+    - "Post comments at the right lines"
+    - "Filter noise and test on sample bugs"
+  learn:
+    - "API and webhook integration"
+    - "Code quality concepts"
+    - "Prompting for code"
+    - "Evaluating suggestions"

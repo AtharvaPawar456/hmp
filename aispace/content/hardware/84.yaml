@@ -1,0 +1,47 @@
+category: hardware
+id: 84
+name: Solar-Powered Smart Dustbin with Fill-Level Monitoring
+abstract: >-
+  Collection trucks often visit half-empty bins while full ones overflow. This dustbin measures its fill level with an ultrasonic sensor, runs from a solar panel and rechargeable battery and reports to a dashboard so that collection can be planned.
+applications:
+  - "Municipal waste collection"
+  - "Campuses and parks"
+  - "Markets and bus stands"
+  - "Smart city research"
+bom:
+  - {qty: "1", part: "ESP32 microcontroller", purpose: "Measures and reports"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Fill level"}
+  - {qty: "1", part: "5 V or 6 V solar panel", purpose: "Charges the battery"}
+  - {qty: "1", part: "TP4056 charger module with protection", purpose: "Safe charging"}
+  - {qty: "1", part: "3.7 V Li-ion battery", purpose: "Energy storage"}
+  - {qty: "1", part: "5 V boost regulator", purpose: "Steady supply"}
+  - {qty: "1", part: "Resistor divider", purpose: "Protects the echo input"}
+  - {qty: "1", part: "Dustbin container", purpose: "Body"}
+  - {qty: "1", part: "Weatherproof box and wires", purpose: "Protects electronics"}
+faq:
+  - q: "Can it run only on solar?"
+    a: "With sleep mode and good sun, the battery can keep it going. Cloudy weeks may need more capacity."
+  - q: "Does it need Wi-Fi?"
+    a: "Wi-Fi or GSM is needed to send data."
+  - q: "Does it sort waste?"
+    a: "No. It monitors fill level only."
+  - q: "Can many bins be shown on one screen?"
+    a: "Yes, each bin sends data with its own ID."
+viva:
+  - q: "How is fill percentage calculated?"
+    a: "Bin depth minus measured distance, divided by bin depth, times 100."
+  - q: "How does deep sleep save power?"
+    a: "Most of the chip is switched off between readings."
+  - q: "Why does the TP4056 board need protection circuitry?"
+    a: "To stop over discharge and short circuits that damage lithium cells."
+  - q: "How do you size the solar panel?"
+    a: "From the daily energy used and the expected sunlight hours, with a margin."
+  - q: "Why take several readings?"
+    a: "Irregular waste surfaces give scattered echoes, so a median is more reliable."
+  - q: "How does this reduce emissions?"
+    a: "Trucks travel only to bins that need emptying."
+  - q: "What is a limitation of ultrasonic sensing here?"
+    a: "Soft waste or objects near the sensor can give wrong distances."
+included: [kit, report, support, viva-help]
+safety: >-
+  Protect the lithium battery from heat and water and use a protected charging circuit.

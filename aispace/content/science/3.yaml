@@ -1,0 +1,42 @@
+category: science
+id: 3
+name: Paper Plate Sundial
+abstract: >-
+  Long ago, people told the time by looking at shadows. In this project you push a pencil through a paper plate and mark where its shadow falls every hour. On another sunny day, the shadow shows you the time. It teaches that the Sun seems to move because the Earth spins.
+applications:
+  - "School science exhibitions"
+  - "Lessons on shadows and the Sun"
+  - "Learning to read time"
+  - "Outdoor class activities"
+bom:
+  - {qty: "1", part: "Stiff paper plate", purpose: "Makes the dial"}
+  - {qty: "1", part: "Pencil or straw", purpose: "Casts the shadow"}
+  - {qty: "1", part: "Lump of clay", purpose: "Holds the pencil straight"}
+  - {qty: "1", part: "Set of sketch pens", purpose: "Marks the hours"}
+  - {qty: "4", part: "Small stone", purpose: "Stops the plate from blowing away"}
+  - {qty: "1", part: "Clock or watch", purpose: "Tells the correct time while marking"}
+faq:
+  - q: "Do I need sunshine?"
+    a: "Yes. You need a sunny day and an open spot with no shade."
+  - q: "How long does it take?"
+    a: "About one hour to make, and then a sunny school day to mark the hours."
+  - q: "Can I move the plate after marking?"
+    a: "Keep it in the same place and direction, or the time will be wrong."
+  - q: "Is it safe for small children?"
+    a: "Yes, with an adult to make the hole in the plate."
+viva:
+  - q: "What makes the shadow move?"
+    a: "The Earth spins, so the Sun looks like it moves across the sky."
+  - q: "When is the shadow the shortest?"
+    a: "Around the middle of the day, when the Sun is highest."
+  - q: "Why is the shadow long in the morning?"
+    a: "The Sun is low in the sky."
+  - q: "In which direction does the Sun rise?"
+    a: "In the east."
+  - q: "What happens to the sundial on a cloudy day?"
+    a: "There is no clear shadow, so we cannot read the time."
+  - q: "What is the pencil in a sundial called?"
+    a: "The gnomon, or shadow stick."
+included: [support, viva-help]
+safety: >-
+  Do not look straight at the Sun. Ask an adult to make the hole in the plate.

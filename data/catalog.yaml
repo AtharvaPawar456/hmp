@@ -58,6 +58,14 @@ hidden_projects:
 overrides:
   - {category: hardware, id: 2, section: iot}                  # Anti-theft Flooring: ESP32-CAM + website
   - {category: hardware, id: 51, section: basic-electronics}   # Car Wiper: rain sensor + servo, not a robot
+  - {category: hardware, id: 20, section: water-irrigation}    # existing agriculture projects, sorted into the new sections
+  - {category: hardware, id: 45, section: water-irrigation}
+  - {category: hardware, id: 81, section: water-irrigation}
+  - {category: hardware, id: 60, section: crop-protection}
+  - {category: hardware, id: 63, section: crop-protection}
+  - {category: hardware, id: 62, section: farm-robotics}
+  - {category: hardware, id: 80, section: livestock}
+  - {category: hardware, id: 61, section: protected-farming}
   - {category: software, id: 1, section: endpoint-data-security}    # Automated Malware Detection System
   - {category: software, id: 3, section: endpoint-data-security}    # Secure Email Communication Platform
   - {category: software, id: 4, section: network-security}          # Network Traffic Analysis and Anomaly Detection
@@ -119,11 +127,38 @@ domains:
   hardware:
     title: Hardware projects
     sections:
-      # Agriculture is checked before Medical: farm projects talk about "plant health".
+      # Agriculture is split into 6 sections (checked before Medical: farm projects
+      # talk about "plant health"). New farm projects carry one of the group tags
+      # (crop protection / irrigation / farm robotics / post-harvest / livestock /
+      # protected farming); "Other agriculture" catches any other farm project.
+      - slug: crop-protection
+        title: Crop protection & weather
+        description: Pest traps, animal and bird deterrents, frost and flood alerts, soil and weather stations.
+        keywords: [crop protection]
+      - slug: water-irrigation
+        title: Water & irrigation
+        description: Smart irrigation, borewell and pump protection, canal gates and rainwater harvesting.
+        keywords: [irrigation]
+      - slug: farm-robotics
+        title: Farm robotics & seeding
+        description: Weeding, spraying and seeding robots, farm carts, transplanters and germination chambers.
+        keywords: [farm robotics]
+      - slug: post-harvest
+        title: Post-harvest & storage
+        description: Grain and cold storage monitors, crop dryers, grading, moisture meters and weighing.
+        keywords: [post-harvest]
+      - slug: livestock
+        title: Livestock, dairy & fisheries
+        description: Cattle health and feeding, dairy shed cooling, fish ponds and poultry incubators.
+        keywords: [livestock]
+      - slug: protected-farming
+        title: Protected farming & farm energy
+        description: Greenhouses, aquaponics, vertical farms, mushrooms, compost, biogas and solar pumps.
+        keywords: [protected farming]
       - slug: agriculture
-        title: Agriculture
-        description: Smart irrigation, soil analysis, greenhouse and farm automation.
-        keywords: [agri*, farm*, irrigation, soil quality, soil ph, greenhouse, seed*, poultry, crop*, fertili*]
+        title: Other agriculture
+        description: Other smart farming and agriculture projects.
+        keywords: [agri*, farm*, soil quality, soil ph, greenhouse, seed*, poultry, crop*, fertili*]
       - slug: medical
         title: Medical & healthcare
         description: Health monitoring, medicine reminders, elderly care and assistive devices.

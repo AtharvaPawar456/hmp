@@ -1,0 +1,47 @@
+category: electrical
+id: 14
+name: Regenerative Braking E-Bike with BMS
+abstract: >-
+  An electric bike wastes its speed as heat every time it brakes. This project uses the motor as a generator when the brake lever is pulled, returning energy to the battery within limits set by the BMS, and logs speed, current and energy to show the gain.
+applications:
+  - "Electric two-wheelers"
+  - "Delivery carts"
+  - "Energy recovery research"
+  - "Battery management study"
+bom:
+  - {qty: "1", part: "BLDC hub motor", purpose: "Drives and regenerates"}
+  - {qty: "1", part: "Regeneration capable motor controller", purpose: "Controls power flow"}
+  - {qty: "1", part: "Li-ion battery pack with BMS", purpose: "Storage and protection"}
+  - {qty: "1", part: "Brake lever switch", purpose: "Starts regeneration"}
+  - {qty: "1", part: "Current sensor", purpose: "Measures charge and discharge"}
+  - {qty: "1", part: "Microcontroller data logger", purpose: "Records values"}
+  - {qty: "1", part: "Throttle", purpose: "Speed command"}
+  - {qty: "1", part: "DC fuse and cut-off switch", purpose: "Safety"}
+  - {qty: "1", part: "E-bike frame or test stand", purpose: "Mounting"}
+faq:
+  - q: "How much extra range will I get?"
+    a: "Usually a modest amount, more on hilly or stop and go routes. Your logs will show it."
+  - q: "Can it replace mechanical brakes?"
+    a: "No. Normal brakes are essential."
+  - q: "Can I test without riding?"
+    a: "Yes, use a stand with a spinning wheel."
+  - q: "Can I ride it on public roads?"
+    a: "Check local rules. Treat the project as a test build."
+viva:
+  - q: "What is regenerative braking?"
+    a: "The motor works as a generator and converts motion into electrical energy."
+  - q: "How does the voltage from the motor reach battery level?"
+    a: "The controller's switches and motor winding act as a boost converter."
+  - q: "Why must charge current be limited?"
+    a: "Cells can overheat or be damaged by high charging current."
+  - q: "Why is regeneration weak at low speed?"
+    a: "The generated voltage is small."
+  - q: "What happens when the battery is full?"
+    a: "Regeneration must be reduced to avoid over-voltage."
+  - q: "What does the BMS monitor?"
+    a: "Cell voltages, current and temperature."
+  - q: "How is recovered energy calculated?"
+    a: "By integrating voltage times current over the braking time."
+included: [kit, report, support, viva-help]
+safety: >-
+  Lithium packs can catch fire if shorted or damaged. Keep a fuse fitted, guard the spinning wheel and keep mechanical brakes working.

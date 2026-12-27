@@ -1,0 +1,45 @@
+category: hardware
+id: 32
+name: IoT-Enabled Smart Object Sorting Machine with Real-Time Monitoring
+abstract: >-
+  Sorting mixed objects by hand is slow and error-prone. This machine moves items on a conveyor, checks their colour and magnetic property and pushes each into the right bin with a servo gate. Counts are logged to ThingSpeak and viewed in a mobile app, with an OLED screen and alerts on the machine. It suits engineering students studying automation.
+applications:
+  - "Recycling and e-waste separation"
+  - "Raw material classification in factories"
+  - "Warehouse parcel sorting by colour code"
+  - "Industrial automation teaching"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Central controller and cloud link"}
+  - {qty: "1", part: "TCS3200 colour sensor", purpose: "Detects the colour of each object"}
+  - {qty: "1", part: "Hall effect sensor", purpose: "Detects magnetic objects"}
+  - {qty: "1", part: "IR sensor module", purpose: "Senses object arrival"}
+  - {qty: "1", part: "DC gear motor with conveyor belt and rollers", purpose: "Carries the objects"}
+  - {qty: "1", part: "L298N motor driver", purpose: "Drives the conveyor motor"}
+  - {qty: "2", part: "Servo motor", purpose: "Moves the sorting gates"}
+  - {qty: "1", part: "0.96 inch OLED display", purpose: "Shows counts and status"}
+  - {qty: "1", part: "Buzzer and LEDs", purpose: "Gives alerts"}
+  - {qty: "1", part: "12 V power supply with buck converter", purpose: "Powers motor and electronics"}
+  - {qty: "3", part: "Collection bin", purpose: "Receives sorted objects"}
+faq:
+  - q: "What objects can it sort?"
+    a: "Small coloured objects that fit the belt, including magnetic ones such as pieces that carry a magnet."
+  - q: "Will it detect every metal?"
+    a: "No. A Hall sensor responds to magnetic fields, so non-magnetised metals need a different sensor such as an inductive one."
+  - q: "Does lighting affect it?"
+    a: "Yes. Shield the colour sensor and calibrate it where you will use it."
+  - q: "How do I see the data?"
+    a: "In ThingSpeak charts and the mobile app."
+viva:
+  - q: "How does the TCS3200 output colour data?"
+    a: "It gives a square wave whose frequency depends on light intensity through the selected colour filter."
+  - q: "What does a Hall effect sensor detect?"
+    a: "A magnetic field. It produces a voltage or switching output when a magnet is near."
+  - q: "How is the gate timed correctly?"
+    a: "The code delays the servo according to belt speed and the distance from sensor to gate."
+  - q: "Why use an L298N?"
+    a: "It is an H-bridge that supplies motor current and allows speed and direction control."
+  - q: "What limits sorting speed?"
+    a: "Sensor reading time, servo movement and spacing between objects."
+  - q: "How would weight sorting be added?"
+    a: "With a load cell and HX711 amplifier under a weighing section."
+included: [kit, report, support, viva-help]

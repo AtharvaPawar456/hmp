@@ -1,0 +1,76 @@
+category: software
+id: 74
+name: Face Recognition Attendance System
+highlight: "Mark class attendance from a camera, with consent and a manual correction screen."
+tags: [computer vision, face recognition, attendance system, opencv, deep learning, automation]
+difficulty: intermediate
+time: "30-40 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [diploma, be, final-year]
+abstract: >-
+  Calling attendance takes time in every lecture. This system recognizes enrolled students who have given consent, marks them present from a camera and lets the teacher correct mistakes. Face data is stored securely and can be deleted. It suits students learning face recognition responsibly.
+applications:
+  - "Classroom attendance"
+  - "Lab and library entry logs"
+  - "Small office attendance"
+  - "Training batches"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "OpenCV", purpose: "Camera capture"}
+  - {qty: "1", part: "InsightFace or face_recognition library", purpose: "Face detection and embeddings"}
+  - {qty: "1", part: "SQLite or PostgreSQL", purpose: "Records"}
+  - {qty: "1", part: "Flask or Django", purpose: "Web admin screen"}
+  - {qty: "1", part: "Webcam", purpose: "Input camera"}
+  - {qty: "1", part: "cryptography library", purpose: "Protects stored face data"}
+  - {qty: "1", part: "Labelled Faces in the Wild dataset", purpose: "Testing accuracy"}
+faq:
+  - q: "Is consent required?"
+    a: "Yes. Only students who agree are enrolled, and others are marked by hand."
+  - q: "Where are face images kept?"
+    a: "Face data is stored protected, with limited access."
+  - q: "Can a student ask for deletion?"
+    a: "Yes, the app deletes their face data."
+  - q: "Can a photo fool it?"
+    a: "It may. Liveness checking is an extension."
+viva:
+  - q: "What is the difference between detection and recognition?"
+    a: "Detection finds a face, recognition identifies whose it is."
+  - q: "What is a face embedding?"
+    a: "A list of numbers describing a face for comparison."
+  - q: "How is a match decided?"
+    a: "By distance between embeddings and a threshold."
+  - q: "What affects accuracy?"
+    a: "Lighting, angle, distance, masks and camera quality."
+  - q: "What is a false accept?"
+    a: "Marking a person as someone else."
+  - q: "Why keep a correction screen?"
+    a: "No system is perfect, and attendance records matter."
+  - q: "Why store embeddings instead of photos where possible?"
+    a: "Less raw personal data is kept, though embeddings are still sensitive."
+  - q: "What bias can occur?"
+    a: "Accuracy can differ across groups, so it should be measured."
+included: [support, viva-help]
+description:
+  overview: "A camera based attendance app with consent records and correction."
+  features:
+    - "Consent recorded before enrolment"
+    - "Camera based marking"
+    - "Manual correction screen"
+    - "Protected storage of face data with limited access"
+    - "Delete a person's face data on request or at course end"
+    - "Attendance reports"
+  tech: "Python, OpenCV, InsightFace or face_recognition, a database, Flask or Django and the cryptography library."
+  steps:
+    - "Collect consent and enrol students"
+    - "Detect and embed faces"
+    - "Protect stored data"
+    - "Match live faces with a threshold"
+    - "Build attendance, correction and deletion screens"
+    - "Test in different light and report errors"
+  learn:
+    - "Face detection and recognition"
+    - "Database design"
+    - "Data privacy practice"
+    - "Measuring error rates"
+note: >-
+  Enrol only people who agree, offer manual attendance to others, protect stored face data and delete it on request or when no longer needed.

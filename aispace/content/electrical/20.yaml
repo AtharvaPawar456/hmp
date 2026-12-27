@@ -1,0 +1,46 @@
+category: electrical
+id: 20
+name: LoRa-Based Transformer Health Monitoring
+abstract: >-
+  Distribution transformers often fail without warning and cause long outages. This node measures load current, temperature and humidity at the transformer and sends them over LoRa to a gateway and dashboard, with alerts for overload and overheating.
+applications:
+  - "Utility distribution transformers"
+  - "Industrial substations"
+  - "Campus power systems"
+  - "Predictive maintenance research"
+bom:
+  - {qty: "1", part: "ESP32 or Arduino board", purpose: "Sensor node controller"}
+  - {qty: "2", part: "SX1276 LoRa module", purpose: "Node and gateway radio"}
+  - {qty: "1", part: "Current transformer", purpose: "Load current"}
+  - {qty: "1", part: "DS18B20 temperature sensor", purpose: "Oil or surface temperature"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Ambient temperature and humidity"}
+  - {qty: "1", part: "ESP32 gateway board", purpose: "Forwards data to the cloud"}
+  - {qty: "1", part: "Power supply with backup battery", purpose: "Keeps the node running"}
+  - {qty: "1", part: "Weatherproof enclosure", purpose: "Outdoor protection"}
+faq:
+  - q: "Will it be fitted to a real transformer?"
+    a: "No. Demonstrate on a small transformer or load. Utility equipment is handled only by the electricity company."
+  - q: "How far does LoRa reach?"
+    a: "From hundreds of metres to several kilometres, depending on buildings and antenna."
+  - q: "Do I need a SIM card?"
+    a: "No. The gateway uses Wi-Fi."
+  - q: "Can several transformers be monitored?"
+    a: "Yes, each node has its own ID."
+viva:
+  - q: "Why do transformers fail?"
+    a: "Overload, overheating, moisture in insulation and poor maintenance."
+  - q: "Why is temperature so important?"
+    a: "Insulation life drops quickly as temperature rises."
+  - q: "Why was LoRa chosen?"
+    a: "Long range and low power without mobile data."
+  - q: "What is a gateway?"
+    a: "A device that receives radio messages and passes them to the internet."
+  - q: "What is predictive maintenance?"
+    a: "Servicing based on measured condition before failure happens."
+  - q: "What does the spreading factor change?"
+    a: "A higher value gives more range but slower data."
+  - q: "Why use a current transformer?"
+    a: "It gives isolated measurement of large AC currents."
+included: [kit, report, support, viva-help]
+safety: >-
+  Never approach or touch a utility transformer. Test only with low-power lab equipment under supervision.

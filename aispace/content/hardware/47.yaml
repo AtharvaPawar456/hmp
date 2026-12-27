@@ -1,0 +1,43 @@
+category: hardware
+id: 47
+name: Smart 1-Axis Solar Tracker System
+abstract: >-
+  A fixed solar panel faces the sun well for only part of the day. This one-axis tracker compares light on two LDRs and turns the panel with a servo until both read the same, so it keeps facing the sun from east to west. It is a simple renewable energy project.
+applications:
+  - "Small solar charging setups"
+  - "Renewable energy laboratory demonstrations"
+  - "Solar garden lighting concepts"
+  - "Comparing fixed and tracking panels"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Compares readings and drives the servo"}
+  - {qty: "2", part: "LDR", purpose: "Sense which side is brighter"}
+  - {qty: "2", part: "10 k ohm resistor", purpose: "Form voltage dividers"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Rotates the panel"}
+  - {qty: "1", part: "Small solar panel (5 V to 12 V)", purpose: "Collects light"}
+  - {qty: "2", part: "LED", purpose: "Shows movement status"}
+  - {qty: "1", part: "Buzzer", purpose: "Signals calibration"}
+  - {qty: "1", part: "Battery or 5 V supply", purpose: "Powers the electronics"}
+  - {qty: "1", part: "Cardboard or plywood frame", purpose: "Holds the panel"}
+faq:
+  - q: "How much extra power will it give?"
+    a: "It depends on weather, location and season. Measure the panel both ways and compare in your report."
+  - q: "Does it work indoors?"
+    a: "Yes, you can demonstrate it with a torch."
+  - q: "Can it turn a large panel?"
+    a: "No. A large panel needs a geared motor and a strong mount."
+  - q: "What happens at night?"
+    a: "The code can return the panel to the morning position when light is very low."
+viva:
+  - q: "How does the tracker find the sun?"
+    a: "It turns towards the brighter LDR until the difference between the two is very small."
+  - q: "Why is there a divider between the LDRs?"
+    a: "The shade it casts makes a clear difference when the panel is not facing the light."
+  - q: "Why use a dead band?"
+    a: "To stop the servo hunting for tiny differences and wasting power."
+  - q: "Why does a panel facing the sun produce more?"
+    a: "More light falls on the same area, following the cosine of the incidence angle."
+  - q: "What is the limitation of one axis?"
+    a: "It follows daily movement but not the seasonal change in the sun's height."
+  - q: "What must be considered for net gain?"
+    a: "The energy used by the motor and electronics."
+included: [kit, report, support, viva-help]

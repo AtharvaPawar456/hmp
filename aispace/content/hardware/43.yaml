@@ -1,0 +1,42 @@
+category: hardware
+id: 43
+name: Smart Waste Segregation Bin
+abstract: >-
+  Mixing wet and dry waste makes recycling difficult. This bin opens its lid when an IR sensor senses someone, checks moisture with a sensor and uses a servo to send waste to the wet or dry compartment. LEDs and a buzzer guide the user. It is a low-cost mini project built with an Arduino Nano.
+applications:
+  - "Home kitchens"
+  - "Schools and colleges"
+  - "Canteens and offices"
+  - "Cleanliness awareness exhibitions"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Main controller"}
+  - {qty: "1", part: "IR sensor module", purpose: "Detects the user for lid opening"}
+  - {qty: "1", part: "Soil moisture sensor", purpose: "Tells wet waste from dry"}
+  - {qty: "2", part: "Servo motor", purpose: "One opens the lid and one directs the waste"}
+  - {qty: "1", part: "Buzzer", purpose: "Signals actions"}
+  - {qty: "2", part: "LED", purpose: "Shows wet or dry result"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the servos and board"}
+  - {qty: "1", part: "Cardboard two-section bin", purpose: "Prototype body"}
+faq:
+  - q: "Does it separate plastic and metal?"
+    a: "No. It only separates wet from dry waste."
+  - q: "Is it connected to the internet?"
+    a: "No. It works on its own, and a Wi-Fi board can be added later."
+  - q: "Can I use it in my kitchen?"
+    a: "The cardboard model is for demonstration. Daily use needs a washable, sturdy body."
+  - q: "Is the code hard?"
+    a: "No. It uses simple sensor readings and servo commands."
+viva:
+  - q: "Why is a soil moisture sensor used for waste?"
+    a: "It changes its reading when something wet touches it, which is enough to separate wet items."
+  - q: "How do you choose the threshold?"
+    a: "Record readings with dry and wet samples and pick a value between them."
+  - q: "Why should servos not be powered from the Nano's regulator?"
+    a: "Their current peaks can reset the board."
+  - q: "What is a source of error?"
+    a: "Damp paper may read as wet, and a wet item may not touch the probe properly."
+  - q: "Why is segregation at source important?"
+    a: "Dry waste stays clean for recycling and wet waste can be composted."
+  - q: "How could it become IoT ready?"
+    a: "Use an ESP32 and send fill level and counts to a cloud dashboard."
+included: [kit, report, support, viva-help]

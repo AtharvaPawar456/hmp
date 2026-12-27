@@ -1,0 +1,48 @@
+category: hardware
+id: 85
+name: IoT-Based Smart Helmet for Rider Safety and Accident Alert
+abstract: >-
+  Many rider injuries are worsened by not wearing a helmet, drinking or delayed help. This helmet checks that it is worn and that alcohol is not detected before enabling a model ignition. On a crash it sends the location to family by SMS. It is a safety prototype.
+applications:
+  - "Two-wheeler safety research"
+  - "Delivery fleet rider safety concepts"
+  - "Road safety awareness exhibitions"
+  - "Wearable IoT projects"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Main controller"}
+  - {qty: "1", part: "MPU6050 module", purpose: "Detects impact and tilt"}
+  - {qty: "1", part: "MQ3 alcohol sensor", purpose: "Checks breath"}
+  - {qty: "1", part: "IR proximity sensor", purpose: "Detects the helmet being worn"}
+  - {qty: "1", part: "NEO-6M GPS module", purpose: "Location"}
+  - {qty: "1", part: "SIM800L GSM module", purpose: "Sends SOS"}
+  - {qty: "1", part: "Relay module", purpose: "Simulates ignition control"}
+  - {qty: "1", part: "Li-ion battery with charger and regulator", purpose: "Power"}
+  - {qty: "1", part: "Helmet shell", purpose: "Mounting body"}
+  - {qty: "1", part: "Connecting wires", purpose: "Assembly"}
+faq:
+  - q: "Can I connect it to my bike?"
+    a: "No. Use a motor or lamp to represent ignition. Changing vehicle wiring is unsafe and not permitted."
+  - q: "Is the alcohol reading legally valid?"
+    a: "No. It is only an indication."
+  - q: "Will the helmet still protect my head?"
+    a: "Do not cut or drill a helmet you will ride with. Use the project helmet only for demonstration."
+  - q: "How does the helmet talk to the vehicle side?"
+    a: "The basic model is wired or all on one board. A wireless link can be added."
+viva:
+  - q: "How is a crash detected?"
+    a: "A large acceleration spike together with a sudden tilt and no movement afterwards."
+  - q: "Why does the MQ3 need warm-up?"
+    a: "It has a heater that must stabilise."
+  - q: "What else can trigger the MQ3?"
+    a: "Sanitiser and other alcohol vapours."
+  - q: "Why is there a cancel window before SOS?"
+    a: "To stop false alerts when the helmet is dropped."
+  - q: "What is the golden hour?"
+    a: "The first hour after injury when quick treatment greatly improves survival."
+  - q: "What does TinyGPS++ do?"
+    a: "It reads GPS messages and gives latitude and longitude."
+  - q: "Why can the SIM800L reset the board?"
+    a: "Its current bursts cause voltage dips unless it has a strong supply."
+included: [kit, report, support, viva-help]
+safety: >-
+  Demonstrate only off the road. Do not alter a real vehicle or a riding helmet, and handle the lithium battery with care.

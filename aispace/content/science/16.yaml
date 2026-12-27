@@ -1,0 +1,47 @@
+category: science
+id: 16
+name: Rain Alarm Using a Simple Sensor Circuit
+abstract: >-
+  A rain alarm warns you to bring in the clothes. A sensor made of copper strips is connected to a transistor, buzzer and LED. When water drops join the strips, a small current flows and the alarm sounds.
+applications:
+  - "Protecting drying clothes"
+  - "Alerts for open windows"
+  - "Water tank or leak alarm ideas"
+  - "Science exhibitions"
+bom:
+  - {qty: "1", part: "Rain sensor plate or copper tape", purpose: "Senses water"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Switch"}
+  - {qty: "1", part: "1 k ohm resistor", purpose: "Limits sensor current"}
+  - {qty: "1", part: "470 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "Buzzer (5 to 9 V)", purpose: "Sound alert"}
+  - {qty: "1", part: "Red LED", purpose: "Light alert"}
+  - {qty: "1", part: "9 V battery with snap", purpose: "Power"}
+  - {qty: "1", part: "Breadboard with wires", purpose: "Circuit base"}
+  - {qty: "1", part: "Spray bottle", purpose: "Makes test rain"}
+faq:
+  - q: "Does it need Arduino?"
+    a: "No. A transistor does the switching."
+  - q: "Will it work with pure distilled water?"
+    a: "Very weakly, because pure water conducts poorly. Tap or rain water works."
+  - q: "Why does it keep beeping after the rain?"
+    a: "The sensor is still wet. Wipe it dry."
+  - q: "How long does it take?"
+    a: "Two to three hours."
+viva:
+  - q: "Why does water complete the circuit?"
+    a: "Rain water has dissolved salts that let it conduct."
+  - q: "What is the job of the transistor?"
+    a: "A tiny current at the base switches a bigger current for the buzzer."
+  - q: "Why must the two combs not touch?"
+    a: "If they touch, the alarm would ring all the time."
+  - q: "Why are comb shaped strips used?"
+    a: "They give many places for a drop to bridge the gap."
+  - q: "What is a conductor?"
+    a: "A material that lets current pass."
+  - q: "Why use a resistor with the LED?"
+    a: "To protect it from too much current."
+  - q: "Where can this idea be used?"
+    a: "In tank overflow alarms and car rain sensors."
+included: [support, viva-help]
+safety: >-
+  Use only a 9 V battery. Keep the battery and breadboard dry, spraying water only on the sensor.

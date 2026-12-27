@@ -1,0 +1,42 @@
+category: hardware
+id: 52
+name: Smart Staircase Lighting System
+abstract: >-
+  Dark staircases cause falls and lights left on waste power. This system places IR sensors at the top and bottom of the stairs and uses an Arduino Nano to light the steps in sequence when someone arrives, then switches them off after a while. It suits diploma and engineering students.
+applications:
+  - "Home staircases"
+  - "Hotel corridors and exits"
+  - "Office passages"
+  - "Homes with elderly people"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Controls the lighting sequence"}
+  - {qty: "2", part: "IR sensor module", purpose: "Detects people at the top and bottom"}
+  - {qty: "8", part: "LED", purpose: "Lights the steps"}
+  - {qty: "8", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "Buzzer", purpose: "Optional alert"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the circuit"}
+  - {qty: "1", part: "Breadboard or PCB and jumper wires", purpose: "Assembly"}
+  - {qty: "1", part: "Cardboard staircase model", purpose: "Demonstration setup"}
+faq:
+  - q: "Can it control real house lights?"
+    a: "The model uses LEDs. Real lamps need proper drivers and wiring by an electrician."
+  - q: "Do lights follow the direction of walking?"
+    a: "Yes, the sequence starts from whichever sensor is triggered first."
+  - q: "Does it stay off in daytime?"
+    a: "An LDR can be added so that it works only when dark."
+  - q: "What if two people use the stairs together?"
+    a: "The timer restarts on each detection so the lights stay on."
+viva:
+  - q: "How is the walking direction found?"
+    a: "By which of the two sensors triggers first."
+  - q: "Why use millis instead of delay?"
+    a: "So sensors can still be read while the lighting sequence runs."
+  - q: "What if more steps are needed?"
+    a: "Use shift registers or an addressable LED strip."
+  - q: "Why can the Arduino not power many LEDs directly?"
+    a: "Each pin and the whole chip have current limits."
+  - q: "Which sensor could detect over a wider area?"
+    a: "A PIR sensor, which senses movement of warm bodies."
+  - q: "How does the system save energy?"
+    a: "Lights run only while the stairs are in use."
+included: [kit, report, support, viva-help]

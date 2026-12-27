@@ -1,0 +1,69 @@
+category: software
+id: 85
+name: Virtual Mouse with Hand Gestures
+highlight: "Move the cursor and click using only a webcam and hand gestures."
+tags: [computer vision, gesture control, virtual mouse, mediapipe, hci, opencv]
+difficulty: beginner
+time: "15-25 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [diploma, be, final-year]
+abstract: >-
+  This project lets a user control the mouse pointer with hand movements in front of a webcam. Finger positions move the cursor, and a pinch performs a click. It is a friendly way to learn hand tracking and human computer interaction without extra hardware.
+applications:
+  - "Touch free presentations"
+  - "Kiosk demonstrations"
+  - "Accessibility experiments"
+  - "Hand tracking practice"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "OpenCV", purpose: "Camera input"}
+  - {qty: "1", part: "MediaPipe Hands", purpose: "Finger landmarks"}
+  - {qty: "1", part: "PyAutoGUI", purpose: "Moves and clicks the mouse"}
+  - {qty: "1", part: "NumPy", purpose: "Coordinate mapping"}
+  - {qty: "1", part: "Webcam", purpose: "Input"}
+faq:
+  - q: "Can it replace a real mouse?"
+    a: "Not for precise or long work."
+  - q: "Does it need a GPU?"
+    a: "No, it runs on an ordinary laptop."
+  - q: "What affects it most?"
+    a: "Poor light and busy backgrounds."
+  - q: "Can I add more gestures?"
+    a: "Yes, such as right click and scroll."
+viva:
+  - q: "How is the hand found?"
+    a: "A model detects hand landmarks in each frame."
+  - q: "How is camera position mapped to the screen?"
+    a: "By scaling coordinates from a region of the frame to screen size."
+  - q: "Why smooth the cursor?"
+    a: "To reduce shaking."
+  - q: "How is a click detected?"
+    a: "When thumb and finger tips come very close."
+  - q: "How are repeated clicks avoided?"
+    a: "With a short delay or a state check."
+  - q: "Why mirror the image?"
+    a: "So movement feels natural."
+  - q: "What is a limitation?"
+    a: "Arm tiredness over long use."
+included: [support, viva-help]
+description:
+  overview: "A webcam based mouse controlled by hand gestures."
+  features:
+    - "Cursor movement with a finger"
+    - "Pinch to click"
+    - "Scroll and right click gestures"
+    - "Smoothing and sensitivity settings"
+    - "Quick pause gesture"
+  tech: "Python, OpenCV, MediaPipe Hands, NumPy and PyAutoGUI."
+  steps:
+    - "Read webcam frames"
+    - "Detect hand landmarks"
+    - "Map finger position to screen"
+    - "Add click and scroll gestures"
+    - "Smooth motion"
+    - "Test in different light"
+  learn:
+    - "Hand tracking"
+    - "Coordinate mapping"
+    - "Automating mouse input"
+    - "Interaction design"

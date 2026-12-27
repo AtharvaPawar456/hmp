@@ -1,0 +1,69 @@
+category: software
+id: 64
+name: Personal Knowledge Base Chatbot
+highlight: "Search and question your own notes, with each answer linked to its source."
+tags: [generative ai, rag, knowledge base, chatbot, notes search, citations]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Notes spread across many files are hard to search. This chatbot indexes your notes and documents, finds the passages that match a question and answers from them with links to the source. If nothing relevant is found, it says so. It suits students and professionals.
+applications:
+  - "Personal study notes"
+  - "Team documentation"
+  - "Research reading lists"
+  - "Office procedure manuals"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "LlamaIndex or LangChain", purpose: "Indexing and retrieval"}
+  - {qty: "1", part: "Sentence-Transformers", purpose: "Embeddings"}
+  - {qty: "1", part: "ChromaDB", purpose: "Vector store"}
+  - {qty: "1", part: "Ollama local model or LLM API", purpose: "Answers"}
+  - {qty: "1", part: "Streamlit", purpose: "Chat screen"}
+faq:
+  - q: "Which files can it read?"
+    a: "Text, Markdown, PDF and Word files, with more loaders addable."
+  - q: "Will my notes stay private?"
+    a: "With local embeddings and a local model, yes."
+  - q: "Does it update when notes change?"
+    a: "Re-indexing picks up changed files."
+  - q: "What if it does not know?"
+    a: "It should say it could not find it."
+viva:
+  - q: "What is semantic search?"
+    a: "Searching by meaning instead of exact words."
+  - q: "What is retrieval augmented generation?"
+    a: "Retrieving relevant text and asking the model to answer from it."
+  - q: "Why show sources?"
+    a: "So the user can verify the answer."
+  - q: "How is chunk size chosen?"
+    a: "By testing, since small chunks lose context and large ones add noise."
+  - q: "What is hybrid search?"
+    a: "Combining keyword and vector search."
+  - q: "How do you handle no good match?"
+    a: "With a similarity threshold that triggers a not found reply."
+  - q: "Why is embedding model choice important?"
+    a: "It decides how well meaning is matched, especially for other languages."
+included: [support, viva-help]
+description:
+  overview: "A private chatbot over your own notes with source links."
+  features:
+    - "Index folders of notes"
+    - "Semantic and keyword search"
+    - "Answers with file and section links"
+    - "Clear not found replies"
+    - "Chat history"
+  tech: "Python with LlamaIndex or LangChain, Sentence-Transformers, ChromaDB, a local model through Ollama (or a paid LLM API) and Streamlit."
+  steps:
+    - "Gather sample notes"
+    - "Load and chunk files"
+    - "Create embeddings and store them"
+    - "Build retrieval and prompting with citations"
+    - "Add the chat interface"
+    - "Test with known questions"
+  learn:
+    - "Embeddings and vector search"
+    - "RAG pipelines"
+    - "Source citation"
+    - "Testing retrieval quality"

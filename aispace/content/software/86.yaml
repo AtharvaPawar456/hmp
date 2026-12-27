@@ -1,0 +1,71 @@
+category: software
+id: 86
+name: Student Performance Predictor
+highlight: "Identify students who may need help early, with the reasons shown."
+tags: [predictive analytics, student performance, early warning, classification, explainable ai, education]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Teachers often notice difficulty late. This project uses anonymised marks, attendance and study data to predict which students may need extra help and shows the main reasons for each. The result is used to offer support, never to label or punish anyone.
+applications:
+  - "Mentoring programmes"
+  - "Early support planning"
+  - "Education research"
+  - "Learning explainable prediction"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data preparation"}
+  - {qty: "1", part: "scikit-learn", purpose: "Models"}
+  - {qty: "1", part: "SHAP", purpose: "Explains predictions"}
+  - {qty: "1", part: "Streamlit", purpose: "Mentor dashboard"}
+  - {qty: "1", part: "UCI Student Performance dataset", purpose: "Data"}
+faq:
+  - q: "Does it label students as weak?"
+    a: "No. It suggests who may benefit from help."
+  - q: "Are names used?"
+    a: "No, data is anonymised."
+  - q: "Can it be wrong?"
+    a: "Yes, so a teacher decides what to do."
+  - q: "Can I use college data?"
+    a: "Only with permission and after removing identities."
+viva:
+  - q: "What is classification?"
+    a: "Predicting a category such as at risk or not."
+  - q: "Why handle class imbalance?"
+    a: "Few students may be in the at risk group."
+  - q: "Why is recall important here?"
+    a: "Missing a student who needs help is costly."
+  - q: "What does SHAP show?"
+    a: "How each factor pushed the prediction."
+  - q: "What is data leakage?"
+    a: "Using information such as final marks that would not be known in advance."
+  - q: "What bias can appear?"
+    a: "Factors linked to background may unfairly affect scores."
+  - q: "Why not use gender or similar fields?"
+    a: "They can lead to unfair treatment."
+included: [support, viva-help]
+description:
+  overview: "A support planning tool that predicts who may need help and why."
+  features:
+    - "Upload anonymised data"
+    - "Risk estimate with main reasons"
+    - "Mentor view with suggested support"
+    - "Model comparison"
+    - "Fairness check across groups"
+  tech: "Python, pandas, scikit-learn, SHAP and Streamlit."
+  steps:
+    - "Explore and clean the data"
+    - "Remove identities and leaking fields"
+    - "Train and compare models"
+    - "Explain predictions"
+    - "Check fairness"
+    - "Build the mentor dashboard"
+  learn:
+    - "Data preparation"
+    - "Classification metrics"
+    - "Explainability"
+    - "Ethics of prediction"
+note: >-
+  Use anonymised data and use results only to offer help, never to label, rank or punish students.

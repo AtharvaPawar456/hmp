@@ -1,0 +1,41 @@
+category: craft
+id: 53
+name: Pipe Cleaner Snails
+abstract: >-
+  Pipe cleaners bend and stay in shape, so little hands can make animals without mess. In this craft you coil two colours into a round shell, add a body, head and feelers, and glue on googly eyes to make a family of snails.
+applications:
+  - "Art and craft period"
+  - "Rainy day activity at home"
+  - "Garden or nature theme displays"
+  - "Return gifts for children"
+bom:
+  - {qty: "6", part: "Pipe cleaner in 2 to 3 colours", purpose: "Shell, body and feelers"}
+  - {qty: "2", part: "Small googly eye", purpose: "Eyes"}
+  - {qty: "1", part: "Craft glue or glue dot", purpose: "Fixes the eyes"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+  - {qty: "1", part: "Work mat or paper", purpose: "Keeps the table clean"}
+faq:
+  - q: "Can a small child make this?"
+    a: "Yes, with an adult to help with cutting and gluing."
+  - q: "How long does it take?"
+    a: "Usually under half an hour for one snail."
+  - q: "Is it messy?"
+    a: "No. Only a tiny dot of glue is needed."
+  - q: "Can I make more than one?"
+    a: "Yes, repeat with other colours and sizes."
+viva:
+  - q: "Why do we coil the pipe cleaner?"
+    a: "To make the round shell of the snail."
+  - q: "Why does a pipe cleaner keep its shape?"
+    a: "It has a thin wire inside."
+  - q: "Where do snails carry their home?"
+    a: "On their back, as a shell."
+  - q: "What are the two feelers for on a real snail?"
+    a: "To sense things, and the longer ones carry the eyes."
+  - q: "What happens if the coil is loose?"
+    a: "The shell looks flat or comes apart."
+  - q: "What shape is the shell?"
+    a: "A spiral."
+included: [support, viva-help]
+safety: >-
+  Pipe cleaner ends can poke. An adult should cut them, and keep small googly eyes away from children who put things in their mouth.

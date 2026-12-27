@@ -1,0 +1,47 @@
+category: electrical
+id: 51
+name: Resonant LLC DC-DC Converter
+abstract: >-
+  Hard switched converters lose energy every time a switch turns. An LLC resonant converter switches at zero voltage over a range of loads. This project designs the resonant tank and transformer, controls output by frequency and compares losses.
+applications:
+  - "Server and telecom power supplies"
+  - "EV on-board charger study"
+  - "LED drivers"
+  - "Soft switching research"
+bom:
+  - {qty: "1", part: "MOSFET half bridge", purpose: "Switches"}
+  - {qty: "1", part: "Resonant inductor", purpose: "Tank element"}
+  - {qty: "1", part: "Resonant capacitor", purpose: "Tank element"}
+  - {qty: "1", part: "High-frequency transformer", purpose: "Isolation and magnetising inductance"}
+  - {qty: "4", part: "Rectifier diode", purpose: "Output rectification"}
+  - {qty: "1", part: "Gate driver", purpose: "Drives switches"}
+  - {qty: "1", part: "LLC controller IC or microcontroller", purpose: "Frequency control"}
+  - {qty: "1", part: "DC supply", purpose: "Input"}
+  - {qty: "1", part: "LTspice, PLECS and MATLAB", purpose: "Design and simulation"}
+faq:
+  - q: "Can it be simulation only?"
+    a: "Yes, a detailed simulation is acceptable if your guide agrees."
+  - q: "Is it difficult?"
+    a: "It is advanced and needs magnetics and analysis skills."
+  - q: "Do I wind the transformer?"
+    a: "For hardware, usually yes."
+  - q: "Is it safe to build?"
+    a: "Keep the input at low voltage for student work."
+viva:
+  - q: "What does LLC stand for?"
+    a: "Two inductances and one capacitance in the resonant tank."
+  - q: "What is zero voltage switching?"
+    a: "Turning on a switch when its voltage has already fallen to zero."
+  - q: "How is output regulated?"
+    a: "By changing switching frequency, which changes the tank gain."
+  - q: "What is first harmonic approximation?"
+    a: "Analysing the tank using only the fundamental of the square wave."
+  - q: "Which region gives ZVS?"
+    a: "The inductive region, where current lags the voltage."
+  - q: "What is the role of magnetising inductance?"
+    a: "It takes part in resonance and helps discharge switch capacitance."
+  - q: "Why does lower switching loss matter?"
+    a: "It allows higher frequency and smaller parts."
+included: [kit, report, support, viva-help]
+safety: >-
+  Resonant tank voltages can be much higher than the input. Use low input voltage and supervised testing.

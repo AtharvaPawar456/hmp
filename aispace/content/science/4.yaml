@@ -1,0 +1,44 @@
+category: science
+id: 4
+name: Balloon-Powered Car
+abstract: >-
+  What makes a rocket or a car move forward? In this project you build a small cardboard car with bottle cap wheels and a balloon on top. When you let go, air rushes backwards and pushes the car forwards. You can test how far it goes and make it better.
+applications:
+  - "Science exhibitions"
+  - "Lessons on force and motion"
+  - "Classroom car races"
+  - "Recycling craft activities"
+bom:
+  - {qty: "1", part: "Cardboard piece from a box", purpose: "Body of the car"}
+  - {qty: "4", part: "Plastic bottle cap", purpose: "Wheels"}
+  - {qty: "2", part: "Wooden skewer", purpose: "Axles"}
+  - {qty: "3", part: "Plastic straw", purpose: "Axle holders and air pipe"}
+  - {qty: "3", part: "Balloon", purpose: "Gives the push"}
+  - {qty: "1", part: "Tape roll", purpose: "Fixes the parts"}
+  - {qty: "1", part: "Glue bottle", purpose: "Fixes the wheels"}
+  - {qty: "1", part: "Measuring tape", purpose: "Measures the distance"}
+faq:
+  - q: "How far will the car go?"
+    a: "It depends on the balloon, the weight and how freely the wheels turn. Testing this is the fun part."
+  - q: "Do I need a motor or battery?"
+    a: "No. The air from the balloon moves it."
+  - q: "What if the car does not move?"
+    a: "Check that the wheels turn freely and the balloon end is not leaking."
+  - q: "How long does it take?"
+    a: "About two to three hours."
+viva:
+  - q: "Why does the car move forward?"
+    a: "Air goes out backwards, and it pushes the car forwards."
+  - q: "What is this rule called?"
+    a: "Every action has an equal and opposite reaction, which is Newton's third law."
+  - q: "What happens with a bigger balloon?"
+    a: "It holds more air, so it can push for longer, if the car is not too heavy."
+  - q: "Why should the car be light?"
+    a: "A light car is easier to push."
+  - q: "What if the wheels rub the body?"
+    a: "Friction slows the car or stops it."
+  - q: "Where else do we see this push?"
+    a: "In rockets and jet planes."
+included: [support, viva-help]
+safety: >-
+  Ask an adult to help with cutting and skewers. Latex balloons can choke small children and may cause allergies.

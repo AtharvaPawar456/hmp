@@ -1,0 +1,45 @@
+category: hardware
+id: 44
+name: Smart Gas Leakage Detector with Safety Alert System
+abstract: >-
+  A gas leak can cause fire or suffocation before anyone notices the smell. This device watches the air with an MQ series sensor, sounds a buzzer, lights an LED and starts an exhaust fan when the level crosses a limit. It is a student prototype that shows sensing and safety response together.
+applications:
+  - "Home kitchens with LPG"
+  - "Hostel and canteen kitchens"
+  - "Gas storage areas"
+  - "Laboratory safety demonstrations"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Processes the sensor signal"}
+  - {qty: "1", part: "MQ-2 or MQ-6 gas sensor module", purpose: "Detects combustible gas"}
+  - {qty: "1", part: "DC fan", purpose: "Ventilates the area"}
+  - {qty: "1", part: "Relay module or NPN transistor with diode", purpose: "Switches the fan"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Sounds the alarm"}
+  - {qty: "2", part: "LED", purpose: "Shows safe or danger"}
+  - {qty: "2", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers sensor heater and fan"}
+  - {qty: "1", part: "Breadboard and enclosure", purpose: "Mounting"}
+faq:
+  - q: "Can I rely on it to protect my home?"
+    a: "No. It is a learning prototype. Use a certified gas detector for real protection."
+  - q: "Why does it beep just after switching on?"
+    a: "The sensor heater needs time to warm up before readings are stable."
+  - q: "Which gas does it detect?"
+    a: "LPG, propane, methane and similar gases, depending on the sensor chosen."
+  - q: "Does it send a phone alert?"
+    a: "Not in the basic version. A Wi-Fi or GSM module can be added."
+viva:
+  - q: "How does an MQ sensor work?"
+    a: "A heated tin dioxide layer changes resistance when combustible gas reacts on its surface."
+  - q: "Why does the sensor need a heater?"
+    a: "The reaction is sensitive and quick only at a raised temperature."
+  - q: "Which MQ sensor suits LPG?"
+    a: "MQ-6 is more selective for LPG and butane, while MQ-2 responds to several gases and smoke."
+  - q: "What is the lower explosive limit?"
+    a: "The smallest gas concentration in air that can ignite."
+  - q: "Why can a fan or relay be risky in a real leak?"
+    a: "Sparks from motors or contacts can ignite gas, so real systems use flameproof parts."
+  - q: "How is the threshold set?"
+    a: "From readings in clean air and with a safe test source, followed by calibration."
+included: [kit, report, support, viva-help]
+safety: >-
+  Never release LPG or light a flame to test the sensor. Test carefully in an open room with adult supervision, and do not use this prototype as your only gas alarm.

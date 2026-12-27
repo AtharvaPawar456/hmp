@@ -1,0 +1,46 @@
+category: hardware
+id: 14
+name: Smart Vending Machine
+abstract: >-
+  Small vendors often cannot afford their own vending machine. This project lets several vendors register on one machine, while customers choose a product on a website, pay online and collect it from a motor-driven dispenser controlled by an ESP32. Sales data shows which items are in demand and supports monthly vendor payouts. It suits final-year students combining hardware, web and payments.
+applications:
+  - "Campus and office snack vending"
+  - "Pop-up stalls at events"
+  - "Shared vending for local vendors"
+  - "Self-service stationery counters"
+  - "Study of sales data for restocking"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls dispensing and talks to the web server"}
+  - {qty: "1", part: "OLED display", purpose: "Shows order and status messages"}
+  - {qty: "4", part: "DC gear motor or continuous servo with spiral coil", purpose: "Pushes out the chosen product"}
+  - {qty: "2", part: "L298N motor driver", purpose: "Drives the dispensing motors"}
+  - {qty: "4", part: "IR sensor module", purpose: "Confirms that a product has dropped"}
+  - {qty: "1", part: "Buzzer", purpose: "Gives purchase feedback"}
+  - {qty: "2", part: "LED (red and blue)", purpose: "Shows busy and ready status"}
+  - {qty: "1", part: "12 V power adapter with buck converter", purpose: "Powers motors and controller"}
+  - {qty: "1", part: "Cabinet with product slots", purpose: "Holds the stock"}
+faq:
+  - q: "Does it take real money?"
+    a: "Payments are made online through a payment gateway. Use the gateway's test mode for the college demonstration."
+  - q: "Are cash and coins accepted?"
+    a: "No. This design uses online payment only."
+  - q: "How many products can it hold?"
+    a: "The prototype has a few slots. More slots need more motors or a larger design."
+  - q: "What happens if the internet is down?"
+    a: "Online orders cannot be placed until the connection returns."
+viva:
+  - q: "Why was the ESP32 chosen?"
+    a: "It has built-in Wi-Fi, enough pins and speed for motors and display, at low cost."
+  - q: "How does the machine know that payment succeeded?"
+    a: "The server verifies the gateway's response or signature before it tells the ESP32 to dispense."
+  - q: "Why must verification be done on the server?"
+    a: "A browser message can be faked, so only a server-side check of the gateway signature is trustworthy."
+  - q: "How do you confirm the product was delivered?"
+    a: "An IR sensor in the drop area detects the falling item. If nothing is seen, the order is marked failed."
+  - q: "Why is a motor driver required?"
+    a: "Motors draw more current than controller pins can supply, and the driver also allows direction control."
+  - q: "How are vendor payouts calculated?"
+    a: "Sales are stored with the vendor ID, then totalled for the month, less any commission."
+  - q: "How could demand analysis help?"
+    a: "It shows fast and slow products so that stock can be planned and waste reduced."
+included: [kit, report, support, viva-help]

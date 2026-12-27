@@ -1,0 +1,67 @@
+category: software
+id: 92
+name: Electricity Consumption Forecaster
+highlight: "Predict household electricity use and estimate the next bill."
+tags: [predictive analytics, electricity forecasting, time series, energy, bill estimation, smart home]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, electrical]
+levels: [diploma, be, final-year]
+abstract: >-
+  Electricity bills often surprise families. This project studies past consumption, forecasts usage for the coming weeks and estimates the next bill using tariff slabs that you enter. It also shows peak periods to help save energy.
+applications:
+  - "Home energy budgeting"
+  - "Hostel and society monitoring"
+  - "Energy audits"
+  - "Electrical and data science projects"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Meter data handling"}
+  - {qty: "1", part: "statsmodels or Prophet", purpose: "Forecasting"}
+  - {qty: "1", part: "scikit-learn", purpose: "Regression models"}
+  - {qty: "1", part: "Streamlit and Plotly", purpose: "Dashboard"}
+  - {qty: "1", part: "UCI Individual Household Electric Power Consumption dataset", purpose: "Data"}
+faq:
+  - q: "Do I need a smart meter?"
+    a: "No. Past bills or daily readings in a file work, with less detail."
+  - q: "Is the bill amount exact?"
+    a: "No. It uses the slabs you enter and a forecast."
+  - q: "Can it control appliances?"
+    a: "No. That is a hardware extension."
+  - q: "Can it tell which appliance uses most?"
+    a: "Not from a single total reading."
+viva:
+  - q: "What is kWh?"
+    a: "A unit of energy equal to one kilowatt used for one hour."
+  - q: "What is a tariff slab?"
+    a: "A price band that changes with total units used."
+  - q: "What seasonality appears in usage?"
+    a: "Daily, weekly and yearly patterns."
+  - q: "Why add temperature data?"
+    a: "Fans and coolers raise use in hot weather."
+  - q: "How is forecast error measured?"
+    a: "With MAE or RMSE on recent data."
+  - q: "How are missing readings handled?"
+    a: "By interpolation or marking gaps."
+included: [support, viva-help]
+description:
+  overview: "A usage forecaster and bill estimator with charts."
+  features:
+    - "Reading upload"
+    - "Usage forecast"
+    - "Editable tariff slabs"
+    - "Bill estimate"
+    - "Peak time charts and saving tips"
+  tech: "Python, pandas, statsmodels or Prophet, scikit-learn, Streamlit and Plotly."
+  steps:
+    - "Load and clean readings"
+    - "Explore patterns"
+    - "Build a baseline forecast"
+    - "Train better models"
+    - "Apply tariff slabs"
+    - "Show dashboard"
+  learn:
+    - "Time series forecasting"
+    - "Energy units and tariffs"
+    - "Data visualization"
+    - "Error analysis"

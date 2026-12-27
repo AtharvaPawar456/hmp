@@ -1,0 +1,49 @@
+category: hardware
+id: 67
+name: Autonomous Fire Detection and Rescue Robot
+abstract: >-
+  Sending people into a burning area is risky. This robot detects fire with flame, temperature and gas sensors, drives towards it on its own, sprays water through a servo nozzle and streams live video from a camera. It is a final-year scale model for studying emergency robotics.
+applications:
+  - "Warehouse fire response concepts"
+  - "Industrial safety research"
+  - "Remote viewing of risky areas"
+  - "Robotics exhibitions"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs navigation and control"}
+  - {qty: "1", part: "ESP32-CAM module", purpose: "Live video"}
+  - {qty: "3", part: "IR flame sensor", purpose: "Locates flame"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Temperature"}
+  - {qty: "1", part: "MQ-2 gas sensor", purpose: "Smoke and gas"}
+  - {qty: "1", part: "L298N motor driver", purpose: "Drives wheels"}
+  - {qty: "4", part: "DC gear motor with chassis", purpose: "Movement"}
+  - {qty: "1", part: "Mini water pump with tank", purpose: "Sprays water"}
+  - {qty: "1", part: "Servo motor", purpose: "Aims the nozzle"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the pump"}
+  - {qty: "1", part: "Li-ion battery pack with regulator", purpose: "Power"}
+faq:
+  - q: "Can it rescue people?"
+    a: "No. The model demonstrates detection, suppression of a small flame and remote viewing."
+  - q: "How far can it see a flame?"
+    a: "Typically under a metre for a small flame."
+  - q: "Do I need internet for video?"
+    a: "Only a Wi-Fi link between the robot and your phone or laptop."
+  - q: "How long does it run?"
+    a: "It depends on the battery and motor load."
+viva:
+  - q: "How does the robot decide where to go?"
+    a: "It compares flame sensor readings and turns towards the strongest one."
+  - q: "Why use differential drive?"
+    a: "It is simple and can turn on the spot."
+  - q: "Why can the MQ-2 reading rise in a fire?"
+    a: "Smoke and combustible gases change its resistance."
+  - q: "Why use sensor fusion?"
+    a: "Agreement between sensors reduces false detection."
+  - q: "Why is the camera on a separate module?"
+    a: "Video streaming needs much processing and pins, which would slow motion control."
+  - q: "Which fires should not be sprayed with water?"
+    a: "Electrical, oil and some metal fires."
+  - q: "What would a real rescue robot need?"
+    a: "Heat resistant body, obstacle handling, reliable radio and certified design."
+included: [kit, report, support, viva-help]
+safety: >-
+  Use only a candle-sized flame on a non-flammable surface under adult supervision with an extinguisher ready.

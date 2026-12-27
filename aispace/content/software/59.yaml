@@ -1,0 +1,70 @@
+category: software
+id: 59
+name: AI Cover Letter and Resume Tailor
+highlight: "Tailor a resume and cover letter to a job description without inventing experience."
+tags: [generative ai, resume, cover letter, job matching, ats, writing]
+difficulty: intermediate
+time: "20-30 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  One resume rarely suits every job. This tool compares a resume with a job description, highlights matching and missing skills and rewrites the resume and cover letter using only facts the user has given. Missing skills are listed as gaps and never added. It suits students and job seekers.
+applications:
+  - "Placement preparation"
+  - "Job seekers applying to many roles"
+  - "College career cells"
+  - "Skill gap checking"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pypdf and python-docx", purpose: "Reads and writes documents"}
+  - {qty: "1", part: "spaCy", purpose: "Extracts skills and dates"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Rewrites text"}
+  - {qty: "1", part: "Sentence-Transformers", purpose: "Compares meaning with the job"}
+  - {qty: "1", part: "Streamlit", purpose: "Interface"}
+  - {qty: "1", part: "Public resume and job description dataset from Kaggle", purpose: "Testing"}
+faq:
+  - q: "Will it add skills I do not have?"
+    a: "No. It only rephrases what you supplied and lists missing skills separately."
+  - q: "Will it guarantee an interview?"
+    a: "No. It improves clarity and relevance only."
+  - q: "Is my resume uploaded to a company?"
+    a: "With a local model it stays on your computer."
+  - q: "Can I edit the result?"
+    a: "Yes, you approve every change."
+viva:
+  - q: "How are job requirements extracted?"
+    a: "With NLP and the language model, listing skills, tools and experience."
+  - q: "How is matching measured?"
+    a: "By skill overlap and similarity between embeddings."
+  - q: "How do you stop invented experience?"
+    a: "Strict prompts, comparing output facts with the input and asking the user to approve changes."
+  - q: "What is an applicant tracking system?"
+    a: "Software that stores and filters job applications."
+  - q: "Why keep formatting simple?"
+    a: "Complex layouts are often read wrongly by parsers."
+  - q: "What is a limitation of similarity scores?"
+    a: "A high score does not prove real ability."
+included: [support, viva-help]
+description:
+  overview: "A resume helper that matches your real experience to a job and writes a clear tailored version."
+  features:
+    - "Upload resume and paste job description"
+    - "Match score with found and missing skills"
+    - "Rewrites only facts you provided, never invents experience"
+    - "Side by side view to accept or reject changes"
+    - "Cover letter draft and export"
+  tech: "Python, pypdf and python-docx for files, spaCy and Sentence-Transformers for matching, a local model through Ollama or a paid LLM API for rewriting and Streamlit for the interface."
+  steps:
+    - "Parse resume and job description"
+    - "Extract skills from both"
+    - "Compute matching and gaps"
+    - "Write prompts that forbid new facts"
+    - "Add a checker that flags new names, numbers or skills"
+    - "Build the review screen and export"
+  learn:
+    - "Text extraction"
+    - "Semantic similarity"
+    - "Controlled generation"
+    - "Ethical use of AI"
+note: >-
+  The tool must never invent experience, skills, employers or numbers. Check every line before sending it, because you are responsible for what your resume says.

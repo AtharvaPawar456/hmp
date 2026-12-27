@@ -1,0 +1,45 @@
+category: hardware
+id: 18
+name: Smart Home Controlling System
+abstract: >-
+  This system lets you check room temperature and humidity and switch up to four appliances from a mobile app or website. An ESP32 with Arduino logic reads the sensor, drives a relay board and exchanges data through ThingSpeak. Simple schedules can automate daily routines. It suits students learning home automation and IoT.
+applications:
+  - "Remote control of lights and fans"
+  - "Checking room conditions while away"
+  - "Energy saving through schedules"
+  - "Small office or greenhouse monitoring"
+  - "IoT teaching and prototyping"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Wi-Fi control and cloud link"}
+  - {qty: "1", part: "Arduino Nano or Uno", purpose: "Helper logic for sensors and relays"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Measures temperature and humidity"}
+  - {qty: "1", part: "4-channel relay module", purpose: "Switches the appliances"}
+  - {qty: "4", part: "Low-voltage LED or small DC load", purpose: "Stands in for appliances during demonstration"}
+  - {qty: "1", part: "5 V 2 A power adapter", purpose: "Powers boards and relays"}
+  - {qty: "1", part: "Jumper wires", purpose: "Makes the connections"}
+  - {qty: "1", part: "Insulated enclosure", purpose: "Covers the wiring safely"}
+faq:
+  - q: "Can I control it from another city?"
+    a: "Yes, as long as the device and your phone both have internet access."
+  - q: "Will it control real home appliances?"
+    a: "Relays can switch mains loads, but that wiring must be done by a qualified person within the relay rating."
+  - q: "What happens if the internet goes down?"
+    a: "Remote control stops until the connection returns. This version has no offline control."
+  - q: "Which software do I need?"
+    a: "Arduino IDE, a ThingSpeak account and the web page and app supplied or built as part of the project."
+viva:
+  - q: "What is a relay?"
+    a: "An electrically operated switch that lets a low-voltage signal control a separate, higher power circuit."
+  - q: "What is the difference between NO and NC contacts?"
+    a: "Normally open is off until the coil is energised, and normally closed is on until it is energised."
+  - q: "Why is an optocoupler used on relay boards?"
+    a: "It isolates the controller from the relay side and reduces noise."
+  - q: "What role does ThingSpeak play?"
+    a: "It stores sensor values and holds command fields that the device reads to switch loads."
+  - q: "How is security a concern here?"
+    a: "Anyone with the channel keys could send commands, so keys must be kept private and the app should require login."
+  - q: "Why are relays often active low?"
+    a: "Many modules turn the relay on when the input is pulled low, so the code must set pins high at start-up."
+included: [kit, report, support, viva-help]
+safety: >-
+  Mains voltage (230 V) can kill. Demonstrate with low-voltage loads, and let a qualified electrician do any mains wiring inside a closed, insulated box.

@@ -1,0 +1,42 @@
+category: hardware
+id: 51
+name: Smart Rain-Activated Car Wiper
+abstract: >-
+  Reaching for the wiper switch in sudden rain distracts the driver. This model senses water on a rain sensor and moves a servo wiper arm on its own, with LED and buzzer alerts and an occasional wipe in light drizzle. It demonstrates automotive automation on a small scale.
+applications:
+  - "Automatic car wiper concepts"
+  - "Closing greenhouse roof vents in rain"
+  - "Window shutters in homes"
+  - "Automotive electronics teaching"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads the sensor and controls the wiper"}
+  - {qty: "1", part: "Rain sensor module", purpose: "Detects water on the glass"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Moves the wiper arm"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Alerts the driver"}
+  - {qty: "2", part: "LED", purpose: "Shows rain status"}
+  - {qty: "2", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the circuit"}
+  - {qty: "1", part: "Model windscreen and wiper blade", purpose: "Demonstration setup"}
+faq:
+  - q: "Can I fit it in my car?"
+    a: "No. It is a bench model and must not be connected to a vehicle's wiper system."
+  - q: "Does wiping speed change with rain?"
+    a: "It can, by mapping the sensor reading to the wiping interval."
+  - q: "How do I test it?"
+    a: "Drop a little water on the sensor board."
+  - q: "Which software is needed?"
+    a: "Arduino IDE with the Servo library."
+viva:
+  - q: "How is the rain level read?"
+    a: "The analog output voltage changes as more of the sensor tracks get wet."
+  - q: "Why use PWM for the servo?"
+    a: "The pulse width tells the servo which angle to hold."
+  - q: "How are real car rain sensors different?"
+    a: "They use infrared light reflected inside the windscreen, which changes when drops sit on the glass."
+  - q: "How would intermittent wiping be coded?"
+    a: "By timing with millis so the sensor is still read between wipes."
+  - q: "Why keep a manual override in a real car?"
+    a: "The driver must be able to control visibility if the sensor fails."
+  - q: "What is mechatronics?"
+    a: "The combination of mechanics, electronics and software in one system."
+included: [kit, report, support, viva-help]

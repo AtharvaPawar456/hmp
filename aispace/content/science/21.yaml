@@ -1,0 +1,46 @@
+category: science
+id: 21
+name: Drip Irrigation Model with Plastic Bottles
+abstract: >-
+  Water is precious for farming. This model compares two trays of seedlings, one watered drop by drop through a tube from a raised bottle and the other by pouring. You measure the water used and check the soil to see why drip irrigation saves water.
+applications:
+  - "Science exhibitions"
+  - "Agriculture and environment lessons"
+  - "Kitchen garden watering"
+  - "Week long observation study"
+bom:
+  - {qty: "2", part: "Tray or cut plastic tub", purpose: "Model farms"}
+  - {qty: "1", part: "Packet of methi or mustard seeds", purpose: "Plants"}
+  - {qty: "1", part: "Bag of soil", purpose: "Growing medium"}
+  - {qty: "1", part: "2 litre bottle", purpose: "Water tank"}
+  - {qty: "1", part: "Aquarium tubing or unused IV drip set", purpose: "Carries water"}
+  - {qty: "6", part: "Toothpick plug or tube connector", purpose: "Controls drippers"}
+  - {qty: "1", part: "Measuring jug", purpose: "Measures water"}
+  - {qty: "1", part: "Stand such as books or a wooden block", purpose: "Raises the bottle"}
+faq:
+  - q: "Do the plants grow in a few days?"
+    a: "Methi and mustard sprout quickly, usually within a week."
+  - q: "Why does no water drip?"
+    a: "Raise the bottle, clear blocked holes and open a small air hole in the cap."
+  - q: "Can I use a used drip set from a hospital?"
+    a: "No. Use only new, unused tubing."
+  - q: "How long does the project take?"
+    a: "Three to four hours to set up and about a week to observe."
+viva:
+  - q: "What is drip irrigation?"
+    a: "Giving water slowly near the roots in drops."
+  - q: "Why does it save water?"
+    a: "Less water evaporates or runs off."
+  - q: "What makes water flow from the bottle?"
+    a: "Gravity, because the bottle is higher than the tray."
+  - q: "What happens if the bottle is raised higher?"
+    a: "Pressure increases and water drips faster."
+  - q: "How did you make the comparison fair?"
+    a: "Same soil, same seeds, same sunlight and same number of plants."
+  - q: "What is the problem with flood irrigation?"
+    a: "It wastes water and can wash away soil nutrients."
+  - q: "Which crops suit drip irrigation?"
+    a: "Fruits and vegetables such as grapes, tomatoes and sugarcane."
+included: [support, viva-help]
+safety: >-
+  Use only new tubing and wash your hands after handling soil.

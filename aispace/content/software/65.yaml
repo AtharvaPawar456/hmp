@@ -1,0 +1,70 @@
+category: software
+id: 65
+name: RAG Evaluation Dashboard
+highlight: "Measure how accurate and grounded the replies of a question answering system are."
+tags: [generative ai, rag evaluation, dashboard, faithfulness, testing, metrics]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year, pg]
+abstract: >-
+  A chatbot can sound confident and still be wrong. This dashboard runs a set of test questions through a question answering system, scores retrieval quality, faithfulness to sources and answer correctness, and compares versions over time. It suits students interested in testing AI.
+applications:
+  - "Testing student and company chatbots"
+  - "Choosing chunk size and models"
+  - "Monitoring quality after changes"
+  - "Research on language model evaluation"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Ragas or custom metric code", purpose: "Scoring"}
+  - {qty: "1", part: "LLM API or local model", purpose: "System under test and judge"}
+  - {qty: "1", part: "pandas", purpose: "Result tables"}
+  - {qty: "1", part: "SQLite", purpose: "Stores runs"}
+  - {qty: "1", part: "Streamlit and Plotly", purpose: "Dashboard"}
+  - {qty: "1", part: "Hand written question set with reference answers", purpose: "Test data"}
+faq:
+  - q: "Do I need my own RAG system first?"
+    a: "A small sample system can be included in the project, or you connect yours."
+  - q: "Can a model judge another model?"
+    a: "It can help, but check a sample by hand."
+  - q: "What does a low faithfulness score mean?"
+    a: "The answer says things not supported by the retrieved text."
+  - q: "Is it only for English?"
+    a: "No, but judge accuracy may differ by language."
+viva:
+  - q: "What is faithfulness?"
+    a: "Whether claims in the answer are supported by the retrieved context."
+  - q: "What are precision and recall in retrieval?"
+    a: "The share of retrieved passages that are relevant and the share of relevant passages found."
+  - q: "Why keep a fixed test set?"
+    a: "To compare versions fairly."
+  - q: "What is a judge model?"
+    a: "A model asked to score outputs against a rubric."
+  - q: "What is a risk of judge models?"
+    a: "Bias and inconsistency, so agreement with humans must be checked."
+  - q: "What is regression testing here?"
+    a: "Rerunning tests after changes to catch drops in quality."
+  - q: "Why track cost and latency?"
+    a: "A better system may be too slow or costly."
+included: [support, viva-help]
+description:
+  overview: "A dashboard that scores a question answering system and compares runs."
+  features:
+    - "Upload question sets with reference answers"
+    - "Retrieval, faithfulness and correctness scores"
+    - "Cost and time per answer"
+    - "Side by side comparison of versions"
+    - "Failed case viewer"
+  tech: "Python, Ragas or custom metrics, a local model through Ollama or a paid LLM API as system and judge, pandas, SQLite, Streamlit and Plotly."
+  steps:
+    - "Prepare documents and test questions"
+    - "Connect the question answering system"
+    - "Implement retrieval and answer metrics"
+    - "Store every run"
+    - "Build charts and a failure viewer"
+    - "Compare judge scores with human scores"
+  learn:
+    - "Evaluation metrics"
+    - "Experiment tracking"
+    - "Dashboard building"
+    - "Critical analysis of AI answers"

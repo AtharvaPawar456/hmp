@@ -1,0 +1,69 @@
+category: craft
+id: 38
+name: Origami Dragonfly
+abstract: >-
+  With just coloured paper you can fold a dragonfly. The finished model is a dragonfly with a long slim body and four narrow wings. It is a medium origami craft that builds patience and neat folding. Young children will need help with some folds.
+applications:
+  - "Use as a garden or pond scene"
+  - "School craft period and exhibitions"
+  - "Gifts and room decoration"
+  - "Practice for hand and eye coordination"
+  - "Holiday and birthday party activity"
+bom:
+  - {qty: "4", part: "Square sheet of coloured paper", purpose: "Main folding and practice sheets"}
+  - {qty: "1", part: "Extra coloured paper sheet", purpose: "Small details and leaves or features"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Trimming with an adult"}
+  - {qty: "1", part: "Glue stick", purpose: "Fixing small parts"}
+  - {qty: "1", part: "Set of sketch pens", purpose: "Drawing eyes and details"}
+  - {qty: "1", part: "Ruler", purpose: "Pressing sharp creases"}
+faq:
+  - q: "Is it suitable for my child?"
+    a: "It is a medium model. Young children will need help with some folds."
+  - q: "Which paper should I use?"
+    a: "Thin square paper folds best. Use a larger sheet for the first try."
+  - q: "How long does it take?"
+    a: "About 30 to 45 minutes, longer on the first try."
+  - q: "Do I need any special tools?"
+    a: "No. Paper, your fingers and a ruler for creases are enough for most of it."
+  - q: "What if a fold goes wrong?"
+    a: "Open it, smooth the paper and fold again, or start with a fresh sheet."
+viva:
+  - q: "What is origami?"
+    a: "The art of folding paper into shapes."
+  - q: "From which country is the word origami?"
+    a: "Japan. Ori means folding and kami means paper."
+  - q: "Why should we start with a square sheet?"
+    a: "Its equal sides make the folds meet correctly."
+  - q: "Why do we press each crease well?"
+    a: "Sharp creases make the model neat and easy to shape."
+  - q: "What did you make?"
+    a: "A dragonfly, folded from coloured paper."
+  - q: "How many wings does a dragonfly have?"
+    a: "Four."
+  - q: "Why is folding paper good for us?"
+    a: "It improves focus, patience and finger control."
+included: [support, viva-help]
+description:
+  overview: "Fold a dragonfly from coloured paper by following simple stages. The finished model is a dragonfly with a long slim body and four narrow wings. Young children will need help with some folds."
+  features:
+    - "Made mainly from coloured paper"
+    - "Finished model is a dragonfly with a long slim body and four narrow wings"
+    - "No machines or batteries"
+    - "Can be made again in any colour"
+    - "Works as a garden or pond scene"
+  how_it_works: "Each fold leaves a crease that guides the next one. Reverse folds and pleats turn the flat sheet into parts such as points, flaps and edges. Small details are drawn or glued on at the end. Use the photo as a reference while shaping."
+  steps:
+    - "Make a bird base from a square sheet"
+    - "Cut or split one flap on each side to get four wings"
+    - "Fold the wings outwards and make them narrow"
+    - "Fold the lower point thin to make the long body"
+    - "Reverse fold the small head and curl the tail a little"
+    - "Compare with the photo and adjust the shape"
+  learn:
+    - "Following steps in order"
+    - "Making neat and accurate folds"
+    - "Knowing basic shapes like triangles and squares"
+    - "Patience and concentration"
+    - "Creativity with colours"
+safety: >-
+  An adult should help young children with scissors and glue.

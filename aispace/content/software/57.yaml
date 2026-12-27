@@ -1,0 +1,67 @@
+category: software
+id: 57
+name: AI Study Notes Generator
+highlight: "Turn lecture PDFs or slides into short notes, flashcards and practice questions."
+tags: [generative ai, study notes, flashcards, pdf, rag, education]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Students often have hundreds of slides and little time to revise. This project reads lecture PDFs or slides, splits them by topic and uses a language model to write short notes, flashcards and practice questions. Each item points back to its page so it can be checked. It suits students and teachers.
+applications:
+  - "Exam revision for students"
+  - "Question bank drafting for teachers"
+  - "Coaching classes"
+  - "Self study from e-books and handouts"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pypdf and python-pptx", purpose: "Reads PDFs and slides"}
+  - {qty: "1", part: "LangChain or LlamaIndex", purpose: "Splits text and builds prompts"}
+  - {qty: "1", part: "Local model through Ollama or an LLM API", purpose: "Writes notes and questions"}
+  - {qty: "1", part: "ChromaDB or FAISS", purpose: "Retrieves matching passages"}
+  - {qty: "1", part: "Streamlit", purpose: "Web interface"}
+faq:
+  - q: "Can it read handwritten notes?"
+    a: "Not directly. It needs typed text, or OCR added first."
+  - q: "Are the answers always correct?"
+    a: "No. Check them against the linked page before relying on them."
+  - q: "Is a paid API needed?"
+    a: "No. A local model can be used on a capable computer."
+  - q: "Can I export the flashcards?"
+    a: "Yes, as a CSV file that flashcard apps can import."
+viva:
+  - q: "Why is the document split into chunks?"
+    a: "Models accept limited text at once, and smaller parts give focused results."
+  - q: "What is a prompt?"
+    a: "The instruction and context given to a language model."
+  - q: "What is hallucination?"
+    a: "Text that sounds right but is not supported by the source."
+  - q: "How do you reduce it here?"
+    a: "By giving only retrieved source text, asking for page references and checking them."
+  - q: "What is an embedding?"
+    a: "A vector that represents the meaning of text."
+  - q: "How would you judge the quality of questions?"
+    a: "Check relevance, correctness, coverage and difficulty with a human review."
+included: [support, viva-help]
+description:
+  overview: "A study helper that converts course material into notes, flashcards and questions with page references."
+  features:
+    - "Upload PDF or slide files"
+    - "Topic wise short notes"
+    - "Flashcards and multiple choice and short questions"
+    - "Page reference for every item"
+    - "Edit and export to CSV or document"
+  tech: "Python with pypdf and python-pptx for reading files, LangChain or LlamaIndex with ChromaDB or FAISS for retrieval, a local model through Ollama (or a paid LLM API) for generation and Streamlit for the interface."
+  steps:
+    - "Collect sample lecture files and extract their text"
+    - "Split the text into topic sized chunks with page numbers"
+    - "Store embeddings in a vector index"
+    - "Write prompts for notes, flashcards and questions"
+    - "Build the Streamlit upload and review screen"
+    - "Test the output against the source and tune the prompts"
+  learn:
+    - "Document processing"
+    - "Prompt design"
+    - "Retrieval augmented generation"
+    - "Checking AI output"

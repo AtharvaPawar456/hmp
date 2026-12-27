@@ -1,0 +1,42 @@
+category: hardware
+id: 22
+name: Smart Attendence System
+abstract: >-
+  Calling names and filling registers takes class time and invites mistakes. This system registers students and teachers, marks attendance on a small ESP32 device with keypad and OLED screen, and keeps the timetable and holidays on a website. Attendance percentages are calculated automatically. It suits diploma and engineering students.
+applications:
+  - "Schools and colleges"
+  - "Coaching classes"
+  - "Training centres"
+  - "Small office attendance"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs the device and sends records to the server"}
+  - {qty: "1", part: "4x4 matrix keypad", purpose: "Enters ID and PIN"}
+  - {qty: "1", part: "OLED display", purpose: "Shows prompts and confirmation"}
+  - {qty: "1", part: "Buzzer", purpose: "Confirms each entry"}
+  - {qty: "2", part: "LED (red and blue)", purpose: "Shows accepted or rejected"}
+  - {qty: "1", part: "Battery with charging module", purpose: "Makes the device portable"}
+  - {qty: "1", part: "5 V regulator or boost module", purpose: "Gives a steady supply"}
+  - {qty: "1", part: "Small enclosure", purpose: "Houses the parts"}
+faq:
+  - q: "Can students mark attendance for friends?"
+    a: "With a PIN alone it is possible if PINs are shared. A fingerprint or card can be added to reduce this."
+  - q: "How is the percentage calculated?"
+    a: "Lectures attended divided by lectures held, leaving out holidays."
+  - q: "Does it need a computer?"
+    a: "A server that runs the website and database is needed. It can be your own laptop."
+  - q: "Can teachers change the timetable?"
+    a: "Yes, the timetable and holidays are managed from the website."
+viva:
+  - q: "What database tables would you need?"
+    a: "Students, teachers, timetable, holidays and attendance records linked by IDs."
+  - q: "How does a 4x4 keypad work?"
+    a: "The keys form rows and columns. The controller drives one line at a time and reads which other line connects."
+  - q: "How is the record matched to a lecture?"
+    a: "The server compares the time of entry with the timetable."
+  - q: "Why must duplicate entries be blocked?"
+    a: "Otherwise one person could be counted twice for the same lecture."
+  - q: "What if Wi-Fi fails?"
+    a: "Entries can be saved in ESP32 flash and sent when the connection returns."
+  - q: "How should PINs be stored?"
+    a: "As hashes rather than plain text."
+included: [kit, report, support, viva-help]

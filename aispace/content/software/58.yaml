@@ -1,0 +1,71 @@
+category: software
+id: 58
+name: Mock Interview Coach
+highlight: "Practise job interviews with role specific questions and feedback on answers and delivery."
+tags: [generative ai, mock interview, speech to text, career, feedback, placement]
+difficulty: advanced
+time: "35-45 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Many students know the subject but struggle to speak well in interviews. This coach asks questions for a chosen job role, records spoken answers, converts them to text and gives feedback on content, structure, pace and filler words. It helps learners practise privately and often.
+applications:
+  - "Campus placement preparation"
+  - "Training and placement cells"
+  - "Spoken English practice"
+  - "Self practice before job interviews"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Whisper or another speech to text model", purpose: "Transcribes answers"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Asks questions and reviews answers"}
+  - {qty: "1", part: "librosa", purpose: "Measures pace and pauses"}
+  - {qty: "1", part: "FastAPI or Flask", purpose: "Backend"}
+  - {qty: "1", part: "React or Streamlit", purpose: "Recording interface"}
+  - {qty: "1", part: "SQLite", purpose: "Stores practice history"}
+faq:
+  - q: "Does it judge my face or emotions?"
+    a: "No. It looks at what you say and how you pace it."
+  - q: "Is the score what a real interviewer would give?"
+    a: "No. Treat it as practice feedback."
+  - q: "Which roles are supported?"
+    a: "Any role you describe, such as web developer or data analyst."
+  - q: "Is my audio stored?"
+    a: "Only if you keep it. The app can delete recordings after feedback."
+viva:
+  - q: "What does speech to text do?"
+    a: "It converts spoken audio into written words."
+  - q: "How are filler words found?"
+    a: "By matching words such as um and like in the transcript."
+  - q: "How is speaking pace measured?"
+    a: "Words divided by speaking time in minutes."
+  - q: "How is content scored fairly?"
+    a: "With a fixed rubric given to the model, such as relevance, structure and examples."
+  - q: "What is the STAR method?"
+    a: "Situation, task, action and result, a way to structure answers."
+  - q: "What bias can appear?"
+    a: "Transcription errors for some accents can lower scores unfairly."
+  - q: "Why keep a history?"
+    a: "To show progress over sessions."
+included: [support, viva-help]
+description:
+  overview: "A practice interview app that asks role based questions and reviews spoken answers."
+  features:
+    - "Questions based on role and resume topics"
+    - "Voice recording with transcript"
+    - "Feedback on content using a clear rubric"
+    - "Pace, pause and filler word report"
+    - "Progress history"
+  tech: "Python, Whisper for transcription, librosa for pause and pace analysis, a local model through Ollama or a paid LLM API for questions and review, FastAPI for the backend and React or Streamlit for the screen."
+  steps:
+    - "Define roles and a scoring rubric"
+    - "Generate questions for each role"
+    - "Add audio recording and transcription"
+    - "Compute pace, pauses and filler counts"
+    - "Ask the model to score answers against the rubric"
+    - "Build the feedback report and history view"
+    - "Test with different speakers and accents"
+  learn:
+    - "Speech processing"
+    - "Prompting with rubrics"
+    - "Full stack integration"
+    - "Fair evaluation of feedback"

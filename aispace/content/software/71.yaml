@@ -1,0 +1,70 @@
+category: software
+id: 71
+name: Regional Language Translator
+highlight: "Translate between English and Indian languages with your own glossary of terms."
+tags: [nlp, translation, indian languages, glossary, transformers, localization]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year, pg]
+abstract: >-
+  General translators often get subject terms wrong. This system translates between English and Indian languages with an open model and applies a user glossary so that chosen terms are translated the same way every time. It suits students working on language technology.
+applications:
+  - "Study material translation"
+  - "Government and college notices"
+  - "Product manuals"
+  - "Small business content"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "IndicTrans2 or NLLB model", purpose: "Translation"}
+  - {qty: "1", part: "Hugging Face Transformers", purpose: "Runs the model"}
+  - {qty: "1", part: "sacreBLEU", purpose: "Quality scoring"}
+  - {qty: "1", part: "FastAPI", purpose: "API"}
+  - {qty: "1", part: "React or Streamlit", purpose: "Interface"}
+  - {qty: "1", part: "Samanantar or FLORES parallel data", purpose: "Testing"}
+faq:
+  - q: "Which languages are covered?"
+    a: "Those supported by the model, such as Hindi, Marathi, Tamil and others."
+  - q: "Does it need a GPU?"
+    a: "It runs on a CPU for short text, slower for long documents."
+  - q: "Is output ready to publish?"
+    a: "No. A fluent speaker should review it."
+  - q: "Can I add my own terms?"
+    a: "Yes, in a glossary file."
+viva:
+  - q: "What is neural machine translation?"
+    a: "Translation using neural networks trained on parallel text."
+  - q: "What is a parallel corpus?"
+    a: "Matching sentences in two languages."
+  - q: "How is a glossary enforced?"
+    a: "By placeholder replacement or constrained decoding."
+  - q: "What does BLEU measure?"
+    a: "Overlap of the output with reference translations."
+  - q: "Why is BLEU not enough?"
+    a: "A good translation can use different words."
+  - q: "Why are Indian languages harder for some models?"
+    a: "Less training data and rich word forms."
+  - q: "What is a tokenizer?"
+    a: "It splits text into units the model understands."
+included: [support, viva-help]
+description:
+  overview: "A translator with custom glossary support for Indian languages."
+  features:
+    - "Two way translation"
+    - "Glossary for fixed terms"
+    - "Text and document input"
+    - "Quality scores on test sets"
+    - "Editable output"
+  tech: "Python, IndicTrans2 or NLLB with Hugging Face Transformers, sacreBLEU, FastAPI and React or Streamlit."
+  steps:
+    - "Set up the translation model"
+    - "Build input splitting by sentence"
+    - "Add the glossary step"
+    - "Score with test data"
+    - "Ask native speakers to review"
+    - "Build the interface"
+  learn:
+    - "Machine translation"
+    - "Transformer inference"
+    - "Language quality evaluation"
+    - "API development"

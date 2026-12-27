@@ -1,0 +1,45 @@
+category: hardware
+id: 81
+name: Smart Drip Irrigation Control System based on Soil Moisture and Weather Forecast
+abstract: >-
+  Timer based watering wastes water when rain is on the way. This drip irrigation system checks soil moisture and also reads an online weather forecast. If the soil is dry but rain is expected soon, it waits; otherwise it opens a solenoid valve to water the plants.
+applications:
+  - "Greenhouses and nurseries"
+  - "Terrace and home gardens"
+  - "Small farm plots"
+  - "Water conservation studies"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Decides and controls"}
+  - {qty: "1", part: "Capacitive soil moisture sensor", purpose: "Soil water content"}
+  - {qty: "1", part: "12 V solenoid valve", purpose: "Controls water flow"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the valve"}
+  - {qty: "1", part: "12 V DC adapter", purpose: "Powers the valve"}
+  - {qty: "1", part: "Buck converter", purpose: "Supplies the ESP32"}
+  - {qty: "1", part: "Flyback diode", purpose: "Protects from voltage spikes"}
+  - {qty: "1", part: "PVC pipe and drip emitters set", purpose: "Delivers water"}
+  - {qty: "1", part: "Water tank", purpose: "Source with head pressure"}
+faq:
+  - q: "Do I need internet?"
+    a: "Yes, to fetch the forecast. Without it the system can fall back to soil moisture only."
+  - q: "Is the weather service free?"
+    a: "OpenWeatherMap has a free tier with limits."
+  - q: "Why is water not flowing?"
+    a: "Many solenoid valves need some pressure. Raise the tank or use a suitable valve."
+  - q: "Can it manage several zones?"
+    a: "Yes, with more sensors, valves and relays."
+viva:
+  - q: "What is drip irrigation?"
+    a: "Slow delivery of water drop by drop near the roots."
+  - q: "Why is it efficient?"
+    a: "Less water is lost to evaporation and runoff."
+  - q: "What is a REST API?"
+    a: "A web interface where the device requests data by HTTP and receives a reply, often in JSON."
+  - q: "How is the forecast used?"
+    a: "The program checks predicted rain within a window and postpones watering if it is significant."
+  - q: "What is volumetric water content?"
+    a: "The volume of water in a given volume of soil."
+  - q: "Why is a relay needed for the valve?"
+    a: "The valve works at 12 V and draws more current than the ESP32 can give."
+  - q: "Why can over-watering harm plants?"
+    a: "Roots lose air and may rot."
+included: [kit, report, support, viva-help]

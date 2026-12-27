@@ -1,0 +1,44 @@
+category: craft
+id: 61
+name: Pipe Cleaner Bunny and Chick
+abstract: >-
+  Soft, fluffy friends are fun for spring and Easter. The bunny gets a wooden bead head with long ears, and the chick is a ball of yellow pipe cleaners with a tiny beak and feet.
+applications:
+  - "Spring or Easter table decoration"
+  - "Craft time for young children"
+  - "Story telling puppets or props"
+  - "Small gifts"
+bom:
+  - {qty: "4", part: "White pipe cleaner", purpose: "Bunny body and ears"}
+  - {qty: "6", part: "Yellow pipe cleaner", purpose: "Chick"}
+  - {qty: "2", part: "Orange pipe cleaner", purpose: "Beak and feet"}
+  - {qty: "1", part: "Wooden bead (2 to 3 cm)", purpose: "Bunny head"}
+  - {qty: "2", part: "Googly eye", purpose: "Chick eyes"}
+  - {qty: "1", part: "Black marker", purpose: "Draws the bunny face"}
+  - {qty: "1", part: "Craft glue", purpose: "Fixing"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+faq:
+  - q: "What age is it for?"
+    a: "Classes 1 to 4, with an adult helping."
+  - q: "How long does it take?"
+    a: "About 30 to 45 minutes."
+  - q: "The chick does not look round. What can I do?"
+    a: "Fluff it and trim it evenly."
+  - q: "Are small parts safe?"
+    a: "Beads and eyes are a choking risk for very small children, so watch them."
+viva:
+  - q: "What animal has long ears?"
+    a: "The bunny or rabbit."
+  - q: "Where does a chick come from?"
+    a: "It hatches from an egg."
+  - q: "What colour is your chick?"
+    a: "Yellow."
+  - q: "How did you make the chick round?"
+    a: "By winding pipe cleaners around two fingers and tying the middle."
+  - q: "What do rabbits like to eat?"
+    a: "Grass, leaves and vegetables."
+  - q: "Why is glue used on the bead?"
+    a: "To keep the head in place."
+included: [support, viva-help]
+safety: >-
+  Small beads and eyes can be swallowed. An adult should supervise, cut and help with glue.

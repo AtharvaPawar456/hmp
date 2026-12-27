@@ -1,0 +1,47 @@
+category: hardware
+id: 58
+name: AI-Based Fall Detection and Alert System for Senior Citizens
+abstract: >-
+  A fall can be serious for a senior citizen who is alone and cannot call for help. This wearable reads motion with an MPU6050, uses a small machine learning model to tell falls from normal movement and sends the location to caregivers by SMS. It is a research prototype for final-year students, not a medical device.
+applications:
+  - "Elderly people living alone"
+  - "Care homes"
+  - "Lone worker safety"
+  - "Wearable healthcare research"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs detection and cloud link"}
+  - {qty: "1", part: "MPU6050 module", purpose: "Measures acceleration and rotation"}
+  - {qty: "1", part: "NEO-6M GPS module", purpose: "Gives location"}
+  - {qty: "1", part: "SIM800L GSM module", purpose: "Sends alert SMS"}
+  - {qty: "1", part: "Buzzer", purpose: "Warns before the alert is sent"}
+  - {qty: "1", part: "Push button", purpose: "Cancels a false alarm"}
+  - {qty: "1", part: "Li-ion battery with charging module", purpose: "Portable power"}
+  - {qty: "1", part: "Voltage regulator for the GSM module", purpose: "Supplies about 4 V with high peak current"}
+  - {qty: "1", part: "Wearable enclosure with strap", purpose: "Holds the device"}
+faq:
+  - q: "Will it catch every fall?"
+    a: "No system does. Slow slips may be missed and sudden sitting may trigger it."
+  - q: "Does it need a SIM card?"
+    a: "Yes, with a 2G network in your area for the SIM800L."
+  - q: "Does GPS work indoors?"
+    a: "Often poorly. The last known outdoor position may be sent."
+  - q: "Do I need to train the model?"
+    a: "Yes, with recorded movement samples for falls and daily activities."
+viva:
+  - q: "How does an accelerometer show a fall?"
+    a: "There is a brief near free-fall, then a large impact peak, then little movement."
+  - q: "Why also use the gyroscope?"
+    a: "It shows the change in body orientation, which helps separate falls from jumps or sitting."
+  - q: "Why use machine learning instead of one threshold?"
+    a: "It learns patterns across many features and can reduce false alarms."
+  - q: "What is TinyML?"
+    a: "Running trained models on microcontrollers with very little memory."
+  - q: "How do you measure model quality?"
+    a: "With sensitivity, specificity and a confusion matrix on data not used in training."
+  - q: "Why is a cancel button provided?"
+    a: "So the wearer can stop an alert after a false detection."
+  - q: "Why does the SIM800L need a strong supply?"
+    a: "It draws current bursts of up to about 2 A while transmitting."
+included: [kit, report, support, viva-help]
+safety: >-
+  Fall testing must be acted out only on a thick mat by a healthy adult volunteer, never by an elderly person. Handle the lithium battery with care.

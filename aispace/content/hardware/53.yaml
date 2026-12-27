@@ -1,0 +1,46 @@
+category: hardware
+id: 53
+name: Mini Wireless Power Transfer Module
+abstract: >-
+  Chargers need wires and connectors that wear out. This module sends power across a small air gap using two copper coils and a MOSFET oscillator, lighting LEDs on the receiver without any connection. It shows Faraday's law of induction in a way students can see and measure.
+applications:
+  - "Wireless charging demonstrations"
+  - "Physics and electronics laboratories"
+  - "Sealed or waterproof low-power devices"
+  - "Study of coupling and efficiency"
+bom:
+  - {qty: "1", part: "Enamelled copper wire reel", purpose: "Winds the two coils"}
+  - {qty: "1", part: "Power MOSFET (IRF540 or similar)", purpose: "Switches the transmitter coil"}
+  - {qty: "2", part: "Resistor", purpose: "Biases the MOSFET gate"}
+  - {qty: "2", part: "Capacitor", purpose: "Tunes the coils for resonance"}
+  - {qty: "3", part: "LED", purpose: "Shows received power"}
+  - {qty: "1", part: "5 V to 12 V DC supply", purpose: "Powers the transmitter"}
+  - {qty: "1", part: "Cardboard base and connecting wires", purpose: "Mounting"}
+  - {qty: "1", part: "Heat sink", purpose: "Cools the MOSFET"}
+faq:
+  - q: "Can it charge my phone?"
+    a: "No. It is a demonstration that lights LEDs. Phone charging needs a regulated standard circuit."
+  - q: "How far does it work?"
+    a: "A few centimetres, and power falls quickly with distance."
+  - q: "Is any coding needed?"
+    a: "No. It is a pure hardware circuit."
+  - q: "Why does the MOSFET get warm?"
+    a: "Some energy is lost while switching. Use a heat sink and do not run it for very long."
+viva:
+  - q: "State Faraday's law."
+    a: "A changing magnetic flux through a coil induces an EMF proportional to the rate of change of flux."
+  - q: "Why is AC or switched current needed?"
+    a: "A steady current gives a steady field, which induces nothing."
+  - q: "What is mutual inductance?"
+    a: "The ability of current change in one coil to induce voltage in another."
+  - q: "How does resonance help?"
+    a: "Tuning both coils to the same frequency improves power transfer."
+  - q: "Why does distance reduce power?"
+    a: "Less of the magnetic flux passes through the receiver coil."
+  - q: "What affects coil coupling?"
+    a: "Distance, alignment, coil size and number of turns."
+  - q: "Where is this used in daily life?"
+    a: "Electric toothbrushes, phone charging pads and induction cooktops."
+included: [kit, report, support, viva-help]
+safety: >-
+  Use only low-voltage DC. The coil and MOSFET can get hot, and soldering needs care.

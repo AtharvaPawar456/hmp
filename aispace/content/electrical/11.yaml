@@ -1,0 +1,47 @@
+category: electrical
+id: 11
+name: Three-Phase Sine Inverter with Arduino
+abstract: >-
+  Motors running at fixed speed waste energy. This inverter makes three sine-referenced PWM signals 120 degrees apart, drives a three-phase bridge and controls a small induction motor's speed with a constant V/f ratio. It shows how a variable frequency drive works.
+applications:
+  - "Variable speed motor drives"
+  - "Teaching three-phase systems"
+  - "Pump and fan speed control study"
+  - "Power electronics research"
+bom:
+  - {qty: "1", part: "Arduino board", purpose: "Generates three-phase PWM"}
+  - {qty: "1", part: "Three-phase inverter module or MOSFET bridge", purpose: "Power switching"}
+  - {qty: "3", part: "Gate driver", purpose: "Drives the bridge legs"}
+  - {qty: "1", part: "DC power supply", purpose: "DC bus"}
+  - {qty: "1", part: "Small three-phase induction motor", purpose: "Load"}
+  - {qty: "1", part: "Current sensor", purpose: "Overload protection"}
+  - {qty: "1", part: "Potentiometer", purpose: "Sets frequency"}
+  - {qty: "1", part: "Heat sink", purpose: "Cooling"}
+  - {qty: "1", part: "Fuse", purpose: "Protection"}
+faq:
+  - q: "Do I need an oscilloscope?"
+    a: "Yes, it is needed to verify the phase shift and dead time safely."
+  - q: "Can it run my pump motor?"
+    a: "Only motors matching the voltage and current of your bridge."
+  - q: "What DC voltage is used?"
+    a: "It depends on the motor. Start low during testing."
+  - q: "Is prior knowledge needed?"
+    a: "You should know PWM, timers and induction motor basics."
+viva:
+  - q: "Why is V/f kept constant?"
+    a: "To keep motor flux nearly constant as speed changes."
+  - q: "What is synchronous speed?"
+    a: "120 times frequency divided by the number of poles."
+  - q: "What is slip?"
+    a: "The difference between synchronous and rotor speed, as a fraction of synchronous speed."
+  - q: "Why use hardware timers?"
+    a: "They give precise, jitter-free PWM."
+  - q: "What is dead time?"
+    a: "A short gap with both switches of a leg off."
+  - q: "Why is voltage boost added at low speed?"
+    a: "To overcome the stator resistance drop and keep torque."
+  - q: "How is direction reversed?"
+    a: "By swapping the phase sequence."
+included: [kit, report, support, viva-help]
+safety: >-
+  The DC bus and motor terminals can carry dangerous voltage and the shaft rotates. Guard the motor, fuse the supply and work under supervision.

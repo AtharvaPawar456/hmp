@@ -1,0 +1,48 @@
+category: electrical
+id: 45
+name: Synchronous Buck MPPT Controller (Video Series Build)
+abstract: >-
+  A charger is easier to understand when built one block at a time. Following a structured video series, students build the synchronous buck power stage, gate drive, sensing, MPPT and protection, test each and then combine them into a working controller.
+applications:
+  - "Off-grid solar systems"
+  - "Learning power electronics"
+  - "Solar battery charging"
+  - "Step by step lab builds"
+bom:
+  - {qty: "1", part: "Microcontroller board", purpose: "Control"}
+  - {qty: "2", part: "MOSFET", purpose: "Synchronous switches"}
+  - {qty: "1", part: "Gate driver IC", purpose: "Drives MOSFETs"}
+  - {qty: "1", part: "Inductor", purpose: "Power stage"}
+  - {qty: "4", part: "Capacitor", purpose: "Filtering"}
+  - {qty: "2", part: "Current and voltage sensor", purpose: "Feedback"}
+  - {qty: "1", part: "Solar panel", purpose: "Source"}
+  - {qty: "1", part: "Battery", purpose: "Load"}
+  - {qty: "1", part: "Heat sink", purpose: "Cooling"}
+  - {qty: "1", part: "Fuse set", purpose: "Protection"}
+faq:
+  - q: "Are the videos included?"
+    a: "The build follows a video series. Ask us which videos and material come with it."
+  - q: "Can a beginner do it?"
+    a: "With some Arduino and circuit basics, yes, because it goes block by block."
+  - q: "What if one block fails?"
+    a: "Testing each block separately makes faults easy to find."
+  - q: "Is it good for a final-year project?"
+    a: "Yes, if you add your own measurements and analysis."
+viva:
+  - q: "Why is synchronous rectification efficient?"
+    a: "A MOSFET drops less voltage than a diode."
+  - q: "What is shoot through?"
+    a: "Both MOSFETs conducting at once and shorting the supply."
+  - q: "What does a bootstrap capacitor do?"
+    a: "It supplies the voltage to drive the high side gate."
+  - q: "What is reverse current protection?"
+    a: "Stopping the battery from discharging into the panel at night."
+  - q: "Why test in stages?"
+    a: "To verify each part before faults can damage others."
+  - q: "Which MPPT method is used?"
+    a: "Commonly Perturb and Observe."
+  - q: "How is over temperature handled?"
+    a: "A sensor reading above a limit reduces or stops the output."
+included: [kit, report, support, viva-help]
+safety: >-
+  Power circuits can get hot and batteries can deliver high current. Use fuses and work carefully.

@@ -1,0 +1,42 @@
+category: electrical
+id: 29
+name: Grid Stability Study with High Solar PV Share
+abstract: >-
+  Large amounts of rooftop solar can push feeder voltage up and reverse power flow. This simulation study models the IEEE 33-bus feeder, adds PV at different buses and levels, runs daily load flow and tests placement and inverter reactive power control to find safe limits.
+applications:
+  - "Utility planning studies"
+  - "Rooftop solar integration analysis"
+  - "Hosting capacity estimation"
+  - "Power systems research papers"
+bom:
+  - {qty: "1", part: "Computer", purpose: "Runs the simulations"}
+  - {qty: "1", part: "MATLAB with Simulink or Python", purpose: "Modelling platform"}
+  - {qty: "1", part: "pandapower library (for the Python route)", purpose: "Load flow solver"}
+  - {qty: "1", part: "IEEE 33-bus test system data", purpose: "Feeder model"}
+  - {qty: "1", part: "Daily load and irradiance profiles", purpose: "Time series inputs"}
+  - {qty: "1", part: "Plotting tool such as Matplotlib", purpose: "Result graphs"}
+faq:
+  - q: "Is there any hardware?"
+    a: "No. It is a simulation project."
+  - q: "Do I need MATLAB?"
+    a: "No. Python with pandapower is a free option."
+  - q: "How long to run a study?"
+    a: "A 33-bus case runs quickly on an ordinary laptop."
+  - q: "Is it suitable for a research paper?"
+    a: "It can be a base, but publication depends on your own analysis and novelty."
+viva:
+  - q: "What is load flow analysis?"
+    a: "Calculation of bus voltages, line flows and losses for given loads and generation."
+  - q: "Why does PV raise voltage?"
+    a: "Exported power reverses the flow and the drop along the line becomes a rise."
+  - q: "What is hosting capacity?"
+    a: "The most PV a feeder can accept without breaking limits."
+  - q: "Which method suits radial feeders?"
+    a: "Backward and forward sweep, or Newton-Raphson."
+  - q: "What is volt-var control?"
+    a: "The inverter absorbs or supplies reactive power according to voltage."
+  - q: "Why is R to X ratio important in distribution?"
+    a: "High resistance means active power also strongly affects voltage."
+  - q: "How can losses change with PV?"
+    a: "Local generation lowers losses at first, but high export can raise them again."
+included: [report, support, viva-help]

@@ -1,0 +1,71 @@
+category: software
+id: 89
+name: Loan Approval Predictor with Bias Check
+highlight: "Score loan applications and test whether the model treats groups fairly."
+tags: [predictive analytics, loan approval, fairness, bias check, classification, explainable ai]
+difficulty: advanced
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year, pg]
+abstract: >-
+  Models that score people can treat some groups unfairly without anyone noticing. This project trains a loan approval model on a public dataset, explains its decisions and measures fairness across groups before and after adjustments. It is a learning project and not a lending tool.
+applications:
+  - "Learning responsible AI"
+  - "Fairness research"
+  - "Banking analytics study"
+  - "Model explanation practice"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas and scikit-learn", purpose: "Data and models"}
+  - {qty: "1", part: "Fairlearn or AIF360", purpose: "Fairness metrics and mitigation"}
+  - {qty: "1", part: "SHAP", purpose: "Explanations"}
+  - {qty: "1", part: "Streamlit", purpose: "Demo interface"}
+  - {qty: "1", part: "German Credit dataset from UCI or a Kaggle loan dataset", purpose: "Public data"}
+faq:
+  - q: "Can this be used to give real loans?"
+    a: "No. It is a learning project only."
+  - q: "Does removing gender make it fair?"
+    a: "Not necessarily, since other fields can act as stand-ins."
+  - q: "Which fairness measure is right?"
+    a: "It depends on the context, and some cannot all be met together."
+  - q: "Will accuracy drop after correcting bias?"
+    a: "It can, and the project shows the trade-off."
+viva:
+  - q: "What is demographic parity?"
+    a: "Groups receiving approvals at similar rates."
+  - q: "What is equalized odds?"
+    a: "Similar true positive and false positive rates across groups."
+  - q: "What is a proxy variable?"
+    a: "A field that indirectly reveals a protected trait."
+  - q: "What is SHAP used for?"
+    a: "Showing how features affected each score."
+  - q: "What are mitigation methods?"
+    a: "Reweighting data, constraints during training or adjusting thresholds."
+  - q: "Why is historical data biased?"
+    a: "It reflects past decisions."
+  - q: "Why keep human review in real systems?"
+    a: "Decisions affect lives and need accountability."
+included: [support, viva-help]
+description:
+  overview: "A loan scoring study that measures and reduces unfair treatment."
+  features:
+    - "Model training and comparison"
+    - "Fairness metrics by group"
+    - "Before and after mitigation view"
+    - "Per applicant explanation"
+    - "Clear learning only notice"
+  tech: "Python, pandas, scikit-learn, Fairlearn or AIF360, SHAP and Streamlit."
+  steps:
+    - "Get the public dataset and explore it"
+    - "Train baseline models"
+    - "Measure fairness across groups"
+    - "Apply mitigation"
+    - "Explain decisions"
+    - "Present accuracy and fairness trade-offs"
+  learn:
+    - "Classification"
+    - "Fairness metrics"
+    - "Explainable AI"
+    - "Responsible reporting"
+note: >-
+  This is a learning project on a public dataset. It is not a lending tool and must not be used to decide real loans.

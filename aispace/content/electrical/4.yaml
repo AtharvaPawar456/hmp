@@ -1,0 +1,49 @@
+category: electrical
+id: 4
+name: DIY 1 kW ESP32 MPPT Solar Charge Controller
+abstract: >-
+  Larger off-grid systems need a charger that handles real power. This advanced design uses an ESP32 to run MPPT on a synchronous buck stage for up to 1 kW of solar input, with Wi-Fi setup, telemetry, data logging and protection. It demands careful thermal and safety design.
+applications:
+  - "Off-grid cabins and farm houses"
+  - "Campervan and boat power"
+  - "Solar research benches"
+  - "High current converter study"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Control and Wi-Fi telemetry"}
+  - {qty: "4", part: "High-current power MOSFET", purpose: "Converter switches"}
+  - {qty: "2", part: "Gate driver IC", purpose: "Drives the MOSFETs"}
+  - {qty: "1", part: "High-current inductor", purpose: "Main energy storage"}
+  - {qty: "8", part: "Low-ESR capacitor", purpose: "Filtering"}
+  - {qty: "2", part: "Hall effect current sensor", purpose: "Current measurement"}
+  - {qty: "1", part: "Heat sink with fan", purpose: "Thermal management"}
+  - {qty: "2", part: "Temperature sensor", purpose: "Over-temperature shutdown"}
+  - {qty: "2", part: "DC fuse and breaker", purpose: "Protection"}
+  - {qty: "1", part: "Heavy-gauge wire and terminals", purpose: "Carries high current"}
+  - {qty: "1", part: "PCB and enclosure", purpose: "Construction"}
+faq:
+  - q: "Is this a beginner project?"
+    a: "No. You need power electronics experience and lab facilities."
+  - q: "Do the parts include 1 kW of panels and batteries?"
+    a: "These are large items. Confirm exactly what is supplied before ordering."
+  - q: "Which battery voltage does it use?"
+    a: "The charging profile is set for the chosen battery bank. It must be configured and checked before connection."
+  - q: "Can it be used permanently at home?"
+    a: "A permanent installation needs tested hardware and a qualified installer."
+viva:
+  - q: "Why are losses important at 1 kW?"
+    a: "Even a few percent loss means tens of watts of heat to remove."
+  - q: "What are conduction and switching losses?"
+    a: "Loss from current through on-resistance, and loss during each on and off transition."
+  - q: "How does switching frequency affect the design?"
+    a: "Higher frequency shrinks the inductor but raises switching loss."
+  - q: "Why must PCB layout be careful?"
+    a: "Stray inductance causes voltage spikes and noise."
+  - q: "How is the converter tested safely?"
+    a: "With fuses and gradual load increase while watching waveforms and temperature."
+  - q: "Why use a gate driver?"
+    a: "To charge and discharge the gate quickly and drive the high side."
+  - q: "What protections are essential?"
+    a: "Over-voltage, over-current, reverse polarity and over-temperature."
+included: [kit, report, support, viva-help]
+safety: >-
+  This handles very high currents that can cause fire and severe burns. Build and test only with an experienced supervisor, correct fuses and insulated tools.

@@ -1,0 +1,44 @@
+category: electrical
+id: 12
+name: SimpleFOC BLDC Servo Drive
+abstract: >-
+  Smooth and precise motor motion is essential in robots and electric vehicles. This project runs field-oriented control on a BLDC motor with the SimpleFOC library and a magnetic encoder, giving torque, velocity and position modes that students tune and compare.
+applications:
+  - "Robotic joints and arms"
+  - "Camera gimbals"
+  - "Haptic knobs"
+  - "Electric vehicle control study"
+bom:
+  - {qty: "1", part: "Arduino or STM32 board", purpose: "Runs the FOC loop"}
+  - {qty: "1", part: "SimpleFOC shield or mini driver", purpose: "Three-phase motor driver"}
+  - {qty: "1", part: "BLDC gimbal motor", purpose: "Actuator"}
+  - {qty: "1", part: "AS5600 or AS5048 magnetic encoder", purpose: "Rotor position"}
+  - {qty: "1", part: "Diametric magnet", purpose: "Read by the encoder"}
+  - {qty: "1", part: "12 V to 24 V supply", purpose: "Power"}
+  - {qty: "1", part: "Current sensing module (optional)", purpose: "Torque control"}
+  - {qty: "1", part: "Motor and encoder mount", purpose: "Alignment"}
+faq:
+  - q: "Can I use a drone motor?"
+    a: "Low resistance motors draw high current, so choose one that suits your driver."
+  - q: "Is current sensing needed?"
+    a: "Not for voltage mode, but it improves torque control."
+  - q: "Which tools are needed?"
+    a: "Arduino IDE or PlatformIO and the serial commander."
+  - q: "Is it hard to tune?"
+    a: "PID tuning takes patience and the library examples help."
+viva:
+  - q: "What is field-oriented control?"
+    a: "Controlling stator current so its field stays at right angles to the rotor field for maximum torque."
+  - q: "What does the Clarke transform do?"
+    a: "It converts three-phase quantities into two orthogonal components."
+  - q: "What does the Park transform do?"
+    a: "It rotates them into the rotor frame as d and q components."
+  - q: "Which component produces torque?"
+    a: "The q axis current."
+  - q: "Why is rotor position needed?"
+    a: "To apply the voltage vector at the correct angle."
+  - q: "How is FOC better than six-step commutation?"
+    a: "It gives smoother torque, less noise and better low speed control."
+  - q: "What do the three PID gains do?"
+    a: "P reacts to present error, I removes steady error and D damps changes."
+included: [kit, report, support, viva-help]

@@ -1,0 +1,46 @@
+category: hardware
+id: 12
+name: IoT Interactive Aquarium
+abstract: >-
+  Looking after fish means remembering lights, food and the age and needs of each fish. This smart aquarium switches the lights, feeds the fish automatically or on command, and shows fish details on a phone after scanning a QR code. A web portfolio tracks each fish and suggests care. It suits students who want an IoT project with a friendly real-life use.
+applications:
+  - "Home aquariums needing timed feeding"
+  - "Offices and reception fish tanks"
+  - "Public aquariums giving fish information by QR code"
+  - "Pet shops tracking stock and care needs"
+bom:
+  - {qty: "1", part: "ESP32-CAM module", purpose: "Wi-Fi control and live view of the tank"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Drives the feeder, lights and indicators"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Turns the food dispenser"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the aquarium light"}
+  - {qty: "1", part: "LED light strip", purpose: "Lights the tank"}
+  - {qty: "1", part: "DS18B20 waterproof temperature sensor", purpose: "Monitors water temperature"}
+  - {qty: "1", part: "Buzzer and red and blue LEDs", purpose: "Signals feeding time and alerts"}
+  - {qty: "1", part: "5 V 2 A power adapter", purpose: "Powers the electronics"}
+  - {qty: "1", part: "Small tank and food container", purpose: "Holds fish and feed"}
+  - {qty: "4", part: "Printed QR code label", purpose: "Links to each fish profile"}
+faq:
+  - q: "Will the electronics go inside the water?"
+    a: "No. Only the waterproof temperature probe touches water. Boards and wiring stay outside and above the water level."
+  - q: "Can it feed the fish when I am away?"
+    a: "Yes, it can feed on a schedule while power is on. The food container still needs refilling."
+  - q: "How does the QR code work?"
+    a: "Each code opens a web page with that fish's details from the database."
+  - q: "Can I use it on a big tank?"
+    a: "Yes, but you may need a larger feeder, more light and a suitable power supply."
+viva:
+  - q: "Why is a servo used in the feeder?"
+    a: "It can rotate to a set angle and back, releasing a measured amount of food each time."
+  - q: "How is scheduled feeding done?"
+    a: "The ESP32 keeps time from an internet time server and triggers the servo at the stored times."
+  - q: "Why use a relay for the light?"
+    a: "The controller pins cannot drive a high-current load directly, and the relay switches it while keeping circuits separate."
+  - q: "Why is DS18B20 suitable for water?"
+    a: "It is available as a sealed probe, gives a digital reading and is accurate to about half a degree."
+  - q: "What happens if the Wi-Fi fails?"
+    a: "Remote control stops, so basic timed feeding and light control should be kept in the board code."
+  - q: "How do you stop overfeeding?"
+    a: "Limit the number of feeds per day in software and use a dispenser with a small fixed portion."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep all mains wiring, adapters and boards well away from water and splashes, and use a socket with earth leakage protection.

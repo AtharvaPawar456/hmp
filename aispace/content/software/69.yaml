@@ -1,0 +1,70 @@
+category: software
+id: 69
+name: Customer Support Ticket Router
+highlight: "Tag incoming complaints by topic and urgency and send them to the right team."
+tags: [nlp, ticket routing, text classification, customer support, priority, automation]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Support teams lose time sorting messages by hand. This system reads each complaint, predicts its topic and urgency, sends it to the matching team queue and lets staff correct wrong tags so the model can improve. It suits students interested in practical text classification.
+applications:
+  - "Customer support desks"
+  - "College grievance cells"
+  - "Municipal complaint portals"
+  - "IT helpdesks"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "scikit-learn", purpose: "Baseline classifier"}
+  - {qty: "1", part: "Hugging Face Transformers", purpose: "Improved classifier"}
+  - {qty: "1", part: "FastAPI", purpose: "Ticket API"}
+  - {qty: "1", part: "PostgreSQL or SQLite", purpose: "Ticket queue"}
+  - {qty: "1", part: "React or Streamlit", purpose: "Staff dashboard"}
+  - {qty: "1", part: "Public consumer complaints dataset", purpose: "Training data"}
+faq:
+  - q: "Can it reply to customers?"
+    a: "It routes tickets. Reply drafting is an extension."
+  - q: "What if the model is unsure?"
+    a: "Low confidence tickets go to a manual queue."
+  - q: "Can my teams and topics be used?"
+    a: "Yes, with labelled examples for them."
+  - q: "How much data is needed?"
+    a: "A few hundred examples per topic for a fair start."
+viva:
+  - q: "What is multi class classification?"
+    a: "Assigning one of several labels to an input."
+  - q: "How is urgency predicted?"
+    a: "As a separate classifier or rule using words and context."
+  - q: "What is a confusion matrix?"
+    a: "A table of actual against predicted labels."
+  - q: "Why use a confidence threshold?"
+    a: "To send uncertain cases to people."
+  - q: "How is feedback used?"
+    a: "Corrected tags become new training data."
+  - q: "What is macro F1?"
+    a: "The average F1 across classes, treating each equally."
+  - q: "What privacy step is needed?"
+    a: "Remove or mask personal details before training."
+included: [support, viva-help]
+description:
+  overview: "A ticket sorter with topic and urgency prediction and team queues."
+  features:
+    - "Topic and urgency tags"
+    - "Team queues"
+    - "Manual queue for low confidence"
+    - "Staff correction and retraining data"
+    - "Performance charts"
+  tech: "Python, scikit-learn, Hugging Face Transformers, FastAPI, a database and a React or Streamlit dashboard."
+  steps:
+    - "Choose topics and urgency levels"
+    - "Clean and label the data"
+    - "Train and compare classifiers"
+    - "Build the ticket API and queues"
+    - "Add correction and retraining"
+    - "Test with unseen complaints"
+  learn:
+    - "Text classification"
+    - "API design"
+    - "Human in the loop systems"
+    - "Metrics for imbalanced data"

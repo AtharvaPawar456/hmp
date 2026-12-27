@@ -1,0 +1,47 @@
+category: hardware
+id: 80
+name: Automated Poultry Farm Climate and Feed Monitoring System
+abstract: >-
+  Heat, humidity and ammonia inside a poultry shed harm birds, and feeding by hand takes time. This system measures shed conditions with an ESP32, runs exhaust fans when limits are crossed, dispenses feed and water on a schedule and shows the data on a cloud dashboard.
+applications:
+  - "Broiler and layer sheds"
+  - "Small poultry farms"
+  - "Veterinary and agriculture college projects"
+  - "Livestock environment monitoring"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls and uploads"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Temperature and humidity"}
+  - {qty: "1", part: "MQ135 sensor", purpose: "Indicates ammonia and poor air"}
+  - {qty: "2", part: "Servo motor (MG995 or SG90)", purpose: "Feed and water dispensing"}
+  - {qty: "1", part: "2-channel relay module", purpose: "Switches fans"}
+  - {qty: "2", part: "DC exhaust fan", purpose: "Ventilation"}
+  - {qty: "1", part: "I2C LCD display", purpose: "Shows values"}
+  - {qty: "1", part: "5 V and 12 V power supply", purpose: "Powers loads and board"}
+  - {qty: "1", part: "Model shed with feeder and water container", purpose: "Demonstration setup"}
+faq:
+  - q: "Can it run a commercial farm?"
+    a: "This is a small model. A farm needs larger rated equipment and professional installation."
+  - q: "Is the ammonia reading exact?"
+    a: "No. The MQ135 gives an indication after calibration."
+  - q: "Can the feeding time be changed?"
+    a: "Yes, from the program or dashboard."
+  - q: "What if power fails?"
+    a: "The system stops, so a real farm needs backup ventilation."
+viva:
+  - q: "Why is ammonia harmful to poultry?"
+    a: "It irritates eyes and lungs and slows growth."
+  - q: "Where does ammonia come from in a shed?"
+    a: "From the breakdown of droppings and wet litter."
+  - q: "Why is DHT22 preferred?"
+    a: "It is more accurate with a wider range than DHT11."
+  - q: "How does ventilation help?"
+    a: "It removes heat, moisture and gases and brings fresh air."
+  - q: "Why add hysteresis to fan control?"
+    a: "To stop rapid on and off switching."
+  - q: "How is scheduled feeding done?"
+    a: "The ESP32 keeps time and moves the servo at the set times."
+  - q: "What alert would you add first?"
+    a: "High temperature, since heat stress can kill birds quickly."
+included: [kit, report, support, viva-help]
+safety: >-
+  Use low-voltage fans for the model. Any mains fan must be wired by a qualified electrician.

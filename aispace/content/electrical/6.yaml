@@ -1,0 +1,48 @@
+category: electrical
+id: 6
+name: Solar UPS with Automatic Changeover
+abstract: >-
+  Power cuts interrupt homes and shops even when sunlight is available. This small UPS uses solar first, takes the grid when solar is low and switches to a battery inverter during outages, with low-battery protection and a status display.
+applications:
+  - "Home backup power"
+  - "Small shops"
+  - "Remote telecom or sensor sites"
+  - "Study of power source management"
+bom:
+  - {qty: "1", part: "Arduino board", purpose: "Chooses the source"}
+  - {qty: "1", part: "Solar panel", purpose: "Solar input"}
+  - {qty: "1", part: "Solar charge controller", purpose: "Protects battery charging"}
+  - {qty: "1", part: "12 V battery", purpose: "Energy storage"}
+  - {qty: "1", part: "12 V to 230 V inverter", purpose: "Supplies AC loads"}
+  - {qty: "2", part: "Relay or contactor", purpose: "Changeover switching"}
+  - {qty: "2", part: "Voltage sensor", purpose: "Monitors sources"}
+  - {qty: "1", part: "16x2 LCD", purpose: "Shows active source and battery"}
+  - {qty: "2", part: "Fuse", purpose: "Protection"}
+  - {qty: "1", part: "Enclosure and wiring", purpose: "Safe assembly"}
+faq:
+  - q: "What can it power?"
+    a: "Small loads within the inverter rating, such as a few lamps."
+  - q: "Will my computer restart at changeover?"
+    a: "A relay transfer takes some milliseconds. Sensitive devices may restart."
+  - q: "How long is the backup?"
+    a: "It depends on battery capacity and load."
+  - q: "Can I connect it to house wiring?"
+    a: "Only through a properly installed changeover by a licensed electrician."
+viva:
+  - q: "Why must the sources be interlocked?"
+    a: "Connecting inverter output and grid together can destroy equipment and endanger line workers."
+  - q: "How is backup time estimated?"
+    a: "Battery energy times efficiency, divided by load power."
+  - q: "What is depth of discharge?"
+    a: "The fraction of battery capacity used."
+  - q: "Why set a low-voltage cutoff?"
+    a: "Deep discharge shortens battery life."
+  - q: "What is the difference between online and offline UPS?"
+    a: "An online UPS always feeds the load from the inverter, an offline one transfers on failure."
+  - q: "Why does the order of priority matter?"
+    a: "It saves grid cost and keeps the battery charged for outages."
+  - q: "Which inverter output suits motors?"
+    a: "A pure sine wave."
+included: [kit, report, support, viva-help]
+safety: >-
+  The system has 230 V AC and a high-current battery. Keep it enclosed and fused, and have mains connections made only by a qualified person.

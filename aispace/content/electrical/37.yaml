@@ -1,0 +1,45 @@
+category: electrical
+id: 37
+name: Solar Data Logger with Arduino
+abstract: >-
+  Knowing how a panel performs through the day needs records, not single readings. This logger measures voltage, current, power and panel temperature with time stamps and saves them to an SD card or cloud, so students can study the effects of heat, shade and dust.
+applications:
+  - "Solar performance studies"
+  - "Shading and dust effect experiments"
+  - "Rooftop system monitoring practice"
+  - "Renewable energy lab work"
+bom:
+  - {qty: "1", part: "Arduino Nano or Uno", purpose: "Data logging controller"}
+  - {qty: "1", part: "INA219 sensor", purpose: "Voltage and current"}
+  - {qty: "1", part: "DS18B20 sensor", purpose: "Panel temperature"}
+  - {qty: "1", part: "DS3231 RTC module", purpose: "Time stamps"}
+  - {qty: "1", part: "SD card module with card", purpose: "Stores data"}
+  - {qty: "1", part: "Small solar panel", purpose: "Device under test"}
+  - {qty: "1", part: "Load resistor", purpose: "Draws current from the panel"}
+  - {qty: "1", part: "USB power bank", purpose: "Powers the logger"}
+  - {qty: "1", part: "Jumper wires and breadboard", purpose: "Assembly"}
+faq:
+  - q: "Can it log for several days?"
+    a: "Yes, with a steady supply. An SD card holds years of small records."
+  - q: "Which panel size fits?"
+    a: "The INA219 suits small panels within about 26 V and its current limit."
+  - q: "How do I plot the data?"
+    a: "Open the file in Excel or use Python."
+  - q: "Is it a beginner project?"
+    a: "Yes, with basic Arduino knowledge."
+viva:
+  - q: "How does the INA219 measure current?"
+    a: "From the voltage drop across a small shunt resistor, read over I2C."
+  - q: "Why does a panel lose power when hot?"
+    a: "Its voltage falls as cell temperature rises."
+  - q: "Why use a real time clock?"
+    a: "To keep correct time even after power loss."
+  - q: "Why does partial shade reduce output greatly?"
+    a: "Cells are in series, so the shaded ones limit the current."
+  - q: "What is performance ratio?"
+    a: "Actual energy compared with that expected from the sunlight received."
+  - q: "Why does the load matter?"
+    a: "Power depends on the operating point on the panel's curve."
+  - q: "Why sleep between samples?"
+    a: "To reduce power use."
+included: [kit, report, support, viva-help]

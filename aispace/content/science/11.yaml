@@ -1,0 +1,45 @@
+category: science
+id: 11
+name: Hydraulic Arm Using Syringes
+abstract: >-
+  Heavy machines like a JCB move their arms with liquids. In this project you build a cardboard arm that is moved by pairs of syringes joined with water filled tubes. Push one syringe and the other one moves, showing how pressure travels through a liquid.
+applications:
+  - "Science exhibitions"
+  - "Lessons on pressure and Pascal's law"
+  - "Model of construction machines"
+  - "Team engineering challenges"
+bom:
+  - {qty: "6", part: "10 ml plastic syringe without needle", purpose: "Three pairs for movement"}
+  - {qty: "1", part: "Clear plastic tubing (3 m)", purpose: "Joins the syringes"}
+  - {qty: "4", part: "Thick cardboard sheet", purpose: "Arm and base"}
+  - {qty: "10", part: "Split pin or small nut and bolt", purpose: "Joints"}
+  - {qty: "1", part: "Glue gun or strong glue", purpose: "Fixes parts"}
+  - {qty: "10", part: "Cable tie", purpose: "Holds syringes"}
+  - {qty: "1", part: "Coloured water", purpose: "Working liquid"}
+faq:
+  - q: "Can it lift heavy things?"
+    a: "Only light objects such as a matchbox, because it is cardboard."
+  - q: "Why is the movement jerky?"
+    a: "There may be air bubbles in the tube. Fill it again under water."
+  - q: "Is a needle used?"
+    a: "No. Never use needles."
+  - q: "How long does it take?"
+    a: "About four to six hours."
+viva:
+  - q: "State Pascal's law in simple words."
+    a: "Pressure put on an enclosed liquid is passed equally in all directions."
+  - q: "Why use water and not air?"
+    a: "Water hardly compresses, so movement is more direct."
+  - q: "What happens if there is air in the tube?"
+    a: "The air squeezes first, so the movement is soft and delayed."
+  - q: "How can we get more force?"
+    a: "Push with a smaller syringe to move a bigger one, which gives more force but less distance."
+  - q: "Where is hydraulics used?"
+    a: "In JCBs, car brakes and jacks."
+  - q: "How many movements does this arm have?"
+    a: "Three, which are rotating the base, lifting and gripping."
+  - q: "Why colour the water?"
+    a: "So we can see it move and spot bubbles or leaks."
+included: [support, viva-help]
+safety: >-
+  An adult should use the hot glue gun and cut the cardboard. Use only new syringes without needles, never used medical ones.

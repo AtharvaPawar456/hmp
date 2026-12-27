@@ -1,0 +1,41 @@
+category: craft
+id: 60
+name: Pipe Cleaner Flower Keychains
+abstract: >-
+  A tiny flower on your school bag is a cheerful handmade accessory. You make a sunflower, a striped lily and a pointed orchid and hang them on key rings with a small loop.
+applications:
+  - "Bag and key decoration"
+  - "School craft fairs"
+  - "Return gifts"
+  - "Friendship gifts"
+bom:
+  - {qty: "10", part: "Pipe cleaner in yellow, brown, pink, white and red", purpose: "Flowers"}
+  - {qty: "3", part: "Key ring with short chain", purpose: "Holds each flower"}
+  - {qty: "1", part: "Craft glue", purpose: "Holds joints"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+  - {qty: "1", part: "Ruler", purpose: "Keeps flowers small"}
+faq:
+  - q: "How big should the flower be?"
+    a: "About 5 to 7 cm, so it is light to hang."
+  - q: "Will it survive on a school bag?"
+    a: "It can get squashed or loosen with rough use, and can be reshaped."
+  - q: "How many keychains can I make?"
+    a: "The list is for three."
+  - q: "How long does it take?"
+    a: "About one hour for three."
+viva:
+  - q: "Why keep the flower small?"
+    a: "So it is light and does not bend easily."
+  - q: "How did you get striped petals?"
+    a: "By wrapping two thin colours together."
+  - q: "What joins the flower to the key ring?"
+    a: "A small pipe cleaner loop on the back."
+  - q: "Why add a dab of glue?"
+    a: "To stop the ends from coming loose."
+  - q: "Which flower turns to face the sun when young?"
+    a: "The sunflower."
+  - q: "Why squeeze the loop closed on the chain?"
+    a: "So the flower does not fall off."
+included: [support, viva-help]
+safety: >-
+  Wire ends can scratch, so fold them in and have an adult help with cutting.

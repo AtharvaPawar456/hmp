@@ -1,0 +1,47 @@
+category: electrical
+id: 35
+name: Teaching Microgrid Hardware Kit
+abstract: >-
+  Students learn microgrids better by building them than by reading about them. This modular kit provides PV emulator, battery, converters and loads that plug into a common bus at safe voltages, with a controller that runs student code for experiments like droop control and islanding.
+applications:
+  - "University teaching laboratories"
+  - "Training institutes"
+  - "Workshops on renewable energy"
+  - "Control algorithm experiments"
+bom:
+  - {qty: "2", part: "Microcontroller board", purpose: "Runs student programs"}
+  - {qty: "4", part: "DC-DC converter module", purpose: "Source and storage interfaces"}
+  - {qty: "1", part: "Battery with protection", purpose: "Storage"}
+  - {qty: "1", part: "PV emulator or small solar panel", purpose: "Source"}
+  - {qty: "4", part: "Load module", purpose: "Demand"}
+  - {qty: "4", part: "Voltage and current sensor", purpose: "Measurement"}
+  - {qty: "1", part: "Common bus board with connectors", purpose: "Plug-in network"}
+  - {qty: "4", part: "Module enclosure", purpose: "Protection"}
+  - {qty: "4", part: "Fuse", purpose: "Protection"}
+faq:
+  - q: "Is it safe for students?"
+    a: "It is designed around low voltage with fuses, used under normal lab supervision."
+  - q: "Can it be reconfigured?"
+    a: "Yes, modules can be connected in different ways."
+  - q: "Is there a lab manual?"
+    a: "A guided experiment manual is part of the design. Confirm what is supplied."
+  - q: "Is programming needed?"
+    a: "Yes, simple embedded programming."
+viva:
+  - q: "What is a DC microgrid?"
+    a: "Sources, storage and loads sharing a DC bus."
+  - q: "What is droop control?"
+    a: "Each source lowers its voltage or frequency as its output rises, so they share load without communication."
+  - q: "What is islanding?"
+    a: "Running the microgrid without the main grid."
+  - q: "Why are converters needed?"
+    a: "To match voltages and control power from each module."
+  - q: "What is hierarchical control?"
+    a: "Primary droop, secondary voltage restoration and tertiary energy optimisation."
+  - q: "Why use modules?"
+    a: "To rearrange the system and isolate faults easily."
+  - q: "How do you verify load sharing?"
+    a: "Measure each source current as the load changes."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep the bus at low voltage and fit fuses, as batteries can deliver very high current.

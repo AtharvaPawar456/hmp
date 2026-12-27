@@ -1,0 +1,43 @@
+category: electrical
+id: 26
+name: Real-Time FFT Spectrum Analyser on ESP32
+abstract: >-
+  Seeing sound as frequencies makes signal processing easier to understand. This analyser samples audio with an I2S microphone on an ESP32, applies windowing and FFT, and shows the live spectrum and peak frequency on an LED matrix or screen.
+applications:
+  - "Audio visualisers"
+  - "Vibration analysis study"
+  - "Teaching digital signal processing"
+  - "Instrument tuning aid"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs the FFT"}
+  - {qty: "1", part: "INMP441 I2S microphone", purpose: "Captures audio"}
+  - {qty: "1", part: "LED matrix or TFT display", purpose: "Shows the spectrum"}
+  - {qty: "2", part: "Push button", purpose: "Changes window and range"}
+  - {qty: "1", part: "5 V power supply", purpose: "Power"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+  - {qty: "1", part: "Phone tone generator app", purpose: "Test signal"}
+faq:
+  - q: "Which library is used?"
+    a: "arduinoFFT or ESP-DSP."
+  - q: "Can it measure vibration?"
+    a: "With an accelerometer in place of the microphone and a suitable sampling rate."
+  - q: "Is it a lab grade instrument?"
+    a: "No. It is for learning and display."
+  - q: "Do I need strong maths?"
+    a: "Only basic ideas of frequency and sampling."
+viva:
+  - q: "What does the FFT do?"
+    a: "It computes the frequency content of sampled data quickly."
+  - q: "State the sampling theorem."
+    a: "The sampling rate must exceed twice the highest frequency in the signal."
+  - q: "What is aliasing?"
+    a: "High frequencies appearing as false low frequencies when sampled too slowly."
+  - q: "What is frequency resolution?"
+    a: "Sampling rate divided by the number of samples."
+  - q: "Why apply a window?"
+    a: "To reduce spectral leakage from the ends of the sample block."
+  - q: "Why are FFT sizes usually powers of two?"
+    a: "The common fast algorithm splits the data in halves."
+  - q: "What is I2S?"
+    a: "A serial bus made for digital audio."
+included: [kit, report, support, viva-help]

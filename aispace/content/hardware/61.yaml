@@ -1,0 +1,46 @@
+category: hardware
+id: 61
+name: IoT-Based Smart Greenhouse Monitoring and Climate Control System
+abstract: >-
+  A greenhouse needs steady temperature, humidity, water and light. This system measures them with sensors and an ESP32, then switches a water pump, exhaust fan and grow light when values go out of range. Readings appear on a cloud dashboard, where the user can also override the controls.
+applications:
+  - "Small polyhouses and greenhouses"
+  - "Hydroponic and nursery setups"
+  - "Botanical research shelves"
+  - "Smart agriculture demonstrations"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls and uploads data"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Measures temperature and humidity"}
+  - {qty: "1", part: "Capacitive soil moisture sensor", purpose: "Measures soil water"}
+  - {qty: "1", part: "LDR with resistor", purpose: "Measures light level"}
+  - {qty: "1", part: "4-channel relay module", purpose: "Switches pump, fan and light"}
+  - {qty: "1", part: "5 V DC water pump with pipe", purpose: "Irrigates"}
+  - {qty: "1", part: "DC exhaust fan", purpose: "Cools and ventilates"}
+  - {qty: "1", part: "LED grow light strip", purpose: "Adds light"}
+  - {qty: "1", part: "12 V and 5 V power supply", purpose: "Powers the loads and board"}
+  - {qty: "1", part: "Model greenhouse frame", purpose: "Demonstration setup"}
+faq:
+  - q: "Can I use it in a real polyhouse?"
+    a: "The logic applies, but real loads need bigger, professionally wired switching gear."
+  - q: "Can I set different limits for different plants?"
+    a: "Yes, the thresholds can be changed."
+  - q: "What if internet is lost?"
+    a: "Local automatic control should continue. Remote view and override stop."
+  - q: "Which app can I use?"
+    a: "Blynk or ThingSpeak."
+viva:
+  - q: "Why use DHT22 rather than DHT11?"
+    a: "It has a wider range and better accuracy."
+  - q: "What is the greenhouse effect here?"
+    a: "Sunlight enters and heat is trapped, raising the inside temperature."
+  - q: "Why add hysteresis to the fan control?"
+    a: "To avoid rapid switching around the set temperature."
+  - q: "How should manual override work?"
+    a: "A mode flag makes the board follow user commands until automatic mode is restored."
+  - q: "How does a fan affect humidity?"
+    a: "It exchanges inside air with outside air, usually lowering high humidity."
+  - q: "What safety limit would you add for the pump?"
+    a: "A maximum run time and a tank level check."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep relays and supplies away from water. Any mains-powered greenhouse load must be wired by a qualified electrician.

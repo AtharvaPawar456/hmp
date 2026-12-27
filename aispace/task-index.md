@@ -15,3 +15,6 @@
 | 11 | 20 new cyber security projects + image prompts | Done (2026-12-28) | [archive-task/task-11.md](archive-task/task-11.md) |
 | 12 | 34 new agriculture projects + image prompts | In progress | [task-12.md](task-12.md) |
 | 13 | Remove the Coding for kids software section (#32–35) | Done (2026-12-28) | [archive-task/task-13.md](archive-task/task-13.md) |
+| 14 | Project content filling: 185 existing + 48 new AI/ML + 29 new Basic electronics projects (Sonnet agent writes, Claude imports) | Waiting for content | [task-14.md](task-14.md) |
+| 15 | 48 new AI / ML software projects (#57–104) | Waiting for Sonnet content (task 14 Part B) | [task-15.md](task-15.md) |
+| 16 | 29 new Basic electronics projects (#122–150) | Waiting for Sonnet content (task 14 Part C) | [task-16.md](task-16.md) |

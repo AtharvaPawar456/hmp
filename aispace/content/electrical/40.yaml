@@ -1,0 +1,47 @@
+category: electrical
+id: 40
+name: Micro-Hydro Power Generator
+abstract: >-
+  Small streams carry energy that can light remote places. This project estimates head and flow, selects a small turbine and permanent magnet generator, charges a battery through a rectifier and controller and diverts surplus power to a dump load.
+applications:
+  - "Remote villages near streams"
+  - "Farm power"
+  - "Renewable energy laboratories"
+  - "Off-grid design study"
+bom:
+  - {qty: "1", part: "Small Pelton or cross-flow turbine", purpose: "Converts water flow to rotation"}
+  - {qty: "1", part: "Permanent magnet generator or DC motor", purpose: "Generates electricity"}
+  - {qty: "1", part: "Bridge rectifier", purpose: "Converts AC to DC"}
+  - {qty: "1", part: "Charge controller", purpose: "Charges the battery"}
+  - {qty: "1", part: "12 V battery", purpose: "Storage"}
+  - {qty: "1", part: "Dump load resistor", purpose: "Absorbs surplus power"}
+  - {qty: "1", part: "Penstock pipe and nozzle", purpose: "Delivers water"}
+  - {qty: "1", part: "Water pump and tank", purpose: "Lab water circulation"}
+  - {qty: "2", part: "Voltage and current sensor", purpose: "Output measurement"}
+faq:
+  - q: "Do I need a river?"
+    a: "No. A pump can circulate water in the lab model."
+  - q: "How much power will the model make?"
+    a: "Only a few watts. The report compares it with theory."
+  - q: "Does a pump powering the turbine give free energy?"
+    a: "No. The model uses more power than it makes and only demonstrates the principle."
+  - q: "Which turbine should I choose?"
+    a: "Pelton for high head and low flow, cross-flow for lower head."
+viva:
+  - q: "What is the hydro power formula?"
+    a: "P equals density times g times flow times head times efficiency."
+  - q: "What is head?"
+    a: "The vertical height through which water falls."
+  - q: "Why use a dump load?"
+    a: "To keep the turbine loaded and prevent overspeed and over voltage."
+  - q: "Which turbine suits low head and high flow?"
+    a: "Propeller or Kaplan types."
+  - q: "Why is a permanent magnet generator used?"
+    a: "It needs no separate excitation and is efficient at small size."
+  - q: "What losses occur?"
+    a: "Pipe friction, turbine, generator and rectifier losses."
+  - q: "How do you measure flow simply?"
+    a: "Time taken to fill a container of known volume."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep electrical parts dry and away from splashes, and guard the rotating turbine.

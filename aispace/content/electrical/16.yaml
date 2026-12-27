@@ -1,0 +1,46 @@
+category: electrical
+id: 16
+name: DIY Qi Wireless Charging Pad
+abstract: >-
+  Plugging in cables again and again wears out ports. This project builds a Qi wireless charging pad from a transmitter module and coil, then measures charging current and efficiency at different distances and alignments to understand inductive power transfer.
+applications:
+  - "Phone charging pads"
+  - "Furniture integrated chargers"
+  - "Wireless power study"
+  - "Product design practice"
+bom:
+  - {qty: "1", part: "Qi transmitter module", purpose: "Drives the coil and follows the standard"}
+  - {qty: "1", part: "Transmitter coil", purpose: "Creates the magnetic field"}
+  - {qty: "1", part: "Qi receiver coil module", purpose: "Receives power for testing"}
+  - {qty: "1", part: "Ferrite sheet", purpose: "Guides the magnetic flux"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Input power"}
+  - {qty: "2", part: "LED with resistor", purpose: "Charge indicator"}
+  - {qty: "1", part: "USB power meter or multimeter", purpose: "Measures efficiency"}
+  - {qty: "1", part: "Enclosure", purpose: "Body of the pad"}
+faq:
+  - q: "Will it charge any phone?"
+    a: "Only phones that support Qi wireless charging."
+  - q: "Is coding required?"
+    a: "No for the module based build. A logger is optional."
+  - q: "Why is charging slow?"
+    a: "Low power modules and poor alignment reduce current."
+  - q: "Can I wind my own coil?"
+    a: "Yes, but its inductance must suit the module."
+viva:
+  - q: "What principle does wireless charging use?"
+    a: "Electromagnetic induction between two coils."
+  - q: "What frequency does Qi use?"
+    a: "Roughly 100 to 200 kHz for the basic power profile."
+  - q: "How does the phone talk to the pad?"
+    a: "By load modulation, changing its load so the transmitter senses messages."
+  - q: "Why is a ferrite sheet used?"
+    a: "It concentrates flux and shields nearby metal from heating."
+  - q: "What is foreign object detection?"
+    a: "Sensing metal objects such as coins and stopping power before they heat."
+  - q: "Why does alignment matter?"
+    a: "Coupling falls when coil centres are offset."
+  - q: "How is efficiency calculated?"
+    a: "Output power divided by input power."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep coins and metal objects off the pad because they can get hot.

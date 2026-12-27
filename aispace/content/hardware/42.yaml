@@ -1,0 +1,42 @@
+category: hardware
+id: 42
+name: Smart Auto Door System Using Motion Detection
+abstract: >-
+  Door handles spread germs and are awkward when hands are full. This model opens a light door automatically when a PIR sensor detects a person, using an Arduino Nano and a servo, with LEDs and a buzzer for status. It teaches sensor interfacing and actuator control in a simple way.
+applications:
+  - "Hospital and clinic entrances"
+  - "Offices and shops"
+  - "Malls and public buildings"
+  - "Accessible homes"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads the sensor and moves the door"}
+  - {qty: "1", part: "PIR motion sensor", purpose: "Detects a person"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Opens and closes the door"}
+  - {qty: "2", part: "LED", purpose: "Shows open and closed"}
+  - {qty: "1", part: "Buzzer", purpose: "Gives an audio signal"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the circuit"}
+  - {qty: "1", part: "Cardboard door model", purpose: "Demonstration setup"}
+  - {qty: "1", part: "Jumper wires and resistors", purpose: "Connections"}
+faq:
+  - q: "Can it move a real door?"
+    a: "No. It moves a lightweight model. Real doors need a stronger motor and safety sensors."
+  - q: "Is this a security lock?"
+    a: "No. It opens for any movement it detects."
+  - q: "Does it work in the dark?"
+    a: "Yes. A PIR sensor senses body heat movement, not visible light."
+  - q: "Is it really IoT?"
+    a: "The basic build works offline. A Wi-Fi board can be added for remote monitoring."
+viva:
+  - q: "What does PIR stand for?"
+    a: "Passive infrared. It only receives infrared from warm bodies and emits nothing."
+  - q: "Why does a PIR sensor miss a person standing still?"
+    a: "It detects changes in infrared, so no movement means no change."
+  - q: "What do the two knobs on the module adjust?"
+    a: "Sensing distance and how long the output stays high."
+  - q: "Why does the sensor need a warm-up time?"
+    a: "It takes some seconds to a minute to settle to the room's infrared level."
+  - q: "How can the door avoid closing on someone?"
+    a: "Keep it open while motion continues and add an obstacle sensor in the doorway."
+  - q: "What is a limitation in hot weather?"
+    a: "If the room is near body temperature, detection becomes weaker."
+included: [kit, report, support, viva-help]

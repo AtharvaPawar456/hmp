@@ -1,0 +1,69 @@
+category: software
+id: 91
+name: Crop Yield and Recommendation System
+highlight: "Suggest crops from soil, rainfall and temperature data."
+tags: [predictive analytics, crop recommendation, yield prediction, agriculture, machine learning, iot data]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Choosing the right crop depends on soil and weather. This project suggests suitable crops from nutrient levels, pH, rainfall and temperature and estimates likely yield using public agriculture data. Results are a guide to discuss with local experts.
+applications:
+  - "Farm planning guidance"
+  - "Agriculture college projects"
+  - "Rural technology demonstrations"
+  - "Learning regression and classification"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data handling"}
+  - {qty: "1", part: "scikit-learn", purpose: "Classification and regression"}
+  - {qty: "1", part: "XGBoost", purpose: "Boosted model"}
+  - {qty: "1", part: "Flask or Streamlit", purpose: "Input form"}
+  - {qty: "1", part: "Kaggle crop recommendation dataset and government crop yield data", purpose: "Data"}
+faq:
+  - q: "Does it need sensors?"
+    a: "No. You can type soil test values. Sensors can be added later."
+  - q: "Is it valid for every region?"
+    a: "Only as far as the data represents it."
+  - q: "Should farmers rely on it alone?"
+    a: "No. Consult local agriculture experts."
+  - q: "Can it show more than one crop?"
+    a: "Yes, the top few with scores."
+viva:
+  - q: "What inputs are used?"
+    a: "Nitrogen, phosphorus, potassium, pH, rainfall, temperature and humidity."
+  - q: "Which part is classification and which is regression?"
+    a: "Choosing a crop is classification and estimating yield is regression."
+  - q: "Why scale features?"
+    a: "Some models are sensitive to different value ranges."
+  - q: "What is feature importance?"
+    a: "How much each input influences the prediction."
+  - q: "Why is very high accuracy on this dataset doubtful?"
+    a: "Clean or simulated data may be easier than real fields."
+  - q: "How could weather data be added?"
+    a: "Through a public weather service."
+included: [support, viva-help]
+description:
+  overview: "A crop suggestion and yield estimate tool from soil and weather values."
+  features:
+    - "Soil and weather input form"
+    - "Top crop suggestions"
+    - "Yield estimate"
+    - "Feature importance view"
+    - "Guidance note with each result"
+  tech: "Python, pandas, scikit-learn, XGBoost and Flask or Streamlit."
+  steps:
+    - "Collect and clean datasets"
+    - "Explore relationships"
+    - "Train crop classifier"
+    - "Train yield model"
+    - "Build the input form"
+    - "Test with sample soil reports"
+  learn:
+    - "Classification and regression"
+    - "Data cleaning"
+    - "Model comparison"
+    - "Applying data to farming"
+note: >-
+  Suggestions are a guide based on past data. Confirm with a local agriculture expert before sowing.

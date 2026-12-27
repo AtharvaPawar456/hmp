@@ -1,0 +1,48 @@
+category: electrical
+id: 17
+name: ZVS Royer Wireless Power Transmitter
+abstract: >-
+  Power can jump across a gap when two coils are tuned to each other. A ZVS Royer oscillator drives the transmitter coil at high frequency and a tuned receiver lights a lamp, showing resonant coupling and zero voltage switching with very few parts.
+applications:
+  - "Teaching resonance"
+  - "Wireless power demonstrations"
+  - "Induction heating principle study"
+  - "Science exhibitions"
+bom:
+  - {qty: "2", part: "Power MOSFET (IRFP250 type)", purpose: "Push-pull switches"}
+  - {qty: "2", part: "Choke inductor", purpose: "Feeds the oscillator"}
+  - {qty: "4", part: "Resonant capacitor", purpose: "Forms the tank circuit"}
+  - {qty: "2", part: "Copper coil", purpose: "Transmitter and receiver"}
+  - {qty: "2", part: "Fast diode", purpose: "Gate feedback"}
+  - {qty: "2", part: "Zener diode", purpose: "Clamps gate voltage"}
+  - {qty: "2", part: "Resistor", purpose: "Gate drive"}
+  - {qty: "1", part: "DC power supply with current limit", purpose: "Input"}
+  - {qty: "1", part: "LED bulb", purpose: "Load"}
+  - {qty: "2", part: "Heat sink", purpose: "Cooling"}
+faq:
+  - q: "Is any programming needed?"
+    a: "No. It is an analog circuit."
+  - q: "Can it charge a phone?"
+    a: "No. The output is unregulated and only for demonstration."
+  - q: "Why did the MOSFETs fail?"
+    a: "Slow rising supply or wiring errors can stop oscillation and cause large current. Use a current limit."
+  - q: "How far does the power reach?"
+    a: "A few centimetres."
+viva:
+  - q: "What does ZVS mean?"
+    a: "Zero voltage switching, turning devices on when the voltage across them is near zero."
+  - q: "Why does ZVS reduce loss?"
+    a: "Overlap of voltage and current during switching is very small."
+  - q: "What sets the oscillation frequency?"
+    a: "The tank inductance and capacitance, f equals 1 over 2 pi root LC."
+  - q: "Why is it called self-oscillating?"
+    a: "Feedback from the tank switches the MOSFETs without a separate signal source."
+  - q: "Why tune the receiver?"
+    a: "Resonance increases the transferred power."
+  - q: "Why must capacitors be film type with high current rating?"
+    a: "Large circulating current would overheat ordinary ones."
+  - q: "What effect does a nearby metal object have?"
+    a: "Eddy currents heat it and load the circuit."
+included: [kit, report, support, viva-help]
+safety: >-
+  The coil and parts become very hot and carry high-frequency current. Do not touch the coil, keep metal objects and pacemaker users away and limit supply current.

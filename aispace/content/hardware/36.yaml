@@ -1,0 +1,45 @@
+category: hardware
+id: 36
+name: Smart IoT-Enabled Bluetooth Car with Remote Monitoring
+abstract: >-
+  This DIY car is driven from a mobile app over Bluetooth and also reports its condition to the cloud over Wi-Fi. Ultrasonic and IR sensors help avoid obstacles, an OLED screen shows live data and a buzzer warns of low battery or heat. It gives students hands-on practice in robotics and IoT together.
+applications:
+  - "Robotics and IoT learning"
+  - "Hobby remote control vehicles"
+  - "Smart toy prototypes"
+  - "Collecting and analysing vehicle data"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Handles Bluetooth, Wi-Fi and control"}
+  - {qty: "1", part: "L298N motor driver", purpose: "Drives the wheels"}
+  - {qty: "1", part: "Car chassis with 4 DC gear motors and wheels", purpose: "Body and drive"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Detects obstacles ahead"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Turns the ultrasonic sensor"}
+  - {qty: "2", part: "IR sensor module", purpose: "Detects nearby edges or obstacles"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Monitors temperature"}
+  - {qty: "1", part: "OLED display", purpose: "Shows live status"}
+  - {qty: "1", part: "Buzzer and LEDs", purpose: "Gives warnings"}
+  - {qty: "2", part: "18650 lithium cell with holder and protection", purpose: "Power source"}
+  - {qty: "1", part: "5 V buck converter", purpose: "Powers the electronics"}
+faq:
+  - q: "What is the control range?"
+    a: "Bluetooth normally works over a short distance, around 10 m indoors."
+  - q: "Do I need Wi-Fi to drive it?"
+    a: "No. Driving uses Bluetooth. Wi-Fi is needed only for cloud monitoring."
+  - q: "Which phone do I need?"
+    a: "An Android phone is the usual choice for the custom app."
+  - q: "How long does the battery last?"
+    a: "It depends on the cells and how much you drive."
+viva:
+  - q: "How is the car turned?"
+    a: "By running the motors on the two sides at different speeds or in opposite directions."
+  - q: "How is motor speed controlled?"
+    a: "By PWM on the enable pins of the motor driver."
+  - q: "What is an H-bridge?"
+    a: "Four switches arranged so current can flow either way through a motor, reversing it."
+  - q: "How is battery level measured?"
+    a: "With a resistor divider into an ADC pin, then converting the reading to voltage."
+  - q: "Can Bluetooth and Wi-Fi run together on ESP32?"
+    a: "Yes, they share one radio, so throughput and memory must be managed."
+  - q: "Why is an emergency stop needed?"
+    a: "To stop the car at once if control is lost or an obstacle appears."
+included: [kit, report, support, viva-help]

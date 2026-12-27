@@ -1,0 +1,45 @@
+category: hardware
+id: 33
+name: "iBin: IoT-Based Smart Waste Sorting and Monitoring System"
+abstract: >-
+  Mixed wet and dry waste is hard to recycle and overflowing bins spread smell. iBin opens its lid without touch, decides whether waste is wet or dry and drops it into the right section. Fill levels go to ThingSpeak and a mobile app, with a buzzer warning when a bin is full. It suits students working on clean city ideas.
+applications:
+  - "Homes and housing societies"
+  - "Offices and workplaces"
+  - "Schools and colleges"
+  - "Parks and community centres"
+  - "Smart city waste monitoring"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls the bin and uploads data"}
+  - {qty: "3", part: "HC-SR04 ultrasonic sensor", purpose: "One opens the lid and two measure fill level"}
+  - {qty: "1", part: "Soil or rain type moisture sensor", purpose: "Detects wet waste"}
+  - {qty: "1", part: "IR sensor module", purpose: "Detects that waste has been placed"}
+  - {qty: "2", part: "Servo motor", purpose: "Opens the lid and tilts the sorting flap"}
+  - {qty: "1", part: "OLED display", purpose: "Shows status and levels"}
+  - {qty: "1", part: "Buzzer", purpose: "Warns when full"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers the system"}
+  - {qty: "1", part: "Two-compartment bin", purpose: "Holds wet and dry waste"}
+  - {qty: "1", part: "Resistor set for dividers", purpose: "Protects ESP32 inputs from 5 V echo signals"}
+faq:
+  - q: "Can it separate plastic, metal and paper?"
+    a: "No. This version sorts only into wet and dry."
+  - q: "Does it need Wi-Fi to sort?"
+    a: "Sorting works on the board. Wi-Fi is needed for cloud logging and app alerts."
+  - q: "How is it cleaned?"
+    a: "Remove the inner bins for washing and keep water away from the electronics."
+  - q: "Is it suitable for a large public bin?"
+    a: "The student model is small. A public version needs a stronger body and weatherproofing."
+viva:
+  - q: "How does the bin decide that waste is wet?"
+    a: "Wet material lowers the resistance across the moisture probe, and the reading crosses a set threshold."
+  - q: "How is fill level measured?"
+    a: "The ultrasonic sensor in the lid measures the distance to the waste, and a smaller distance means a fuller bin."
+  - q: "Why is touchless opening useful?"
+    a: "It improves hygiene by avoiding contact with the lid."
+  - q: "What is a limitation of moisture sensing?"
+    a: "Dry-looking wet waste or damp paper can be classified wrongly, and the probe needs cleaning."
+  - q: "Why keep the sensor away from the lid movement?"
+    a: "Otherwise the moving lid could be read as waste or a hand."
+  - q: "How does sleep mode help?"
+    a: "The ESP32 sleeps between events to save power."
+included: [kit, report, support, viva-help]

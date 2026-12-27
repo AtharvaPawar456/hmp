@@ -1,0 +1,44 @@
+category: software
+id: 31
+name: "PicQuery: Reverse Image Search and Insight Engine"
+abstract: >-
+  Sometimes you have a picture but no words to search with. PicQuery lets a user upload an image, finds visually similar images in its database with OpenCV and scikit-image, and adds a short description of the matches using NLP and generative AI.
+applications:
+  - "Photo library search"
+  - "Product lookup by image"
+  - "Finding duplicate images"
+  - "Digital archives"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django", purpose: "Web app and authentication"}
+  - {qty: "1", part: "OpenCV", purpose: "Image features and matching"}
+  - {qty: "1", part: "scikit-image", purpose: "Image comparison"}
+  - {qty: "1", part: "NLTK", purpose: "Processes metadata text"}
+  - {qty: "1", part: "Generative AI vision model (API or local)", purpose: "Describes matches"}
+  - {qty: "1", part: "SQLite or PostgreSQL", purpose: "Stores images data"}
+  - {qty: "1", part: "Tailwind CSS", purpose: "Responsive interface"}
+faq:
+  - q: "Does it search the whole internet?"
+    a: "No. It searches images stored in its own database."
+  - q: "Will a cropped or rotated image be found?"
+    a: "Feature based matching handles some changes, but not all."
+  - q: "How many images can it handle?"
+    a: "A student build suits thousands. Larger sets need an index."
+  - q: "Can I use any pictures?"
+    a: "Use images you have the right to use."
+viva:
+  - q: "What is content-based image retrieval?"
+    a: "Searching by the visual content of images rather than tags."
+  - q: "What are image features?"
+    a: "Numbers describing colour, texture, edges or key points."
+  - q: "What is ORB?"
+    a: "A fast key point detector and descriptor in OpenCV."
+  - q: "How is similarity measured?"
+    a: "By distance between descriptors or histograms, or cosine similarity of embeddings."
+  - q: "What is SSIM?"
+    a: "A measure of structural similarity between two images."
+  - q: "Why compute features in advance?"
+    a: "So that searches are fast."
+  - q: "How could deep learning improve it?"
+    a: "Embeddings from a trained network capture meaning better than colour or edges."
+included: [report, support, viva-help]

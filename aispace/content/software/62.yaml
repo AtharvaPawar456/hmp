@@ -1,0 +1,70 @@
+category: software
+id: 62
+name: Multi-Agent Travel Planner
+highlight: "Separate AI agents handle budget, route and stay, then combine them into one itinerary."
+tags: [generative ai, ai agents, travel planner, itinerary, langgraph, automation]
+difficulty: advanced
+time: "35-45 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year, pg]
+abstract: >-
+  Planning a trip means balancing money, time and places. In this project separate agents work on budget, route and stay, share their results and a coordinator combines them into a day wise plan with estimated costs. It shows how multi agent systems are designed and checked.
+applications:
+  - "Student trip and industrial visit planning"
+  - "Travel agencies as a drafting aid"
+  - "Family holiday planning"
+  - "Research on agent systems"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "LangGraph or CrewAI", purpose: "Coordinates agents"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Reasoning for agents"}
+  - {qty: "1", part: "OpenStreetMap data with OSRM", purpose: "Distances and routes"}
+  - {qty: "1", part: "FastAPI", purpose: "Backend"}
+  - {qty: "1", part: "Streamlit or React", purpose: "Interface"}
+  - {qty: "1", part: "Small dataset of places and typical costs", purpose: "Grounding"}
+faq:
+  - q: "Does it book tickets or hotels?"
+    a: "No. It plans only."
+  - q: "Are prices real time?"
+    a: "No, they are estimates from your data. Check before booking."
+  - q: "Why use several agents instead of one?"
+    a: "Each has a clear job and can be tested and improved separately."
+  - q: "Is it expensive to run?"
+    a: "Several model calls are made. A local model avoids API costs."
+viva:
+  - q: "What is an AI agent?"
+    a: "A model that decides steps and uses tools to reach a goal."
+  - q: "What does the coordinator do?"
+    a: "It passes information between agents and merges their outputs."
+  - q: "How do you stop agents looping?"
+    a: "With a limit on steps and clear stop conditions."
+  - q: "Why use tools for distance?"
+    a: "Models can invent distances, while a routing service computes them."
+  - q: "What is shared state?"
+    a: "The common data such as dates, budget and choices that agents read and update."
+  - q: "How is the plan checked?"
+    a: "By code that verifies budget totals and travel times."
+  - q: "What happens if the budget is too low?"
+    a: "The system reports the conflict and suggests changes."
+included: [support, viva-help]
+description:
+  overview: "A planner in which specialised agents produce one checked day wise itinerary."
+  features:
+    - "Inputs for dates, budget and interests"
+    - "Separate budget, route and stay agents"
+    - "Map based distances"
+    - "Automatic checks for cost and time"
+    - "Editable day wise plan"
+  tech: "Python with LangGraph or CrewAI, a local model through Ollama or a paid LLM API, OpenStreetMap routing with OSRM, FastAPI and Streamlit or React."
+  steps:
+    - "Define agent roles and shared state"
+    - "Prepare places and cost data"
+    - "Build tools for distance and budget"
+    - "Connect agents with a coordinator"
+    - "Validate the combined plan in code"
+    - "Build the interface and test edge cases"
+  learn:
+    - "Multi agent design"
+    - "Tool calling"
+    - "State management"
+    - "Validating model output"

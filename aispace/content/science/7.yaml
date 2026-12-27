@@ -1,0 +1,43 @@
+category: science
+id: 7
+name: Magnet Fishing Game
+abstract: >-
+  Which things stick to a magnet? In this game you make paper fish, give most of them steel clips and catch them with a magnet on a string. Some fish will not stick, and you find out why. It turns play into a simple science experiment.
+applications:
+  - "Primary class activities"
+  - "Science exhibitions"
+  - "Sorting magnetic and non-magnetic things"
+  - "Home learning games"
+bom:
+  - {qty: "4", part: "Coloured card or chart paper sheet", purpose: "Makes the fish"}
+  - {qty: "20", part: "Steel paper clip", purpose: "Lets the magnet catch the fish"}
+  - {qty: "2", part: "Small ceramic or bar magnet", purpose: "Catches the fish"}
+  - {qty: "2", part: "Stick or pencil with string", purpose: "Fishing rod"}
+  - {qty: "1", part: "Cardboard box", purpose: "The pond"}
+  - {qty: "5", part: "Plastic clip, foil piece or wooden bead", purpose: "Test fish that do not stick"}
+  - {qty: "1", part: "Set of sketch pens", purpose: "Colouring"}
+faq:
+  - q: "Is it good for very young children?"
+    a: "Yes, with an adult watching, because clips and magnets are small."
+  - q: "How many can play?"
+    a: "Two or more children can take turns."
+  - q: "Why does my magnet not pick up a fish?"
+    a: "The clip may be plastic, or the magnet may be too weak or far away."
+  - q: "What do children learn?"
+    a: "Magnetic and non-magnetic materials, and how to sort them."
+viva:
+  - q: "What does a magnet attract?"
+    a: "Things made of iron or steel."
+  - q: "Why does the plastic clip fish not stick?"
+    a: "Plastic is not magnetic."
+  - q: "Does the magnet pick up aluminium foil?"
+    a: "No, aluminium is not attracted by a magnet."
+  - q: "What are the two ends of a magnet called?"
+    a: "North pole and south pole."
+  - q: "What happens when two north poles come close?"
+    a: "They push each other away."
+  - q: "Can a magnet work through paper?"
+    a: "Yes, it can pull through thin paper."
+included: [support, viva-help]
+safety: >-
+  Small magnets and clips can be swallowed, which is dangerous. Children must be watched by an adult and must never put them in the mouth.

@@ -1,0 +1,48 @@
+category: hardware
+id: 79
+name: Wearable Health Vitals Monitoring Band with Emergency SOS
+abstract: >-
+  A person who is alone may not be able to ask for help when their health suddenly changes. This band measures heart rate, blood oxygen and temperature, shows them on a small screen and phone app, and sends the location by SMS when readings are abnormal or the SOS button is pressed. It is a prototype, not a medical device.
+applications:
+  - "Elderly care"
+  - "Remote patient monitoring research"
+  - "Fitness and sports study"
+  - "Lone worker safety"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Processes readings and sends alerts"}
+  - {qty: "1", part: "MAX30102 sensor", purpose: "Heart rate and SpO2"}
+  - {qty: "1", part: "DS18B20 sensor", purpose: "Body temperature"}
+  - {qty: "1", part: "NEO-6M GPS module", purpose: "Location"}
+  - {qty: "1", part: "SIM800L GSM module", purpose: "SOS SMS"}
+  - {qty: "1", part: "0.96 inch OLED display", purpose: "Shows readings"}
+  - {qty: "1", part: "Push button", purpose: "Manual SOS"}
+  - {qty: "1", part: "Li-Po battery", purpose: "Power"}
+  - {qty: "1", part: "TP4056 charging module with protection", purpose: "Charges the battery"}
+  - {qty: "1", part: "Wrist strap and enclosure", purpose: "Wearable body"}
+faq:
+  - q: "Can I use these readings for medical decisions?"
+    a: "No. Use approved medical instruments for that."
+  - q: "Is it as small as a smartwatch?"
+    a: "No. A student build with GPS and GSM is larger."
+  - q: "Does it need a SIM card?"
+    a: "Yes, and the SIM800L needs 2G coverage."
+  - q: "Why are readings jumping?"
+    a: "Movement and a loose fit disturb the optical sensor. Keep still and wear it snugly."
+viva:
+  - q: "How does a pulse oximeter work?"
+    a: "It shines red and infrared light into tissue. Oxygen-rich and oxygen-poor blood absorb them differently, and the ratio gives SpO2."
+  - q: "How is heart rate obtained from the sensor?"
+    a: "Blood volume changes with each beat, so the reflected light pulses and the peaks are counted."
+  - q: "What is a normal SpO2 range?"
+    a: "About 95 to 100 percent in healthy people."
+  - q: "What causes motion artefacts?"
+    a: "Movement changes the light path and adds noise, so filtering and stillness are needed."
+  - q: "Which interface does the MAX30102 use?"
+    a: "I2C."
+  - q: "How is the location sent?"
+    a: "As a map link with latitude and longitude in an SMS."
+  - q: "How do you reduce false alerts?"
+    a: "Require abnormal values for several readings and allow the wearer to cancel."
+included: [kit, report, support, viva-help]
+safety: >-
+  This is not a medical or emergency device. Handle the lithium battery carefully and do not wear it while charging.

@@ -1,0 +1,48 @@
+category: electrical
+id: 3
+name: Arduino MPPT Solar Charge Controller
+abstract: >-
+  A solar panel gives its best power at only one voltage, which keeps changing with sun and temperature. This controller runs a synchronous buck converter and a Perturb and Observe algorithm on an Arduino to stay near that point while charging a 12 V battery safely.
+applications:
+  - "Off-grid solar home systems"
+  - "Solar street lights"
+  - "Small battery charging stations"
+  - "Power electronics study"
+bom:
+  - {qty: "1", part: "Arduino Nano or Uno", purpose: "Runs the MPPT algorithm"}
+  - {qty: "2", part: "Power MOSFET", purpose: "Synchronous buck switches"}
+  - {qty: "1", part: "IR2104 gate driver", purpose: "Drives the MOSFETs"}
+  - {qty: "1", part: "Power inductor", purpose: "Stores energy in the converter"}
+  - {qty: "4", part: "Low-ESR capacitor", purpose: "Input and output filtering"}
+  - {qty: "1", part: "INA219 or ACS712 current sensor", purpose: "Measures current"}
+  - {qty: "4", part: "Voltage divider resistor", purpose: "Measures voltages"}
+  - {qty: "1", part: "Solar panel (20 W to 50 W)", purpose: "Power source"}
+  - {qty: "1", part: "12 V battery", purpose: "Load and storage"}
+  - {qty: "1", part: "Heat sink and fuses", purpose: "Cooling and protection"}
+faq:
+  - q: "How much better is it than PWM?"
+    a: "It usually harvests more energy, especially when panel voltage is well above battery voltage. Measure it in your own tests."
+  - q: "Can it charge lithium batteries?"
+    a: "Yes, with the correct charge profile and a BMS. Profiles differ from lead-acid."
+  - q: "Do I need an oscilloscope?"
+    a: "It helps to check the switching waveforms."
+  - q: "Can I test without sunlight?"
+    a: "A bench supply with a series resistor can imitate a panel."
+viva:
+  - q: "What is the maximum power point?"
+    a: "The voltage and current combination where their product is highest."
+  - q: "How does Perturb and Observe work?"
+    a: "It changes the duty cycle slightly and keeps going if power rises, otherwise reverses."
+  - q: "What is its main drawback?"
+    a: "It oscillates around the peak and can be misled by fast changes in sunlight."
+  - q: "What is the output of an ideal buck converter?"
+    a: "Input voltage multiplied by duty cycle."
+  - q: "Why is a synchronous stage efficient?"
+    a: "A MOSFET replaces the diode and has a lower voltage drop."
+  - q: "Why is dead time needed?"
+    a: "To stop both MOSFETs conducting together and shorting the input."
+  - q: "What are bulk, absorption and float stages?"
+    a: "Constant current charging, constant voltage charging and a low holding voltage."
+included: [kit, report, support, viva-help]
+safety: >-
+  Panels and batteries can deliver high current. Fit fuses, avoid shorts and charge batteries in a ventilated place.

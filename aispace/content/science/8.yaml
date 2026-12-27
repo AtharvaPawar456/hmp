@@ -1,0 +1,44 @@
+category: science
+id: 8
+name: Water Filtration Model with Sand and Charcoal
+abstract: >-
+  Muddy water looks dirty and is not safe. In this model you layer cotton, charcoal, sand and gravel in a cut bottle and pour muddy water through it. The water comes out much clearer. You also learn that clear water can still have germs and is not safe to drink.
+applications:
+  - "Science exhibitions"
+  - "Environment and water lessons"
+  - "Understanding water treatment"
+  - "Group classroom experiments"
+bom:
+  - {qty: "1", part: "2 litre plastic bottle", purpose: "Holds the filter layers"}
+  - {qty: "1", part: "Cotton wool pack", purpose: "Stops fine particles"}
+  - {qty: "1", part: "Cup of activated charcoal", purpose: "Removes some colour and smell"}
+  - {qty: "1", part: "Cup of fine sand", purpose: "Traps small particles"}
+  - {qty: "1", part: "Cup of coarse sand", purpose: "Traps bigger particles"}
+  - {qty: "1", part: "Cup of small gravel", purpose: "Catches large bits"}
+  - {qty: "2", part: "Clear glass", purpose: "Compares water before and after"}
+  - {qty: "1", part: "Muddy water made from soil and water", purpose: "Test sample"}
+faq:
+  - q: "Can I drink the filtered water?"
+    a: "No. It may still have germs and dissolved substances. It is only for the experiment."
+  - q: "Why is the first water dirty or black?"
+    a: "Loose charcoal and sand dust wash out at first. Rinse the layers with clean water."
+  - q: "How long does filtering take?"
+    a: "Usually a few minutes for one cup."
+  - q: "Where can I get activated charcoal?"
+    a: "It is commonly used in fish tank filters."
+viva:
+  - q: "Why are the layers arranged from coarse on top to fine at the bottom?"
+    a: "Big bits are caught first, so the fine layers do not block quickly."
+  - q: "What does charcoal do?"
+    a: "Its tiny pores hold some colours and smells."
+  - q: "What is filtration?"
+    a: "Separating solid particles from a liquid by passing it through a material."
+  - q: "Does this filter kill germs?"
+    a: "No. Boiling or other treatment is needed."
+  - q: "What happens if the cotton is removed?"
+    a: "Sand and charcoal fall into the clean water."
+  - q: "How can we compare the water fairly?"
+    a: "Use the same muddy water and the same glasses, and look against white paper."
+included: [support, viva-help]
+safety: >-
+  Do not drink the water. Ask an adult to cut the bottle, and wash hands after handling soil.

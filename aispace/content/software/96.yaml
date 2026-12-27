@@ -1,0 +1,67 @@
+category: software
+id: 96
+name: Movie Recommendation Engine
+highlight: "Suggest films using ratings and similarity, and compare both methods."
+tags: [recommendation system, movies, collaborative filtering, content based filtering, machine learning, web app]
+difficulty: beginner
+time: "20-30 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Streaming apps suggest what to watch next. This project builds that idea with two methods, one using ratings from similar users and one using film details, and compares their suggestions with simple measures. It is a friendly introduction to recommenders.
+applications:
+  - "Film and series apps"
+  - "Library suggestions"
+  - "Learning recommender systems"
+  - "Portfolio projects"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data handling"}
+  - {qty: "1", part: "scikit-learn", purpose: "Similarity measures"}
+  - {qty: "1", part: "Surprise library", purpose: "Matrix factorization"}
+  - {qty: "1", part: "Streamlit", purpose: "Interface"}
+  - {qty: "1", part: "MovieLens dataset", purpose: "Ratings and film details"}
+faq:
+  - q: "Can it learn my taste?"
+    a: "Yes, after you rate a few films."
+  - q: "What about a new user with no ratings?"
+    a: "It shows popular or content based choices."
+  - q: "Does it stream films?"
+    a: "No. It only recommends."
+  - q: "Which method is better?"
+    a: "It depends on the data, and the project compares them."
+viva:
+  - q: "What is collaborative filtering?"
+    a: "Suggesting from the behaviour of similar users or items."
+  - q: "What is content based filtering?"
+    a: "Suggesting items similar in features to ones you liked."
+  - q: "What is the cold start problem?"
+    a: "Too little data for a new user or item."
+  - q: "What is matrix factorization?"
+    a: "Splitting the rating table into hidden user and item factors."
+  - q: "What is precision at k?"
+    a: "The share of the top k suggestions that are relevant."
+  - q: "What is a popularity bias?"
+    a: "Popular items being shown too often."
+included: [support, viva-help]
+description:
+  overview: "A movie recommender comparing two approaches."
+  features:
+    - "Rate films and get suggestions"
+    - "Collaborative and content based results"
+    - "Similar film search"
+    - "Metric comparison"
+    - "Popular picks for new users"
+  tech: "Python, pandas, scikit-learn, Surprise and Streamlit."
+  steps:
+    - "Load MovieLens data"
+    - "Build content similarity"
+    - "Train collaborative filtering"
+    - "Evaluate both"
+    - "Handle new users"
+    - "Build the interface"
+  learn:
+    - "Recommender methods"
+    - "Similarity measures"
+    - "Evaluation metrics"
+    - "Simple app building"

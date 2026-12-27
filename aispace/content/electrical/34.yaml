@@ -1,0 +1,46 @@
+category: electrical
+id: 34
+name: Microgrid Power Hardware-in-the-Loop Rig
+abstract: >-
+  Testing a new controller directly on a live microgrid is risky. This rig uses programmable supplies and a real time model to imitate a battery and grid, so an energy management controller sees realistic voltages and currents and can be tested under repeatable scenarios.
+applications:
+  - "Controller validation"
+  - "Microgrid research"
+  - "Fault and outage scenario testing"
+  - "Advanced power system laboratories"
+bom:
+  - {qty: "1", part: "Programmable DC power supply", purpose: "Emulates the battery"}
+  - {qty: "1", part: "Programmable AC source or grid simulator", purpose: "Emulates the grid"}
+  - {qty: "1", part: "Real time target or microcontroller board", purpose: "Runs the model"}
+  - {qty: "1", part: "Controller under test", purpose: "Energy management system"}
+  - {qty: "4", part: "Voltage and current sensor", purpose: "Feedback to the model"}
+  - {qty: "1", part: "Electronic or resistive load", purpose: "Demand"}
+  - {qty: "1", part: "Computer with modelling software", purpose: "Scenarios and logging"}
+  - {qty: "1", part: "Emergency stop and protection unit", purpose: "Safety"}
+faq:
+  - q: "Do I get the programmable supplies?"
+    a: "These are costly laboratory instruments. Confirm what is available from your college or included before ordering."
+  - q: "What is the difference from simulation?"
+    a: "Real power flows through the hardware, so interface and hardware effects appear."
+  - q: "Is it for final-year students?"
+    a: "It suits advanced final-year or postgraduate work with lab access."
+  - q: "Can small supplies be used?"
+    a: "Yes, a scaled down version demonstrates the idea."
+viva:
+  - q: "What is hardware in the loop?"
+    a: "Real hardware interacting with a real time simulation of the rest of the system."
+  - q: "How is power HIL different?"
+    a: "It exchanges real power through an amplifier, not only signals."
+  - q: "Why must the model run in real time?"
+    a: "Outputs must keep pace with the physical hardware."
+  - q: "What causes instability in PHIL?"
+    a: "Interface delays and impedance mismatch."
+  - q: "What is the benefit of repeatability?"
+    a: "Different controllers can be compared under identical conditions."
+  - q: "What is a battery model made of?"
+    a: "Commonly an open circuit voltage source that depends on charge, with internal resistance and RC pairs."
+  - q: "Which scenarios would you test?"
+    a: "Grid outage, load spikes, low battery and price changes."
+included: [report, support, viva-help]
+safety: >-
+  Programmable supplies and grid simulators carry hazardous power. Use only in a lab with supervision, limits and an emergency stop.

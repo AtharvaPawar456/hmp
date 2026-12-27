@@ -1,0 +1,42 @@
+category: hardware
+id: 75
+name: Smart RFID-Based Attendance and Access Management System
+abstract: >-
+  Paper registers and door keys are slow and easy to misuse. This system reads an RFID tag, checks it against a database, records the time as attendance and opens a servo lock for authorised users. An LCD shows the result and records can be viewed on a web page.
+applications:
+  - "School and college classrooms"
+  - "Office entry"
+  - "Laboratories and libraries"
+  - "Coaching centres"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Checks tags and syncs data"}
+  - {qty: "1", part: "RC522 RFID reader", purpose: "Reads tags"}
+  - {qty: "5", part: "RFID tag or card", purpose: "User identity"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Shows messages"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Operates the lock"}
+  - {qty: "1", part: "Buzzer", purpose: "Confirms scans"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the unit"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Can one student scan for another?"
+    a: "Yes, if cards are shared. Add fingerprint checking to prevent it."
+  - q: "Can I export attendance?"
+    a: "Records are in a database, and export can be added to the web page."
+  - q: "Does it work offline?"
+    a: "Scans can be stored and sent later if this is programmed."
+  - q: "How many users can it hold?"
+    a: "Far more than a class needs, as records live in the database."
+viva:
+  - q: "What does each tag hold?"
+    a: "A unique ID and a small memory."
+  - q: "How is attendance linked to a person?"
+    a: "The database maps each card ID to a user record."
+  - q: "What is the role of the backend API?"
+    a: "It receives data from the device, checks it and stores it in the database."
+  - q: "How do you get correct timestamps?"
+    a: "From the server clock or internet time."
+  - q: "Why is RFID alone weak security?"
+    a: "Low-cost cards can be copied or borrowed."
+  - q: "Why use I2C for the LCD?"
+    a: "It needs only two signal wires."
+included: [kit, report, support, viva-help]

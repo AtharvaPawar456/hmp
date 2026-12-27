@@ -1,0 +1,71 @@
+category: software
+id: 67
+name: Fake News Detector
+highlight: "Classify news articles and highlight the phrases that influenced the result."
+tags: [nlp, fake news detection, text classification, explainable ai, media literacy, transformers]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  False stories spread quickly on phones and social media. This project trains a text classifier on labelled news data to flag articles that look unreliable and highlights the words that pushed the result. It is a helper that asks people to check, not a judge of truth.
+applications:
+  - "Media literacy lessons"
+  - "Editors screening submissions"
+  - "Student research"
+  - "Reader tools that prompt checking"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "scikit-learn", purpose: "Baseline TF-IDF classifier"}
+  - {qty: "1", part: "Hugging Face Transformers", purpose: "Fine tuned model"}
+  - {qty: "1", part: "LIME or SHAP", purpose: "Explains predictions"}
+  - {qty: "1", part: "Flask or Streamlit", purpose: "Web app"}
+  - {qty: "1", part: "LIAR or a Kaggle fake news dataset", purpose: "Training data"}
+faq:
+  - q: "Can it tell what is true?"
+    a: "No. It flags writing patterns that match the training data. Verify with trusted sources."
+  - q: "Does it work for Indian news?"
+    a: "Only with suitable training data. Public datasets are mostly from elsewhere."
+  - q: "Do I need a GPU?"
+    a: "The baseline runs on a laptop. Fine tuning is faster with a free GPU notebook."
+  - q: "Can it give wrong flags?"
+    a: "Yes, so always read the article."
+viva:
+  - q: "What is TF-IDF?"
+    a: "A weight that is high for words frequent in one document but rare overall."
+  - q: "Why compare a baseline with a transformer?"
+    a: "To see whether the complex model really helps."
+  - q: "What is data leakage here?"
+    a: "The model learning the publisher's name instead of the content."
+  - q: "How do LIME and SHAP help?"
+    a: "They show which words pushed a prediction up or down."
+  - q: "Why is accuracy not enough?"
+    a: "Precision and recall show the cost of each error type."
+  - q: "What bias can a news dataset have?"
+    a: "Topic, source and time bias."
+  - q: "What is fine tuning?"
+    a: "Further training a pre-trained model on your data."
+included: [support, viva-help]
+description:
+  overview: "A classifier that flags articles to check and explains why."
+  features:
+    - "Paste text or a link you have access to"
+    - "Likely reliable or needs checking label with confidence"
+    - "Highlighted influential phrases"
+    - "Baseline and transformer comparison"
+    - "Flags articles to check, without claiming the truth"
+  tech: "Python, scikit-learn, Hugging Face Transformers, LIME or SHAP, public datasets such as LIAR and Streamlit or Flask."
+  steps:
+    - "Collect and clean labelled news"
+    - "Remove source names that leak labels"
+    - "Train a TF-IDF baseline"
+    - "Fine tune a transformer"
+    - "Add word level explanations"
+    - "Build the web page and report errors honestly"
+  learn:
+    - "Text classification"
+    - "Explainable AI"
+    - "Spotting data bias"
+    - "Honest reporting of limits"
+note: >-
+  This is a helper that flags articles to check. It is not a final judge of truth, so confirm claims with reliable sources.

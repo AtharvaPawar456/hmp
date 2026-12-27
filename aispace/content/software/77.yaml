@@ -1,0 +1,75 @@
+category: software
+id: 77
+name: Helmet and Number Plate Detection
+highlight: "Spot riders without helmets in traffic video and read the number plate."
+tags: [computer vision, helmet detection, number plate, yolo, ocr, traffic safety]
+difficulty: advanced
+time: "35-45 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [be, final-year]
+abstract: >-
+  Riding without a helmet is dangerous and hard to monitor by eye. This project detects two wheeler riders in video, checks for helmets and reads the number plate of those without one, saving a snapshot for review. Public datasets or your own footage are used and plate data is handled carefully.
+applications:
+  - "Road safety research"
+  - "Campus gate monitoring"
+  - "Traffic studies"
+  - "Object detection learning"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "YOLO model", purpose: "Detects riders, helmets and plates"}
+  - {qty: "1", part: "OpenCV", purpose: "Video processing"}
+  - {qty: "1", part: "EasyOCR or PaddleOCR", purpose: "Reads plates"}
+  - {qty: "1", part: "SQLite", purpose: "Event log"}
+  - {qty: "1", part: "Streamlit or Flask", purpose: "Review screen"}
+  - {qty: "1", part: "GPU or free cloud notebook", purpose: "Training"}
+  - {qty: "1", part: "Public helmet and licence plate datasets from Kaggle or Roboflow Universe", purpose: "Training data"}
+faq:
+  - q: "Does it issue fines?"
+    a: "No. It only flags events for a person to review."
+  - q: "Can it read every plate?"
+    a: "No. Blur, angle and non standard fonts cause errors."
+  - q: "Can I use road video I record?"
+    a: "Yes, with care for privacy and local rules."
+  - q: "Does it run in real time?"
+    a: "With a GPU and a small model, often yes."
+viva:
+  - q: "What is object detection?"
+    a: "Finding objects and their boxes in an image."
+  - q: "Why YOLO?"
+    a: "It is fast, detecting in one pass."
+  - q: "What is IoU?"
+    a: "Overlap between predicted and true boxes."
+  - q: "What is mAP?"
+    a: "Mean average precision, the usual detection score."
+  - q: "How is a helmet linked to a rider?"
+    a: "By position of boxes relative to the head and vehicle."
+  - q: "Why track objects across frames?"
+    a: "To record each rider once."
+  - q: "How should plate data be handled?"
+    a: "Keep only what is needed, restrict access and delete old records."
+  - q: "Why review by a person?"
+    a: "Detection and OCR can be wrong."
+included: [support, viva-help]
+description:
+  overview: "A video analyzer that flags riders without helmets for human review."
+  features:
+    - "Rider and helmet detection"
+    - "Plate detection and OCR"
+    - "Snapshot and time log"
+    - "Human review and correction"
+    - "Limited, deletable plate records"
+  tech: "Python, a YOLO detector, OpenCV, EasyOCR or PaddleOCR, SQLite and Streamlit or Flask."
+  steps:
+    - "Gather public datasets or own footage"
+    - "Train the detector"
+    - "Track riders across frames"
+    - "Crop and read plates"
+    - "Log events with review status"
+    - "Test in different conditions"
+  learn:
+    - "Object detection"
+    - "Tracking"
+    - "OCR"
+    - "Responsible handling of personal data"
+note: >-
+  Use public datasets or your own footage, keep plate data only as long as needed with limited access, and have a person verify every flag.

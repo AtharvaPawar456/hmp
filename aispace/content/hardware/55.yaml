@@ -1,0 +1,44 @@
+category: hardware
+id: 55
+name: BLE-Controlled Smart Car Using ESP32
+abstract: >-
+  This smart car is driven from a phone using Bluetooth Low Energy, which uses little power. An ESP32 receives the commands and drives four DC motors through an L298N driver, with LEDs showing its status. It is a solid starting platform for robotics and wireless control.
+applications:
+  - "Robotics and STEM learning"
+  - "Remote inspection prototypes"
+  - "Wireless control experiments"
+  - "A base for autonomous vehicle add-ons"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Receives BLE commands and controls motors"}
+  - {qty: "1", part: "L298N motor driver", purpose: "Drives the motors"}
+  - {qty: "4", part: "DC gear motor", purpose: "Drives the wheels"}
+  - {qty: "1", part: "4WD robot chassis with wheels", purpose: "Body of the car"}
+  - {qty: "1", part: "7.4 V Li-ion battery pack with protection", purpose: "Power source"}
+  - {qty: "1", part: "5 V buck converter", purpose: "Powers the ESP32"}
+  - {qty: "3", part: "LED", purpose: "Shows status"}
+  - {qty: "1", part: "Jumper wires and switch", purpose: "Connections"}
+faq:
+  - q: "Which app controls it?"
+    a: "A BLE terminal or controller app on your phone, or a simple custom app."
+  - q: "What is the range?"
+    a: "Usually around 10 m indoors."
+  - q: "Can it avoid obstacles?"
+    a: "Not in the basic build. An ultrasonic sensor can be added."
+  - q: "Does it need internet?"
+    a: "No."
+viva:
+  - q: "How is BLE different from classic Bluetooth?"
+    a: "BLE uses much less power and sends small packets of data."
+  - q: "What are services and characteristics in BLE?"
+    a: "Services group related data, and characteristics are the values that are read or written."
+  - q: "Which role does the ESP32 play here?"
+    a: "It is the peripheral or GATT server, and the phone is the central."
+  - q: "How do four motors connect to a two-channel L298N?"
+    a: "The two motors on each side are wired in parallel to one channel, within its current rating."
+  - q: "How does the car turn?"
+    a: "By differential drive, running the two sides at different speeds or directions."
+  - q: "Why should the car stop on disconnect?"
+    a: "Otherwise it would keep following the last command and could crash."
+  - q: "Why is there a voltage drop on the L298N?"
+    a: "Its transistor switches lose about 2 V, which is why a higher battery voltage is used."
+included: [kit, report, support, viva-help]

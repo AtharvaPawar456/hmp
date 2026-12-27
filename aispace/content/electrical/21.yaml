@@ -1,0 +1,47 @@
+category: electrical
+id: 21
+name: Smart IoT Earth Leakage Circuit Breaker with Auto Recloser
+abstract: >-
+  An earth leakage breaker protects people but stays off until someone resets it, which is a problem at remote pumps and unattended sites. This project detects leakage with a residual current transformer, trips a relay, notifies the user and recloses only after a safety check. It adds IoT monitoring and event logs.
+applications:
+  - "Homes"
+  - "Remote water pumps"
+  - "Farm installations"
+  - "Unattended equipment sites"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Logic and notification"}
+  - {qty: "1", part: "Residual current transformer", purpose: "Senses leakage current"}
+  - {qty: "1", part: "Signal conditioning circuit with op-amp", purpose: "Makes the signal readable"}
+  - {qty: "1", part: "Relay or contactor", purpose: "Disconnects the load"}
+  - {qty: "1", part: "Isolated SMPS module", purpose: "Powers the electronics"}
+  - {qty: "3", part: "Indicator LED", purpose: "Shows status"}
+  - {qty: "1", part: "Push button", purpose: "Manual reset and test"}
+  - {qty: "1", part: "MCB", purpose: "Overcurrent protection"}
+  - {qty: "1", part: "Insulated enclosure", purpose: "Safety"}
+faq:
+  - q: "Can it replace a certified RCCB at home?"
+    a: "No. Keep a certified device installed. This is a learning prototype."
+  - q: "Will it keep reclosing on a real fault?"
+    a: "No. It should lock out after a set number of attempts."
+  - q: "Can I control it from my phone?"
+    a: "Yes, through a Blynk or MQTT dashboard."
+  - q: "How is it tested safely?"
+    a: "With a supervised test resistor that creates a small leakage inside an enclosed setup."
+viva:
+  - q: "What is earth leakage current?"
+    a: "Current that escapes to earth instead of returning on the neutral."
+  - q: "How does a residual current transformer detect it?"
+    a: "Live and neutral pass through one core. Equal currents cancel, and any difference induces a signal."
+  - q: "What trip level protects people?"
+    a: "30 mA is the usual value for personal protection."
+  - q: "What is the difference between an MCB and an RCCB?"
+    a: "An MCB protects against overload and short circuit, and an RCCB against leakage."
+  - q: "Why must reclosing be limited?"
+    a: "Repeatedly energising a persistent fault can cause shock or fire."
+  - q: "Why is an isolated supply needed?"
+    a: "So the low-voltage electronics are separated from mains."
+  - q: "How fast should it trip?"
+    a: "Within tens of milliseconds for protection, which a relay-based prototype must measure and report."
+included: [kit, report, support, viva-help]
+safety: >-
+  This works with 230 V mains and deliberately creates leakage during tests. Do it only in an electrical lab with qualified supervision and a certified RCCB upstream.

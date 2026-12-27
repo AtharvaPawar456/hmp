@@ -1,0 +1,41 @@
+category: hardware
+id: 73
+name: IoT-Based Noise Pollution Monitoring System
+abstract: >-
+  Noise harms sleep, study and health but is rarely measured. This monitor reads a sound sensor with an ESP32, shows the noise level on an OLED screen and logs it to the cloud so that noisy places and times can be found. Levels are estimates unless calibrated against a sound level meter.
+applications:
+  - "Roadside and traffic noise studies"
+  - "Schools and libraries"
+  - "Hospital silent zones"
+  - "Smart city noise mapping"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Samples and uploads data"}
+  - {qty: "1", part: "Sound sensor or microphone amplifier module", purpose: "Captures sound"}
+  - {qty: "1", part: "SSD1306 OLED display", purpose: "Shows noise level"}
+  - {qty: "3", part: "LED", purpose: "Indicates quiet, moderate or loud"}
+  - {qty: "1", part: "Buzzer", purpose: "Optional warning"}
+  - {qty: "1", part: "5 V power supply or power bank", purpose: "Power"}
+  - {qty: "1", part: "Breadboard or PCB and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Is the decibel value accurate?"
+    a: "Only after calibration with a reference meter, and even then it is approximate."
+  - q: "Does it record conversations?"
+    a: "No. It stores only the level."
+  - q: "Can it run on a power bank?"
+    a: "Yes."
+  - q: "Where should I place it?"
+    a: "Away from fans and wind, at about head height."
+viva:
+  - q: "What is a decibel?"
+    a: "A logarithmic unit comparing a sound pressure with a reference level."
+  - q: "Why is a peak reading not enough?"
+    a: "Loudness is better described by an average over a time window, such as the RMS value."
+  - q: "How do you calibrate the sensor?"
+    a: "Compare readings with a sound level meter at several levels and fit a curve."
+  - q: "What is A-weighting?"
+    a: "A filter that matches measurement to the sensitivity of human hearing."
+  - q: "Why prefer an analog output module?"
+    a: "A digital output only says whether a threshold was crossed."
+  - q: "What levels can harm hearing?"
+    a: "Long exposure above about 85 dB."
+included: [kit, report, support, viva-help]

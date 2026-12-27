@@ -1,0 +1,42 @@
+category: electrical
+id: 52
+name: Grid-Tied Three-Phase Inverter
+abstract: >-
+  Solar and wind plants feed the grid through inverters that must stay in step with it. This simulation builds a three-phase inverter with LCL filter, uses a PLL for synchronisation and dq current control for real and reactive power, and studies harmonics and voltage sags.
+applications:
+  - "Solar PV inverters"
+  - "Wind power converters"
+  - "Battery grid interfaces"
+  - "Grid code study"
+bom:
+  - {qty: "1", part: "Computer", purpose: "Runs simulations"}
+  - {qty: "1", part: "MATLAB with Simulink", purpose: "Modelling"}
+  - {qty: "1", part: "PLECS or Simscape Electrical", purpose: "Power stage models"}
+  - {qty: "1", part: "Grid and LCL filter model", purpose: "System under study"}
+  - {qty: "1", part: "FFT analysis tool", purpose: "THD check"}
+  - {qty: "1", part: "DSP C code tool (optional)", purpose: "Controller code"}
+faq:
+  - q: "Is there hardware?"
+    a: "No. It is a simulation project, with an optional lab inverter and DSP."
+  - q: "Can I connect my own inverter to the grid?"
+    a: "No. Grid connection needs certified equipment and utility approval."
+  - q: "Which basics are needed?"
+    a: "Three-phase systems and control theory."
+  - q: "Is it suitable for postgraduate work?"
+    a: "Yes."
+viva:
+  - q: "What is a PLL for?"
+    a: "It estimates grid voltage angle and frequency for synchronisation."
+  - q: "Why use an LCL filter?"
+    a: "It reduces switching harmonics with smaller inductors than an L filter."
+  - q: "What problem does LCL bring?"
+    a: "Resonance, which needs passive or active damping."
+  - q: "How are active and reactive power controlled?"
+    a: "With the d and q axis currents respectively, when aligned to grid voltage."
+  - q: "Why is the DC link voltage important?"
+    a: "It must exceed the peak line voltage for proper injection."
+  - q: "What THD limit is usual for injected current?"
+    a: "Below 5 percent, as in common grid standards."
+  - q: "What is low voltage ride through?"
+    a: "Staying connected and supporting the grid during a short voltage dip."
+included: [report, support, viva-help]

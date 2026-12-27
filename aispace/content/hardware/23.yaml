@@ -1,0 +1,48 @@
+category: hardware
+id: 23
+name: Transmission Line Fault Detection
+abstract: >-
+  A broken or shorted power line can be dangerous and may take long to locate. This model detects faults on a simulated transmission line, cuts off the supply automatically, shows where the fault is and alerts a server. Voltage and current are monitored and logged for later study. It suits electrical and electronics final-year students.
+applications:
+  - "Teaching power system protection"
+  - "Models of rural distribution line monitoring"
+  - "Fault location studies"
+  - "Smart grid demonstrations"
+bom:
+  - {qty: "1", part: "Arduino Uno or ESP32", purpose: "Reads the line and controls the relay"}
+  - {qty: "1", part: "Relay module", purpose: "Disconnects the supply on a fault"}
+  - {qty: "3", part: "AC bulb with holder", purpose: "Acts as the load on the line"}
+  - {qty: "1", part: "ZMPT101B voltage sensor module", purpose: "Measures line voltage"}
+  - {qty: "1", part: "ACS712 current sensor module", purpose: "Measures line current"}
+  - {qty: "6", part: "Resistor set", purpose: "Represents line sections for fault location"}
+  - {qty: "3", part: "Fault simulation switch", purpose: "Creates faults at chosen points"}
+  - {qty: "1", part: "LCD 16x2 with I2C adapter", purpose: "Shows readings and fault position"}
+  - {qty: "1", part: "Buzzer", purpose: "Gives a local alarm"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the electronics"}
+faq:
+  - q: "Is this connected to a real transmission line?"
+    a: "No. It is a bench model that imitates line faults on a small scale."
+  - q: "How is fault location found?"
+    a: "Each section of the model has known resistance, so the measured value points to the faulty section."
+  - q: "Does the alert need internet?"
+    a: "The server alert needs a network. Local cut-off and alarm work without it."
+  - q: "Is it safe to build at home?"
+    a: "The bulb circuit uses mains voltage, so build and test it only with a qualified adult or lab supervisor."
+viva:
+  - q: "Which types of faults occur on lines?"
+    a: "Line to ground, line to line, double line to ground, three phase faults and open circuits."
+  - q: "Which fault is most common?"
+    a: "The single line to ground fault."
+  - q: "Why cut off the supply quickly?"
+    a: "To prevent equipment damage, fire and electric shock."
+  - q: "How does the ACS712 measure current?"
+    a: "It uses the Hall effect, giving an output voltage proportional to current with electrical isolation."
+  - q: "How are real line faults located?"
+    a: "By impedance-based relays or travelling wave methods that estimate distance."
+  - q: "What is the role of the relay?"
+    a: "It opens the circuit when the controller detects current or voltage outside limits."
+  - q: "How is a fault different from an overload?"
+    a: "A fault is an abnormal path or break with a sudden change, while an overload is excess load current over time."
+included: [kit, report, support, viva-help]
+safety: >-
+  This build uses 230 V mains. Keep all live parts enclosed, never touch the circuit while powered and work only under qualified supervision.

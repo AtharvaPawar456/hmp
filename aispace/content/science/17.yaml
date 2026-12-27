@@ -1,0 +1,47 @@
+category: science
+id: 17
+name: Wind Turbine Model Generating Electricity
+abstract: >-
+  Wind can make electricity. In this model, blades cut from a plastic bottle turn a small DC motor that works as a generator and lights LEDs. Students change the fan speed and blade angle and measure the voltage.
+applications:
+  - "Science exhibitions"
+  - "Renewable energy lessons"
+  - "Fair test experiments on blade design"
+  - "Model of a wind farm"
+bom:
+  - {qty: "1", part: "DC hobby motor (3 V to 12 V)", purpose: "Works as the generator"}
+  - {qty: "1", part: "2 litre plastic bottle", purpose: "Makes three blades"}
+  - {qty: "1", part: "Bottle cap hub", purpose: "Holds the blades"}
+  - {qty: "1", part: "PVC pipe or cardboard tube", purpose: "Tower"}
+  - {qty: "1", part: "Wooden or cardboard base", purpose: "Stand"}
+  - {qty: "2", part: "Red LED", purpose: "Shows electricity"}
+  - {qty: "1", part: "Wire set", purpose: "Connections"}
+  - {qty: "1", part: "Multimeter", purpose: "Measures voltage"}
+  - {qty: "1", part: "Table fan", purpose: "Source of wind"}
+faq:
+  - q: "Why do the LEDs not glow?"
+    a: "The motor may turn too slowly. A red LED needs about 2 V. Try a faster fan or change the blade angle."
+  - q: "Can it charge a phone?"
+    a: "No. The power is very small."
+  - q: "Will it work with natural wind?"
+    a: "In a strong breeze it may spin, but a fan gives steady results."
+  - q: "How long does it take?"
+    a: "Four to five hours."
+viva:
+  - q: "How does a motor make electricity?"
+    a: "When its coil turns in a magnetic field, a voltage is induced."
+  - q: "Which energy change takes place?"
+    a: "Wind's motion energy becomes electrical energy, and then light."
+  - q: "Why does voltage rise with wind speed?"
+    a: "The motor spins faster, so the magnetic flux changes faster."
+  - q: "Why connect two LEDs in opposite directions?"
+    a: "So one of them lights whichever way the motor turns."
+  - q: "How does blade angle matter?"
+    a: "It changes how much the wind pushes to turn the hub."
+  - q: "Why use three blades?"
+    a: "They give smooth, balanced rotation."
+  - q: "Why is wind energy useful?"
+    a: "It is renewable and does not produce smoke while running."
+included: [support, viva-help]
+safety: >-
+  An adult should cut the blades and use the glue gun. Keep fingers away from the spinning blades and the fan.

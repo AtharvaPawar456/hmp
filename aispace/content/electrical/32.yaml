@@ -1,0 +1,42 @@
+category: electrical
+id: 32
+name: STATCOM for Power Quality Improvement
+abstract: >-
+  Voltage on weak buses sags and swells as loads change. A STATCOM uses a voltage source converter to inject or absorb reactive power quickly. This simulation builds the converter, controls current in the dq frame and shows voltage regulation, power factor and harmonics.
+applications:
+  - "Weak grid voltage support"
+  - "Arc furnace and fluctuating load compensation"
+  - "Wind and solar plant integration study"
+  - "FACTS devices research"
+bom:
+  - {qty: "1", part: "Computer", purpose: "Runs the simulation"}
+  - {qty: "1", part: "MATLAB", purpose: "Modelling software"}
+  - {qty: "1", part: "Simulink", purpose: "Block diagram simulation"}
+  - {qty: "1", part: "Simscape Electrical", purpose: "Power electronic components"}
+  - {qty: "1", part: "Test bus and load model", purpose: "System under study"}
+  - {qty: "1", part: "FFT analysis tool in Simulink", purpose: "Harmonic check"}
+faq:
+  - q: "Is there a hardware model?"
+    a: "The project is simulation based. A small lab converter is optional."
+  - q: "Is MATLAB required?"
+    a: "Yes, it is the tool used here."
+  - q: "How is it different from a capacitor bank?"
+    a: "It responds faster and can both supply and absorb reactive power smoothly."
+  - q: "Is control theory needed?"
+    a: "Basic PI control and dq transformation are used."
+viva:
+  - q: "What is a STATCOM?"
+    a: "A shunt connected converter that exchanges reactive current with the grid."
+  - q: "How does it supply reactive power?"
+    a: "By making its output voltage higher than the bus voltage, and it absorbs by making it lower."
+  - q: "Why use the dq frame?"
+    a: "AC quantities become DC, so PI controllers can track them."
+  - q: "What is a PLL for?"
+    a: "To track the grid voltage angle for synchronisation."
+  - q: "Why is the DC link voltage controlled?"
+    a: "The capacitor must stay charged to cover converter losses and give the output voltage."
+  - q: "How does a STATCOM compare with an SVC?"
+    a: "A STATCOM is faster and keeps more current output at low voltage."
+  - q: "How are harmonics reduced?"
+    a: "By PWM switching and filter inductance, checked with THD."
+included: [report, support, viva-help]

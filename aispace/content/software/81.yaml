@@ -1,0 +1,70 @@
+category: software
+id: 81
+name: Yoga and Gym Posture Corrector
+highlight: "Use pose estimation to count repetitions and point out wrong form."
+tags: [computer vision, pose estimation, fitness, yoga, mediapipe, real time]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Without a trainer, it is easy to do an exercise the wrong way. This app tracks body joints from a camera, measures joint angles, counts repetitions and gives simple form hints for chosen exercises and yoga poses. It is a practice aid and not a medical tool.
+applications:
+  - "Home workouts"
+  - "Yoga practice"
+  - "Gym training aid"
+  - "Pose estimation study"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "MediaPipe Pose", purpose: "Body landmarks"}
+  - {qty: "1", part: "OpenCV", purpose: "Video"}
+  - {qty: "1", part: "NumPy", purpose: "Angle calculation"}
+  - {qty: "1", part: "Streamlit or a web app", purpose: "Interface"}
+  - {qty: "1", part: "Webcam or phone camera", purpose: "Input"}
+  - {qty: "1", part: "Yoga pose image dataset from Kaggle", purpose: "Pose reference"}
+faq:
+  - q: "Which exercises does it cover?"
+    a: "A chosen set such as squat, curl, push up and some yoga poses."
+  - q: "Can it prevent injury?"
+    a: "No. It gives hints only. Stop if you feel pain."
+  - q: "Where should the camera be?"
+    a: "At a distance showing your full body, often from the side."
+  - q: "Is video uploaded?"
+    a: "It can run fully on your device."
+viva:
+  - q: "What is pose estimation?"
+    a: "Finding body joint positions in an image."
+  - q: "How is a joint angle found?"
+    a: "From three joint points using vectors."
+  - q: "How are repetitions counted?"
+    a: "By a state that changes as the angle crosses two limits."
+  - q: "Why use two limits?"
+    a: "To avoid double counting from small shakes."
+  - q: "Why does camera angle matter?"
+    a: "A 2D view can hide or distort joint angles."
+  - q: "How is a yoga pose checked?"
+    a: "By comparing angles with a reference within a tolerance."
+  - q: "What are limitations?"
+    a: "Loose clothes, poor light and body parts hidden from view."
+included: [support, viva-help]
+description:
+  overview: "A camera based exercise counter and form guide."
+  features:
+    - "Live skeleton overlay"
+    - "Repetition counter"
+    - "Form hints from joint angles"
+    - "Pose match score for yoga"
+    - "Session history"
+  tech: "Python, MediaPipe Pose, OpenCV, NumPy and Streamlit or a web app."
+  steps:
+    - "Capture video and detect landmarks"
+    - "Compute joint angles"
+    - "Write counting logic for each exercise"
+    - "Add form rules"
+    - "Build the interface"
+    - "Test with different people and views"
+  learn:
+    - "Pose estimation"
+    - "Vector geometry"
+    - "State machines"
+    - "User feedback design"

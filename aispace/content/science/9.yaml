@@ -1,0 +1,44 @@
+category: science
+id: 9
+name: Electric Circuit Quiz Board
+abstract: >-
+  Can a bulb tell you that your answer is right? This quiz board has questions on one side and answers on the other, joined by hidden wires. When you touch the correct pair with two probe wires, the circuit closes and the bulb glows.
+applications:
+  - "Science exhibitions"
+  - "Classroom quiz games"
+  - "Lessons on electric circuits"
+  - "Revision of any subject"
+bom:
+  - {qty: "1", part: "Thick cardboard sheet", purpose: "The board"}
+  - {qty: "12", part: "Brass paper fastener", purpose: "Touch points"}
+  - {qty: "1", part: "Insulated copper wire (2 m)", purpose: "Hidden connections"}
+  - {qty: "2", part: "AA cell with holder", purpose: "Power supply"}
+  - {qty: "1", part: "Torch bulb with holder or LED with 100 ohm resistor", purpose: "Shows a correct answer"}
+  - {qty: "2", part: "Probe wire", purpose: "Used to touch the points"}
+  - {qty: "1", part: "Tape roll", purpose: "Fixes wires"}
+  - {qty: "1", part: "Set of sketch pens", purpose: "Writes questions and answers"}
+faq:
+  - q: "Is it safe?"
+    a: "Yes. It uses two small cells. Never connect it to a wall socket."
+  - q: "Can I change the questions?"
+    a: "Yes, write new cards. Change the wiring if the matching order changes."
+  - q: "The bulb does not glow. What should I check?"
+    a: "The cells, the loose ends and whether the LED is the right way round."
+  - q: "Which subjects can it be used for?"
+    a: "Any subject with question and answer pairs."
+viva:
+  - q: "What is a closed circuit?"
+    a: "A complete path, so current can flow."
+  - q: "Why does the bulb glow only for the right answer?"
+    a: "Only the correct pair is joined by a wire at the back."
+  - q: "Why must the wires be insulated?"
+    a: "So that wires do not touch each other and make wrong connections."
+  - q: "What gives the power?"
+    a: "The cells."
+  - q: "Name a conductor and an insulator used here."
+    a: "Copper wire is a conductor and its plastic cover is an insulator."
+  - q: "What happens if one wire is broken?"
+    a: "That answer will not light the bulb."
+included: [support, viva-help]
+safety: >-
+  Use only AA cells, never mains electricity. Ask an adult to help with scissors and stripping wire.

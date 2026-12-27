@@ -1,0 +1,45 @@
+category: hardware
+id: 49
+name: Smart Touchless Water Dispenser
+abstract: >-
+  Touching public taps spreads germs and taps left open waste water. This model dispenses water when an IR sensor sees a hand, running a small pump through a relay for a fixed time, with LED and buzzer feedback. It is an easy, hygienic automation project for diploma and engineering students.
+applications:
+  - "Hand washing stations"
+  - "Hospitals and clinics"
+  - "School and office water points"
+  - "Kitchen sinks"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Controls the pump"}
+  - {qty: "1", part: "IR sensor module", purpose: "Detects the hand"}
+  - {qty: "1", part: "5 V mini water pump", purpose: "Dispenses water"}
+  - {qty: "1", part: "5 V relay module", purpose: "Switches the pump"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Gives feedback"}
+  - {qty: "2", part: "LED", purpose: "Shows ready and running"}
+  - {qty: "1", part: "9 V battery or power adapter", purpose: "Powers the system"}
+  - {qty: "1", part: "Water tubing and container", purpose: "Carries and stores water"}
+  - {qty: "1", part: "Cardboard body", purpose: "Holds the parts"}
+faq:
+  - q: "How long does it pour?"
+    a: "The design uses a fixed time of 30 seconds per trigger, which you can change in the code."
+  - q: "Can it be used for drinking water?"
+    a: "The student model is for demonstration. Drinking water needs food-safe parts."
+  - q: "Does sunlight affect it?"
+    a: "Strong sunlight can disturb IR sensors, so use it indoors."
+  - q: "Can it connect to a real tap?"
+    a: "That needs a solenoid valve and proper plumbing instead of the mini pump."
+viva:
+  - q: "How does the IR sensor detect a hand?"
+    a: "The hand reflects infrared light from the emitter back to the receiver."
+  - q: "Why is a relay or transistor needed for the pump?"
+    a: "The pump needs more current than an Arduino pin can give."
+  - q: "Why use a fixed dispensing time?"
+    a: "To limit water use and prevent overflow."
+  - q: "What is a flyback diode for?"
+    a: "It absorbs the voltage spike when the motor is switched off."
+  - q: "Why add a gap between triggers?"
+    a: "To avoid continuous pouring from a hand or object left in front."
+  - q: "How could you stop when the hand is removed?"
+    a: "Keep the pump on only while the sensor still detects, with a maximum time limit."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep water away from the electronics and power source.

@@ -1,0 +1,42 @@
+category: hardware
+id: 63
+name: Smart Agricultural Weather Prediction and Decision Support System
+abstract: >-
+  Farmers lose water and crops when weather changes without warning. This system records temperature, humidity, air pressure and rain with an ESP32, sends them to the cloud and uses the trend to suggest irrigation timing and warn of rain. Its short-term estimates support, and do not replace, official forecasts.
+applications:
+  - "Irrigation planning in fields and greenhouses"
+  - "Early warning of rain for crop protection"
+  - "Agricultural research stations"
+  - "College weather and data projects"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Collects and uploads data"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Temperature and humidity"}
+  - {qty: "1", part: "BMP280 sensor", purpose: "Air pressure"}
+  - {qty: "1", part: "Raindrop sensor module", purpose: "Detects rain"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Shows readings"}
+  - {qty: "1", part: "5 V power adapter", purpose: "Powers the station"}
+  - {qty: "1", part: "Ventilated weatherproof box", purpose: "Protects the sensors"}
+  - {qty: "1", part: "Jumper wires and PCB", purpose: "Assembly"}
+faq:
+  - q: "How far ahead can it predict?"
+    a: "Only short-term trends of a few hours, from local readings."
+  - q: "Does it replace the weather department forecast?"
+    a: "No. Use both."
+  - q: "Can it run on solar power?"
+    a: "Yes, with a panel, battery and charge circuit added."
+  - q: "Which dashboard is used?"
+    a: "ThingSpeak or Blynk, with MQTT supported."
+viva:
+  - q: "What does a falling air pressure suggest?"
+    a: "Unsettled weather or rain may be approaching."
+  - q: "How can a prediction be made from sensors?"
+    a: "By looking at trends and rules, or training a model on recorded data."
+  - q: "Why should a BMP280 reading be corrected for altitude?"
+    a: "Pressure falls with height, so comparisons need sea level values."
+  - q: "What is dew point?"
+    a: "The temperature at which air becomes saturated and water condenses."
+  - q: "How does the system advise irrigation?"
+    a: "It delays watering if rain is likely and suggests it in hot, dry conditions."
+  - q: "Why should temperature sensors be shaded?"
+    a: "Direct sunlight heats them and gives false readings."
+included: [kit, report, support, viva-help]

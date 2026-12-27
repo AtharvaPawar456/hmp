@@ -1,0 +1,45 @@
+category: hardware
+id: 57
+name: AI-Based Smart Medicine Reminder and Dispensing System
+abstract: >-
+  Missing or doubling a dose is common among elderly people. This system keeps accurate time with a DS3231 clock, sounds an alert, shows the reminder on an LCD and releases the dose with servo motors, while caregivers follow adherence through an IoT cloud. The core is scheduled control, and smart analysis of the records can be added. It is a prototype, not a medical device.
+applications:
+  - "Elderly care homes"
+  - "Home care for long-term illnesses"
+  - "Caregiver monitoring of medicine routines"
+  - "Healthcare IoT prototyping"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls scheduling and cloud link"}
+  - {qty: "1", part: "DS3231 RTC module", purpose: "Keeps accurate time"}
+  - {qty: "2", part: "SG90 servo motor", purpose: "Releases doses"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Shows medicine and time"}
+  - {qty: "1", part: "5 V active buzzer", purpose: "Sounds the reminder"}
+  - {qty: "1", part: "4x4 matrix keypad", purpose: "Sets times locally"}
+  - {qty: "1", part: "5 V 2 A power adapter", purpose: "Powers the system"}
+  - {qty: "1", part: "3D printed or hand-made dispenser body", purpose: "Holds the medicine"}
+  - {qty: "1", part: "Jumper wires", purpose: "Connections"}
+faq:
+  - q: "Where is the AI used?"
+    a: "Dose timing follows the schedule you set. Analysing missed-dose patterns is the place to add machine learning, so ask what is included before you choose the project."
+  - q: "Can it work without Wi-Fi?"
+    a: "Reminders run from the onboard clock. Cloud monitoring needs Wi-Fi."
+  - q: "Can I use it for a real patient?"
+    a: "Only as an aid with a caregiver checking. It is not certified."
+  - q: "How many medicines can it hold?"
+    a: "It depends on the number of compartments you build."
+viva:
+  - q: "Why use a DS3231 instead of the ESP32 timer?"
+    a: "It is temperature compensated and runs on a coin cell during power cuts."
+  - q: "Which interface do the RTC and LCD use?"
+    a: "I2C, sharing the same two lines with different addresses."
+  - q: "How are schedules stored?"
+    a: "In non-volatile memory so that they survive a restart."
+  - q: "How is adherence recorded?"
+    a: "By logging each dose event and whether it was acknowledged."
+  - q: "What can go wrong with servo dispensing?"
+    a: "Pills may jam or two may fall, so compartment design and checking are important."
+  - q: "How could AI be applied?"
+    a: "A model could learn which doses are often missed and adjust reminders, using enough real data."
+  - q: "What privacy issue exists?"
+    a: "Medicine records are personal health data and must be protected and shared only with consent."
+included: [kit, report, support, viva-help]

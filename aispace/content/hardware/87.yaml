@@ -1,0 +1,45 @@
+category: hardware
+id: 87
+name: AI-Based Smart Traffic Signal Control System for Congestion Management
+abstract: >-
+  Fixed timer signals keep drivers waiting at empty lanes. This model estimates how crowded each lane is using IR and ultrasonic sensors with a camera and lightweight AI, then gives busier lanes a longer green time. Traffic data goes to the cloud for analysis.
+applications:
+  - "Urban intersection studies"
+  - "Smart city planning demonstrations"
+  - "Traffic data analytics"
+  - "Embedded AI learning"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls the signals"}
+  - {qty: "1", part: "OV2640 camera module (ESP32-CAM)", purpose: "Views the lanes"}
+  - {qty: "4", part: "IR sensor", purpose: "Detects vehicles"}
+  - {qty: "2", part: "HC-SR04 ultrasonic sensor", purpose: "Measures queue presence"}
+  - {qty: "12", part: "LED (red, yellow and green)", purpose: "Four signal heads"}
+  - {qty: "12", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "Shift register or port expander", purpose: "Adds output pins"}
+  - {qty: "1", part: "5 V power supply", purpose: "Power"}
+  - {qty: "1", part: "Road junction model with toy cars", purpose: "Demonstration setup"}
+faq:
+  - q: "Can it control real traffic lights?"
+    a: "No. It is a scale model for study."
+  - q: "Where does the AI run?"
+    a: "Heavy image processing with OpenCV usually runs on a laptop, and small models can run on the board."
+  - q: "What if one lane is always busy?"
+    a: "A maximum green time keeps other lanes from waiting forever."
+  - q: "How do you compare it with fixed timers?"
+    a: "Run the same traffic pattern with both and compare waiting times."
+viva:
+  - q: "What is adaptive signal control?"
+    a: "Changing green times according to measured traffic."
+  - q: "How is vehicle density estimated?"
+    a: "From the number of sensors blocked or vehicles counted in the camera image."
+  - q: "Why are minimum and maximum green times needed?"
+    a: "For safety and fairness to every lane and pedestrians."
+  - q: "Why is the yellow interval important?"
+    a: "It warns drivers and gives time to stop safely."
+  - q: "What must never happen in signal logic?"
+    a: "Two conflicting directions showing green together."
+  - q: "What limits camera based counting?"
+    a: "Night, rain, glare and vehicles hiding each other."
+  - q: "How could emergency vehicles be handled?"
+    a: "With RFID or a siren or GPS signal giving priority."
+included: [kit, report, support, viva-help]

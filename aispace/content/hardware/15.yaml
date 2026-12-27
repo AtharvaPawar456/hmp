@@ -1,0 +1,48 @@
+category: hardware
+id: 15
+name: Smart Pill Reminder and Automatic Medicine Dispensing System
+abstract: >-
+  Many elderly people and patients forget medicines or take the wrong one. This device holds a week of medicines in separate day and time compartments, rotates to the correct one at the scheduled time, opens only that lid and alerts the user with light and sound. A button press confirms collection, and schedules are set from a mobile app. It is a learning prototype, not a certified medical device.
+applications:
+  - "Daily medicine management for elderly people"
+  - "Home care for long-term illnesses"
+  - "Assisted living homes"
+  - "Healthcare product prototyping"
+  - "Embedded and IoT teaching"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Controls motors, LEDs, buzzer and button"}
+  - {qty: "1", part: "ESP32 development board", purpose: "Syncs the schedule with the server and app"}
+  - {qty: "2", part: "Servo motor", purpose: "One rotates the container and one opens the lid"}
+  - {qty: "1", part: "DS3231 real-time clock module", purpose: "Keeps time even without internet"}
+  - {qty: "1", part: "Circular compartment container with clear cover", purpose: "Holds the week's medicines"}
+  - {qty: "2", part: "LED", purpose: "Shows the medicine-ready alert"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Sounds the reminder"}
+  - {qty: "1", part: "Push button", purpose: "Records that medicine was collected"}
+  - {qty: "1", part: "Rechargeable lithium battery with charging and protection circuit", purpose: "Backup power"}
+  - {qty: "1", part: "5 V regulator", purpose: "Supplies the servos and boards"}
+  - {qty: "1", part: "Custom or zero PCB", purpose: "Mounts the electronics neatly"}
+faq:
+  - q: "Can this replace a nurse or doctor?"
+    a: "No. It is a reminder and organiser prototype. Medicines and timings must come from a doctor."
+  - q: "Does it know whether the pill was actually swallowed?"
+    a: "No. It records only that the user pressed the acknowledgement button."
+  - q: "Who fills the compartments?"
+    a: "The user or a caregiver loads them once a week."
+  - q: "Will it remind me if Wi-Fi is off?"
+    a: "The saved schedule can still run from the onboard clock. Changes from the app need a connection."
+viva:
+  - q: "Why are two microcontrollers used?"
+    a: "The Arduino Nano handles real-time motor and alert control, while the ESP32 handles wireless communication."
+  - q: "How do the two boards communicate?"
+    a: "Usually over a serial link, with a level shifter or divider because the Nano uses 5 V and the ESP32 uses 3.3 V."
+  - q: "Why use a real-time clock module?"
+    a: "It keeps accurate time through power cuts and internet outages, so doses are not missed."
+  - q: "How is the correct compartment selected?"
+    a: "Each day and time slot has a calibrated servo angle that is looked up from the schedule."
+  - q: "What limits a normal servo in this design?"
+    a: "Most turn only about 180 degrees, so gearing, a 360 degree positional servo or a stepper is needed for a full circle."
+  - q: "What happens if the user does not press the button?"
+    a: "The alert continues for a set period and the dose can be marked as missed."
+  - q: "What safety concern does a medicine device have?"
+    a: "Wrong dispensing can harm the patient, so loading must be checked and the device must not be the only safeguard."
+included: [kit, report, support, viva-help]

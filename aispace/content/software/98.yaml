@@ -1,0 +1,67 @@
+category: software
+id: 98
+name: Recipe Suggester from Ingredients
+highlight: "Recommend dishes from the ingredients you have in the kitchen."
+tags: [recommendation system, recipes, ingredients, text similarity, food, web app]
+difficulty: beginner
+time: "15-25 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Deciding what to cook with what is at home can be hard. This app takes a list of ingredients, finds recipes that use most of them and shows what is missing. Filters for vegetarian food and cooking time make the list more useful.
+applications:
+  - "Home cooking apps"
+  - "Reducing food waste"
+  - "Hostel and student kitchens"
+  - "Learning text matching"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Recipe data"}
+  - {qty: "1", part: "scikit-learn TF-IDF", purpose: "Ingredient matching"}
+  - {qty: "1", part: "Flask or Streamlit", purpose: "Interface"}
+  - {qty: "1", part: "SQLite", purpose: "Saved favourites"}
+  - {qty: "1", part: "Kaggle Indian food recipes dataset", purpose: "Recipes"}
+faq:
+  - q: "Does it work with Indian ingredient names?"
+    a: "Yes, with a synonym list such as jeera for cumin."
+  - q: "Can it detect ingredients from a photo?"
+    a: "Not in this version. That is an extension."
+  - q: "Are recipes safe for allergies?"
+    a: "Check ingredients yourself. The filter may miss items."
+  - q: "Can I save favourites?"
+    a: "Yes."
+viva:
+  - q: "How is a recipe scored?"
+    a: "By how many of its ingredients you have and their weight."
+  - q: "What is TF-IDF doing here?"
+    a: "Giving rare ingredients more weight than common ones such as salt."
+  - q: "What is Jaccard similarity?"
+    a: "Shared items divided by all items in two lists."
+  - q: "Why clean ingredient text?"
+    a: "Quantities and spellings stop matches."
+  - q: "How are filters applied?"
+    a: "By removing recipes that do not meet them."
+  - q: "What is a limitation?"
+    a: "It does not know quantities you have."
+included: [support, viva-help]
+description:
+  overview: "A recipe finder that starts from what is in your kitchen."
+  features:
+    - "Ingredient entry with suggestions"
+    - "Best match recipes"
+    - "Missing items list"
+    - "Vegetarian and time filters"
+    - "Favourites"
+  tech: "Python, pandas, scikit-learn, SQLite and Flask or Streamlit."
+  steps:
+    - "Get and clean recipe data"
+    - "Normalize ingredient names"
+    - "Build the matching score"
+    - "Add filters"
+    - "Make the interface"
+    - "Test with real kitchen lists"
+  learn:
+    - "Text cleaning"
+    - "Similarity scoring"
+    - "Ranking"
+    - "Web app basics"

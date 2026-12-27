@@ -1,0 +1,41 @@
+category: craft
+id: 62
+name: Pipe Cleaner Mini Fish
+abstract: >-
+  A whole school of fish can be made from a few pipe cleaners. You wrap a coil around one finger, pinch it into an oval, spread the ends into a tail and glue on eyes.
+applications:
+  - "Ocean scene display"
+  - "Magnet fishing game"
+  - "Quick craft for young children"
+  - "Party decorations"
+bom:
+  - {qty: "6", part: "Bright coloured pipe cleaner", purpose: "Fish bodies"}
+  - {qty: "12", part: "Small googly eye", purpose: "Eyes"}
+  - {qty: "1", part: "Craft glue", purpose: "Fixes the eyes"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+  - {qty: "1", part: "Blue chart paper", purpose: "Ocean background"}
+faq:
+  - q: "How fast can one fish be made?"
+    a: "A few minutes."
+  - q: "Can I make a fishing game?"
+    a: "Yes. Glue a small magnet on each fish and tie another to a stick."
+  - q: "Is it suitable for class 1?"
+    a: "Yes, with help for cutting and gluing."
+  - q: "How many fish can I make?"
+    a: "About one from each pipe cleaner."
+viva:
+  - q: "Why wrap the pipe cleaner around a finger?"
+    a: "To make a small round coil."
+  - q: "How did you make the tail?"
+    a: "By twisting the ends and spreading them into a V."
+  - q: "What helps a real fish swim?"
+    a: "Its tail and fins."
+  - q: "How do fish breathe?"
+    a: "With gills."
+  - q: "Why are two colour pipe cleaners used?"
+    a: "They make striped fish."
+  - q: "Why does a magnet catch a fish with a magnet or steel on it?"
+    a: "Magnets attract certain metals and can attract or repel other magnets."
+included: [support, viva-help]
+safety: >-
+  Small eyes and magnets are dangerous if swallowed. An adult must supervise.

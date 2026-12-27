@@ -1,0 +1,41 @@
+category: craft
+id: 59
+name: Pipe Cleaner Carnation Bunch
+abstract: >-
+  Carnations look soft and full, and you can copy them with many tiny loops. Short U shaped pieces are locked around a green stem, fluffed out, given stamens and leaves and tied as a bunch.
+applications:
+  - "Gifts for parents and teachers"
+  - "Home decoration"
+  - "Craft period"
+  - "Festival or party decoration"
+bom:
+  - {qty: "15", part: "Pink and purple pipe cleaner", purpose: "Petals"}
+  - {qty: "5", part: "Green pipe cleaner", purpose: "Stems and leaves"}
+  - {qty: "2", part: "Yellow pipe cleaner", purpose: "Stamens"}
+  - {qty: "1", part: "Ribbon", purpose: "Ties the bunch"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+faq:
+  - q: "Is it easy for young children?"
+    a: "Yes, with an adult cutting the pieces."
+  - q: "How many loops for one flower?"
+    a: "About ten."
+  - q: "How long does it take?"
+    a: "Around 30 to 45 minutes for three flowers."
+  - q: "What if the flower is uneven?"
+    a: "Trim or adjust the loops."
+viva:
+  - q: "What shape did you bend each piece into?"
+    a: "A U shape."
+  - q: "Why fluff the loops outwards?"
+    a: "To make a round, full flower."
+  - q: "How long is each petal piece?"
+    a: "About 5 cm."
+  - q: "Why twist the stem tightly?"
+    a: "So the loops do not slip out."
+  - q: "Name the parts of your flower."
+    a: "Petals, stamens, stem and leaves."
+  - q: "Why do we trim uneven loops?"
+    a: "So the flower looks neat."
+included: [support, viva-help]
+safety: >-
+  An adult should cut the wire pieces, as the ends are sharp.

@@ -1,0 +1,68 @@
+category: software
+id: 97
+name: Course and Career Path Recommender
+highlight: "Suggest skills and courses based on a student's goals and current level."
+tags: [recommendation system, career guidance, course recommendation, skill gap, education, embeddings]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Students often do not know which skill to learn next. This system takes their goals, current skills and level, compares them with role requirements and suggests a step by step learning path with courses. It guides choices without deciding for them.
+applications:
+  - "College career cells"
+  - "Student self planning"
+  - "Training institutes"
+  - "Skill gap analysis"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Sentence-Transformers", purpose: "Matches skills and course text"}
+  - {qty: "1", part: "scikit-learn", purpose: "Ranking and similarity"}
+  - {qty: "1", part: "FastAPI", purpose: "Backend"}
+  - {qty: "1", part: "React or Streamlit", purpose: "Interface"}
+  - {qty: "1", part: "SQLite", purpose: "Profiles and courses"}
+  - {qty: "1", part: "Kaggle course catalogue dataset and O*NET skills data", purpose: "Data"}
+faq:
+  - q: "Will it guarantee a job?"
+    a: "No. It suggests a learning path only."
+  - q: "Are courses free?"
+    a: "The list can include both, and you should check each course."
+  - q: "Can a college add its own courses?"
+    a: "Yes, through the course table."
+  - q: "What if my goal changes?"
+    a: "Update the profile and get a new path."
+viva:
+  - q: "What is a skill gap?"
+    a: "Skills needed for a role that you do not yet have."
+  - q: "Why use embeddings?"
+    a: "To match related skills written differently."
+  - q: "How are prerequisites handled?"
+    a: "By ordering courses as a graph of dependencies."
+  - q: "What is cold start here?"
+    a: "A new student with little data, handled by asking questions."
+  - q: "How is usefulness measured?"
+    a: "By user feedback and relevance of the top suggestions."
+  - q: "What bias should be watched?"
+    a: "Steering students by background rather than interest and skill."
+included: [support, viva-help]
+description:
+  overview: "A learning path recommender for career goals."
+  features:
+    - "Goal and skill profile"
+    - "Gap analysis"
+    - "Ordered learning path"
+    - "Course suggestions with reasons"
+    - "Progress tracking"
+  tech: "Python, Sentence-Transformers, scikit-learn, FastAPI, SQLite and React or Streamlit."
+  steps:
+    - "Collect role and course data"
+    - "Map skills to roles"
+    - "Compute the gap"
+    - "Rank and order courses"
+    - "Build profile and path screens"
+    - "Get user feedback"
+  learn:
+    - "Recommendation logic"
+    - "Text embeddings"
+    - "Database design"
+    - "Fair guidance"

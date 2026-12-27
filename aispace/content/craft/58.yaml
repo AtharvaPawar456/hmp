@@ -1,0 +1,43 @@
+category: craft
+id: 58
+name: Pipe Cleaner Flower Diya Holders
+abstract: >-
+  Festive tables look lovely with flower shaped diya holders. Two rings of looped petals, green leaves and pearl dots are glued on a cardboard circle with space for a tealight in the middle.
+applications:
+  - "Diwali decoration"
+  - "Doorway and rangoli decoration"
+  - "Festive table setting"
+  - "Handmade festival gift"
+bom:
+  - {qty: "20", part: "Yellow or pink pipe cleaner", purpose: "Petals"}
+  - {qty: "4", part: "Green pipe cleaner", purpose: "Leaves"}
+  - {qty: "2", part: "Cardboard circle (8 to 10 cm)", purpose: "Base"}
+  - {qty: "2", part: "Battery tealight or tealight in metal cup", purpose: "Light"}
+  - {qty: "20", part: "Small pearl bead", purpose: "Decoration"}
+  - {qty: "1", part: "Craft glue", purpose: "Fixing"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+faq:
+  - q: "Can I use real candles?"
+    a: "Pipe cleaners can burn. Battery tealights are the safe choice, especially with children."
+  - q: "How many holders can I make?"
+    a: "The list makes a pair. Add material for more."
+  - q: "How long does it take?"
+    a: "About one hour for a pair."
+  - q: "Is it suitable as a gift?"
+    a: "Yes, it is light and easy to pack."
+viva:
+  - q: "Why leave a space in the middle?"
+    a: "For the tealight."
+  - q: "Why is a battery tealight safer?"
+    a: "It gives light without a flame."
+  - q: "How did you make the two layers?"
+    a: "By gluing a smaller ring between the petals of the bigger ring."
+  - q: "Why add leaves under the petals?"
+    a: "They frame the flower and look natural."
+  - q: "Why use a cardboard base?"
+    a: "It gives a firm support to glue on."
+  - q: "What should you never do with a lit candle?"
+    a: "Leave it alone or near things that can burn."
+included: [support, viva-help]
+safety: >-
+  Pipe cleaners can catch fire. Use battery tealights with children and never leave a lit candle unattended.

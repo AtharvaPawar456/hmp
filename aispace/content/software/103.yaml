@@ -1,0 +1,68 @@
+category: software
+id: 103
+name: Pronunciation Practice App
+highlight: "Compare a learner's speech with the target and highlight weak sounds."
+tags: [speech ai, pronunciation, language learning, phonemes, speech recognition, feedback]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [be, final-year, pg]
+abstract: >-
+  Learners often cannot hear their own mistakes. This app plays a target sentence, records the learner, aligns the sounds and highlights the words or phonemes that differ, so they can practise those. It suits students interested in speech technology and education.
+applications:
+  - "Spoken English practice"
+  - "Language learning apps"
+  - "School reading practice"
+  - "Speech research"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "wav2vec 2.0 or Whisper", purpose: "Recognizes speech"}
+  - {qty: "1", part: "Montreal Forced Aligner or CTC alignment", purpose: "Aligns sounds"}
+  - {qty: "1", part: "phonemizer", purpose: "Text to phonemes"}
+  - {qty: "1", part: "librosa", purpose: "Audio processing"}
+  - {qty: "1", part: "React or Streamlit", purpose: "Practice screen"}
+  - {qty: "1", part: "L2-ARCTIC or Common Voice speech data", purpose: "Testing"}
+faq:
+  - q: "Does it grade like a language teacher?"
+    a: "No. Scores are a practice guide."
+  - q: "Will an Indian accent be marked wrong?"
+    a: "Accent differs from error, but the model may confuse them."
+  - q: "Which languages?"
+    a: "English first. Others need suitable models."
+  - q: "Do I need a special microphone?"
+    a: "No, a normal one in a quiet room."
+viva:
+  - q: "What is a phoneme?"
+    a: "The smallest unit of sound that changes meaning."
+  - q: "What is forced alignment?"
+    a: "Matching audio timing to a known text."
+  - q: "How is a weak sound found?"
+    a: "By low model confidence or a different phoneme than expected."
+  - q: "What is goodness of pronunciation?"
+    a: "A score for how closely a sound matches the expected one."
+  - q: "Why can recognizers hide errors?"
+    a: "They guess the intended word even when it is said wrongly."
+  - q: "How would you validate scores?"
+    a: "Compare with ratings by teachers."
+included: [support, viva-help]
+description:
+  overview: "A practice app that marks which sounds need work."
+  features:
+    - "Target sentences with audio"
+    - "Record and playback"
+    - "Word and sound level highlighting"
+    - "Progress history"
+    - "Practice list of weak sounds"
+  tech: "Python, wav2vec 2.0 or Whisper, alignment tools, phonemizer, librosa and React or Streamlit."
+  steps:
+    - "Prepare target sentences"
+    - "Record learner audio"
+    - "Convert text to phonemes"
+    - "Align and score sounds"
+    - "Build feedback screen"
+    - "Compare with human ratings"
+  learn:
+    - "Phonetics basics"
+    - "Speech models"
+    - "Alignment"
+    - "Feedback design"

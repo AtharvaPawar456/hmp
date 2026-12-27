@@ -1,0 +1,42 @@
+category: software
+id: 29
+name: AI based Content Planner
+abstract: >-
+  Teams often struggle to plan posts regularly. This web tool lets admins, editors and writers plan and schedule content together, suggests ideas and keywords with generative AI and scores drafts using NLP such as sentiment analysis.
+applications:
+  - "Social media teams"
+  - "Bloggers and creators"
+  - "Small business marketing"
+  - "College club publicity"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django", purpose: "Web application and roles"}
+  - {qty: "1", part: "NLTK", purpose: "Sentiment and topic analysis"}
+  - {qty: "1", part: "Hugging Face Transformers or LLM API", purpose: "Content suggestions"}
+  - {qty: "1", part: "Tailwind CSS", purpose: "Frontend styling"}
+  - {qty: "1", part: "PostgreSQL or SQLite", purpose: "Database"}
+faq:
+  - q: "Does it post to social media automatically?"
+    a: "The core tool plans and schedules. Direct posting needs each platform's API and approval."
+  - q: "Are the trend predictions reliable?"
+    a: "They are suggestions only."
+  - q: "Can several people use it?"
+    a: "Yes, with different roles."
+  - q: "Do I need a paid model?"
+    a: "A local open model can be used."
+viva:
+  - q: "What is role based access control?"
+    a: "Permissions given according to a user's role."
+  - q: "How is sentiment analysed?"
+    a: "By a lexicon such as VADER or a trained classifier that labels text as positive, negative or neutral."
+  - q: "What is topic modelling?"
+    a: "Finding groups of words that show themes in many documents."
+  - q: "What is SEO?"
+    a: "Improving content so search engines can find and rank it."
+  - q: "How would you score content?"
+    a: "From readability, keyword coverage, sentiment and length."
+  - q: "Why should a person review AI content?"
+    a: "It can be inaccurate, repetitive or unsuitable."
+  - q: "How is scheduling stored?"
+    a: "As records with content, platform, date, status and owner."
+included: [report, support, viva-help]

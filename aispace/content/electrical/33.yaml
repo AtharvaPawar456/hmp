@@ -1,0 +1,47 @@
+category: electrical
+id: 33
+name: Open-Source Microgrid SCADA Testbed
+abstract: >-
+  Commercial SCADA software is expensive for teaching. This testbed uses Arduinos to measure solar, wind and battery quantities, a Raspberry Pi to store them and serve a web dashboard with single line view, trends and alarms, and relays for remote control.
+applications:
+  - "Microgrid teaching laboratories"
+  - "Research testbeds"
+  - "Small renewable system monitoring"
+  - "SCADA concept training"
+bom:
+  - {qty: "1", part: "Raspberry Pi", purpose: "SCADA server"}
+  - {qty: "2", part: "Arduino board", purpose: "Sensor and relay nodes"}
+  - {qty: "3", part: "Current sensor", purpose: "Measures sources and load"}
+  - {qty: "3", part: "Voltage sensor or divider", purpose: "Measures voltages"}
+  - {qty: "1", part: "4-channel relay module", purpose: "Remote switching"}
+  - {qty: "1", part: "Small solar panel", purpose: "Source"}
+  - {qty: "1", part: "12 V battery with charge controller", purpose: "Storage"}
+  - {qty: "1", part: "Set of low-voltage loads", purpose: "Demand"}
+  - {qty: "1", part: "Wi-Fi router", purpose: "Local network"}
+faq:
+  - q: "Is internet needed?"
+    a: "No. A local network is enough."
+  - q: "Which software is free here?"
+    a: "The stack is built from open source tools."
+  - q: "Can I add a wind turbine?"
+    a: "Yes, a small turbine or an emulating supply."
+  - q: "Do I need Linux knowledge?"
+    a: "Basic commands help with the Raspberry Pi."
+viva:
+  - q: "What does SCADA stand for?"
+    a: "Supervisory control and data acquisition."
+  - q: "What is a single line diagram?"
+    a: "A simplified drawing showing a three phase system with one line."
+  - q: "What is Modbus?"
+    a: "A common industrial protocol where a master requests data from devices by address."
+  - q: "Why keep time series data?"
+    a: "To analyse trends and energy flows later."
+  - q: "How are alarms raised?"
+    a: "When a measured value crosses a set limit."
+  - q: "Why split work between Arduino and Raspberry Pi?"
+    a: "Arduino handles real time sensing, and the Pi handles storage and the web."
+  - q: "How do you protect remote control?"
+    a: "With user login, network restrictions and confirmation of commands."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep the testbed at low voltage and fuse the battery.

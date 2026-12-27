@@ -1,0 +1,67 @@
+category: software
+id: 95
+name: Used Car Price Predictor
+highlight: "Estimate a used car's resale value from age, mileage, fuel type and condition."
+tags: [predictive analytics, car price, regression, resale value, data science, web app]
+difficulty: beginner
+time: "15-25 hrs"
+branches: [computer-it, ai-ds, automobile]
+levels: [diploma, be, final-year]
+abstract: >-
+  Buyers and sellers often guess a used car's value. This project learns from past listings and estimates a resale price from age, distance driven, fuel type and other details, with the factors that affect it most. It is a clear first regression project.
+applications:
+  - "Buyer and seller guidance"
+  - "Dealer estimate drafts"
+  - "Learning regression"
+  - "Portfolio project"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data cleaning"}
+  - {qty: "1", part: "scikit-learn", purpose: "Regression models"}
+  - {qty: "1", part: "XGBoost", purpose: "Boosted model"}
+  - {qty: "1", part: "Streamlit", purpose: "Price form"}
+  - {qty: "1", part: "Kaggle CarDekho used car dataset", purpose: "Data"}
+faq:
+  - q: "Is the estimate the final selling price?"
+    a: "No. Real condition and local demand matter."
+  - q: "Does it check for accident damage?"
+    a: "Only if the data has that field."
+  - q: "Are new models covered?"
+    a: "Only those in the data."
+  - q: "Is a GPU needed?"
+    a: "No."
+viva:
+  - q: "What is depreciation?"
+    a: "Loss of value with age and use."
+  - q: "How are fuel types handled?"
+    a: "By encoding categories as numbers."
+  - q: "What is R squared?"
+    a: "The share of price variation the model explains."
+  - q: "Why might a log of price help?"
+    a: "It reduces the effect of very costly cars."
+  - q: "What is overfitting?"
+    a: "Memorising training data instead of learning patterns."
+  - q: "How do you choose features?"
+    a: "By domain sense and testing their effect."
+included: [support, viva-help]
+description:
+  overview: "A used car price estimator with a simple form."
+  features:
+    - "Data cleaning and analysis"
+    - "Several models compared"
+    - "Price estimate with range"
+    - "Important factor chart"
+    - "Web form"
+  tech: "Python, pandas, scikit-learn, XGBoost and Streamlit."
+  steps:
+    - "Load listings data"
+    - "Clean and remove odd entries"
+    - "Create age and usage features"
+    - "Train and compare models"
+    - "Estimate error range"
+    - "Build the form"
+  learn:
+    - "Data cleaning"
+    - "Regression"
+    - "Feature engineering"
+    - "Simple deployment"

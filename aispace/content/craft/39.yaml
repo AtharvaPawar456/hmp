@@ -1,0 +1,69 @@
+category: craft
+id: 39
+name: Origami Fish
+abstract: >-
+  With just coloured paper you can fold a fish. The finished model is a flat angel fish with fins, a tail and drawn scales. It is an easy origami craft that builds patience and neat folding. Young children can try it with a little help.
+applications:
+  - "Use as an underwater wall scene or bookmark set"
+  - "School craft period and exhibitions"
+  - "Gifts and room decoration"
+  - "Practice for hand and eye coordination"
+  - "Holiday and birthday party activity"
+bom:
+  - {qty: "4", part: "Square sheet of coloured paper", purpose: "Main folding and practice sheets"}
+  - {qty: "1", part: "Extra coloured paper sheet", purpose: "Small details and leaves or features"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Trimming with an adult"}
+  - {qty: "1", part: "Glue stick", purpose: "Fixing small parts"}
+  - {qty: "1", part: "Set of sketch pens", purpose: "Drawing eyes and details"}
+  - {qty: "1", part: "Ruler", purpose: "Pressing sharp creases"}
+faq:
+  - q: "Is it suitable for my child?"
+    a: "It is an easy model. Young children can try it with a little help."
+  - q: "Which paper should I use?"
+    a: "Thin square paper folds best. Use a larger sheet for the first try."
+  - q: "How long does it take?"
+    a: "About 20 to 30 minutes, longer on the first try."
+  - q: "Do I need any special tools?"
+    a: "No. Paper, your fingers and a ruler for creases are enough for most of it."
+  - q: "What if a fold goes wrong?"
+    a: "Open it, smooth the paper and fold again, or start with a fresh sheet."
+viva:
+  - q: "What is origami?"
+    a: "The art of folding paper into shapes."
+  - q: "From which country is the word origami?"
+    a: "Japan. Ori means folding and kami means paper."
+  - q: "Why should we start with a square sheet?"
+    a: "Its equal sides make the folds meet correctly."
+  - q: "Why do we press each crease well?"
+    a: "Sharp creases make the model neat and easy to shape."
+  - q: "What did you make?"
+    a: "A fish, folded from coloured paper."
+  - q: "What does a fish use to swim?"
+    a: "Its fins and tail."
+  - q: "Why is folding paper good for us?"
+    a: "It improves focus, patience and finger control."
+included: [support, viva-help]
+description:
+  overview: "Fold a fish from coloured paper by following simple stages. The finished model is a flat angel fish with fins, a tail and drawn scales. Young children can try it with a little help."
+  features:
+    - "Made mainly from coloured paper"
+    - "Finished model is a flat angel fish with fins, a tail and drawn scales"
+    - "No machines or batteries"
+    - "Can be made again in any colour"
+    - "Works as an underwater wall scene or bookmark set"
+  how_it_works: "Each fold leaves a crease that guides the next one. Reverse folds and pleats turn the flat sheet into parts such as points, flaps and edges. Small details are drawn or glued on at the end. Use the photo as a reference while shaping."
+  steps:
+    - "Fold the square in half both ways and open it to mark the centre"
+    - "Fold the corners towards the centre line to make the body shape"
+    - "Fold the lower flaps outwards to make the two fins and tail"
+    - "Turn the model over"
+    - "Draw an eye, a mouth and curved scales"
+    - "Compare with the photo and adjust the shape"
+  learn:
+    - "Following steps in order"
+    - "Making neat and accurate folds"
+    - "Knowing basic shapes like triangles and squares"
+    - "Patience and concentration"
+    - "Creativity with colours"
+safety: >-
+  An adult should help young children with scissors and glue.

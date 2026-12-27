@@ -1,0 +1,48 @@
+category: electrical
+id: 30
+name: Solar Microgrid with Load Prioritisation
+abstract: >-
+  When stored solar energy runs low, switching everything off is wasteful. This system groups loads by priority, estimates the battery's state of charge and sheds less important groups step by step, restoring them as energy returns, so critical loads stay on longer.
+applications:
+  - "Hostels and small buildings"
+  - "Off-grid homes"
+  - "Rural health centres"
+  - "Energy management study"
+bom:
+  - {qty: "1", part: "Arduino or ESP32 board", purpose: "Controller"}
+  - {qty: "1", part: "Solar panel", purpose: "Energy source"}
+  - {qty: "1", part: "Charge controller", purpose: "Battery charging"}
+  - {qty: "1", part: "Battery bank", purpose: "Storage"}
+  - {qty: "1", part: "Inverter", purpose: "AC supply for loads"}
+  - {qty: "1", part: "4-channel relay board", purpose: "Load groups"}
+  - {qty: "2", part: "Voltage and current sensor", purpose: "Battery and solar measurement"}
+  - {qty: "1", part: "LCD display", purpose: "Status"}
+  - {qty: "4", part: "Demonstration load", purpose: "Priority groups"}
+  - {qty: "2", part: "Fuse", purpose: "Protection"}
+faq:
+  - q: "Which loads are kept on?"
+    a: "Those you mark as critical, such as lights and a router."
+  - q: "Can I override it?"
+    a: "Yes, there is a manual override."
+  - q: "Is the state of charge exact?"
+    a: "It is an estimate from voltage and current."
+  - q: "Can it run a whole hostel?"
+    a: "The model shows the method. Real sizing needs a proper design."
+viva:
+  - q: "What is load prioritisation?"
+    a: "Ranking loads so the least important are disconnected first."
+  - q: "Why is hysteresis used?"
+    a: "To stop loads switching on and off repeatedly near a threshold."
+  - q: "How is state of charge estimated?"
+    a: "By coulomb counting with voltage correction."
+  - q: "What is days of autonomy?"
+    a: "How long the battery can supply load without sun."
+  - q: "Why limit depth of discharge?"
+    a: "To extend battery life."
+  - q: "What happens when solar power returns?"
+    a: "Loads are restored in priority order after the battery recovers."
+  - q: "How would you show the benefit?"
+    a: "Compare how long critical loads stay on with and without shedding."
+included: [kit, report, support, viva-help]
+safety: >-
+  The battery and inverter can cause burns and shock. Fuse the circuits and keep 230 V wiring enclosed and supervised.

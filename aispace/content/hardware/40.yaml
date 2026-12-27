@@ -1,0 +1,44 @@
+category: hardware
+id: 40
+name: Autonomous Mini Car for Ultrasonic Collision Avoidance
+abstract: >-
+  Small vehicles that cannot see obstacles keep crashing into them. This mini car measures the distance ahead with an ultrasonic sensor and uses three states, cruise, caution and stop, to slow down and brake on its own. It shows the basic idea of automatic emergency braking. It suits diploma and engineering students learning embedded control.
+applications:
+  - "Demonstrating collision avoidance"
+  - "Embedded control laboratory work"
+  - "Warehouse cart concepts"
+  - "Introduction to vehicle safety systems"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads distance and controls motors"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Measures distance ahead"}
+  - {qty: "1", part: "L298N or L9110S motor driver", purpose: "Drives the DC motors"}
+  - {qty: "2", part: "DC gear motor with wheels", purpose: "Moves the car"}
+  - {qty: "1", part: "Car chassis with caster wheel", purpose: "Holds the parts"}
+  - {qty: "1", part: "Li-ion battery pack with protection board", purpose: "Power source"}
+  - {qty: "1", part: "5 V regulator", purpose: "Supplies the electronics"}
+  - {qty: "1", part: "Buzzer and LEDs", purpose: "Warns in caution and stop states"}
+faq:
+  - q: "Does it steer around obstacles?"
+    a: "The basic build slows and stops. Turning away can be added, for example with a servo-mounted sensor."
+  - q: "Can it detect every obstacle?"
+    a: "No. Soft, very thin or angled objects may not return a good echo."
+  - q: "Do I need a phone to run it?"
+    a: "No. It works on its own once switched on."
+  - q: "Which software is used?"
+    a: "Arduino IDE with embedded C++."
+viva:
+  - q: "What is a finite state machine?"
+    a: "A model with a set of states and rules for moving between them, here cruise, caution and stop."
+  - q: "Why filter the sensor readings?"
+    a: "Single readings can be wrong, and a median or moving average removes spikes."
+  - q: "How is speed reduced?"
+    a: "By lowering the PWM duty cycle given to the motor driver."
+  - q: "How does the car brake?"
+    a: "By setting the driver inputs to stop, or briefly shorting the motor terminals through the driver for active braking."
+  - q: "Why add hysteresis between states?"
+    a: "To stop rapid switching when the distance is near a threshold."
+  - q: "What does fail-safe mean here?"
+    a: "If the sensor gives no valid reading, the car should stop rather than carry on."
+  - q: "What decides the safe distance?"
+    a: "Speed, braking ability and sensor response time."
+included: [kit, report, support, viva-help]

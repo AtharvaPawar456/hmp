@@ -1,0 +1,70 @@
+category: software
+id: 83
+name: Road Pothole Detector
+highlight: "Find potholes in dashcam footage and mark them on a map."
+tags: [computer vision, pothole detection, yolo, road maintenance, gps mapping, object detection]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds, civil, automobile]
+levels: [be, final-year]
+abstract: >-
+  Potholes damage vehicles and cause accidents. This project detects potholes in dashcam video, links each to a location using GPS data and shows them on a map with a snapshot so repairs can be prioritized. It suits students combining vision with mapping.
+applications:
+  - "Road maintenance surveys"
+  - "Civic complaint support"
+  - "Civil engineering studies"
+  - "Object detection learning"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "YOLO model", purpose: "Pothole detection"}
+  - {qty: "1", part: "OpenCV", purpose: "Video frames"}
+  - {qty: "1", part: "Folium or Leaflet with OpenStreetMap", purpose: "Map"}
+  - {qty: "1", part: "GPS log from phone or module", purpose: "Location"}
+  - {qty: "1", part: "SQLite", purpose: "Records"}
+  - {qty: "1", part: "Public pothole dataset from Kaggle or the RDD2022 road damage dataset", purpose: "Training data"}
+faq:
+  - q: "Does it work at night or in rain?"
+    a: "Accuracy drops in poor light and on wet roads."
+  - q: "Can it measure pothole depth?"
+    a: "Not from a normal camera. That needs other sensors."
+  - q: "Where does location come from?"
+    a: "From a GPS log matched to video time."
+  - q: "Do I mount the camera myself?"
+    a: "Yes, fixed securely by you, never held while driving."
+viva:
+  - q: "What is object detection?"
+    a: "Locating objects with boxes and labels."
+  - q: "How are video and GPS matched?"
+    a: "By timestamps."
+  - q: "How are repeat detections removed?"
+    a: "By tracking and merging points that are close together."
+  - q: "What is mAP?"
+    a: "A standard score for detection accuracy."
+  - q: "Why include shadows and patches in testing?"
+    a: "They are often mistaken for potholes."
+  - q: "How would repairs be prioritized?"
+    a: "By size in the image, repeat reports and road type."
+  - q: "What privacy step is needed?"
+    a: "Blur faces and plates in stored images."
+included: [support, viva-help]
+description:
+  overview: "A dashcam analyzer that maps detected potholes."
+  features:
+    - "Video upload"
+    - "Pothole detection with snapshot"
+    - "GPS tagging and map view"
+    - "Duplicate merging"
+    - "Export list for reporting"
+  tech: "Python, a YOLO detector, OpenCV, Folium or Leaflet with OpenStreetMap and SQLite."
+  steps:
+    - "Train the detector on public data"
+    - "Process video frames"
+    - "Sync GPS with timestamps"
+    - "Merge duplicates"
+    - "Show results on a map"
+    - "Test on new roads"
+  learn:
+    - "Object detection"
+    - "Sensor and time syncing"
+    - "Web mapping"
+    - "Civic use of AI"

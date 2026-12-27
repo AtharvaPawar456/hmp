@@ -1,0 +1,49 @@
+category: hardware
+id: 38
+name: Smart Firefighting Robot with Dual Mode Operation
+abstract: >-
+  Fires in closed or risky places are dangerous for people to approach. This robot car senses flame with infrared sensors, drives towards it and sprays water using a pump and a servo-aimed nozzle. It runs in automatic mode or is driven by hand from a Bluetooth app, and reports events to ThingSpeak. It is a final-year scale model, not a certified fire appliance.
+applications:
+  - "Robotics demonstrations of fire response"
+  - "Research on firefighting in warehouses and factories"
+  - "Concepts for server room protection"
+  - "Study of remote operation in unsafe areas"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs both modes, Bluetooth and Wi-Fi"}
+  - {qty: "3", part: "IR flame sensor", purpose: "Finds the direction of the fire"}
+  - {qty: "4", part: "DC gear motor with wheels and chassis", purpose: "Moves the robot"}
+  - {qty: "1", part: "L298N motor driver", purpose: "Drives the motors"}
+  - {qty: "1", part: "Mini DC water pump with pipe and nozzle", purpose: "Sprays water"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the pump"}
+  - {qty: "1", part: "Servo motor", purpose: "Aims the nozzle"}
+  - {qty: "1", part: "OLED display", purpose: "Shows mode and sensor status"}
+  - {qty: "1", part: "Buzzer and LEDs", purpose: "Gives warnings"}
+  - {qty: "1", part: "Water container", purpose: "Stores water"}
+  - {qty: "1", part: "Rechargeable battery pack with regulator", purpose: "Powers the robot"}
+faq:
+  - q: "Can it put out a real building fire?"
+    a: "No. It is a small model for candle-sized flames in a supervised demonstration."
+  - q: "How is it controlled by hand?"
+    a: "Through a Bluetooth app on a phone within short range."
+  - q: "Will sunlight trigger it?"
+    a: "It can, because flame sensors detect infrared. Test indoors and adjust the sensor threshold."
+  - q: "Do I need to refill water?"
+    a: "Yes. The tank is small and must be filled before each demonstration."
+viva:
+  - q: "How does an IR flame sensor work?"
+    a: "It is a photodiode sensitive to infrared light near the wavelengths that flames emit, giving a higher signal when a flame is close."
+  - q: "How does the robot find the direction of a fire?"
+    a: "By comparing sensors facing left, front and right and turning towards the strongest signal."
+  - q: "Why use a relay or driver for the pump?"
+    a: "The pump draws more current than a controller pin can supply."
+  - q: "What are the two modes?"
+    a: "Automatic mode where the robot acts on sensor readings, and manual mode where the user sends commands."
+  - q: "Why is water unsuitable for some fires?"
+    a: "It spreads oil fires and conducts electricity, so those need foam, dry powder or CO2."
+  - q: "What are the three parts of the fire triangle?"
+    a: "Fuel, heat and oxygen."
+  - q: "How would you improve detection?"
+    a: "Add temperature and smoke sensors or a thermal camera and require more than one signal."
+included: [kit, report, support, viva-help]
+safety: >-
+  Test only with a small flame on a non-flammable surface, with an adult present and an extinguisher nearby. Keep water away from the battery and circuits.

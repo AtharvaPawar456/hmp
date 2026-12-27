@@ -1,0 +1,71 @@
+category: software
+id: 72
+name: Automatic Short Answer Grader
+highlight: "Score written answers against a model answer and explain the marks."
+tags: [nlp, answer grading, semantic similarity, education, feedback, rubric]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year, pg]
+abstract: >-
+  Checking short answers takes teachers many hours. This system compares each answer with a model answer and key points, suggests marks and shows which points were covered or missed. The teacher reviews and can change every mark. It suits students interested in education technology.
+applications:
+  - "Class test checking"
+  - "Online quizzes"
+  - "Practice platforms"
+  - "Research on automatic assessment"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Sentence-Transformers", purpose: "Meaning similarity"}
+  - {qty: "1", part: "spaCy", purpose: "Key term matching"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Feedback text"}
+  - {qty: "1", part: "Flask or Streamlit", purpose: "Teacher interface"}
+  - {qty: "1", part: "Mohler or SemEval short answer dataset", purpose: "Evaluation"}
+faq:
+  - q: "Are the marks final?"
+    a: "No. The teacher reviews and can override every mark."
+  - q: "Can it grade handwritten answers?"
+    a: "Only after OCR turns them into text."
+  - q: "Does it punish different wording?"
+    a: "It compares meaning, though unusual phrasing can still be scored low."
+  - q: "Which subjects suit it?"
+    a: "Short factual answers more than essays or maths."
+viva:
+  - q: "Why use meaning similarity rather than keywords?"
+    a: "The same idea can be written in different words."
+  - q: "What is a rubric?"
+    a: "A list of points and marks expected in an answer."
+  - q: "What is quadratic weighted kappa?"
+    a: "A measure of agreement between machine and human marks."
+  - q: "What is a limitation of similarity?"
+    a: "A sentence with not may look similar but mean the opposite."
+  - q: "How is bias controlled?"
+    a: "Hide student names, check results across groups and keep teacher review."
+  - q: "Why show covered and missed points?"
+    a: "So students learn and teachers can verify."
+  - q: "What if students write key words only?"
+    a: "Coherence and point level checks reduce gaming, with teacher review."
+included: [support, viva-help]
+description:
+  overview: "A grading aid that suggests marks with reasons for short answers."
+  features:
+    - "Model answer and key point setup"
+    - "Suggested marks with explanation"
+    - "Covered and missed points"
+    - "Teacher review and override"
+    - "Export of marks"
+  tech: "Python, Sentence-Transformers, spaCy, a local model through Ollama or a paid LLM API, public short answer datasets and Streamlit or Flask."
+  steps:
+    - "Prepare questions and rubrics"
+    - "Score similarity and key points"
+    - "Combine into suggested marks"
+    - "Add explanations"
+    - "Compare with teacher marks"
+    - "Build the review screen"
+  learn:
+    - "Semantic similarity"
+    - "Evaluation against human judgement"
+    - "Education data care"
+    - "Interface design"
+note: >-
+  Marks are suggestions. A teacher reviews and can override every mark before results are shared.

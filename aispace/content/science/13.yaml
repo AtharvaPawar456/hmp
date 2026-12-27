@@ -1,0 +1,46 @@
+category: science
+id: 13
+name: Pizza Box Solar Oven
+abstract: >-
+  Can sunlight cook food without any fuel? This solar oven is made from a pizza box with a foil reflector, a black base and a clear plastic window. On a sunny day it gets warm enough to melt chocolate. You record the temperature to see how heat is trapped.
+applications:
+  - "Science exhibitions"
+  - "Renewable energy lessons"
+  - "Lessons on heat and light"
+  - "Outdoor experiments"
+bom:
+  - {qty: "1", part: "Empty pizza box", purpose: "Body of the oven"}
+  - {qty: "1", part: "Aluminium foil roll", purpose: "Reflects sunlight"}
+  - {qty: "1", part: "Black chart paper", purpose: "Absorbs heat"}
+  - {qty: "1", part: "Clear plastic sheet or cling film", purpose: "Traps heat"}
+  - {qty: "1", part: "Newspaper bundle", purpose: "Insulation"}
+  - {qty: "1", part: "Thermometer", purpose: "Measures temperature"}
+  - {qty: "1", part: "Stick, tape and glue", purpose: "Holds the flap"}
+  - {qty: "1", part: "Piece of chocolate", purpose: "Test food"}
+faq:
+  - q: "Will it work on a cloudy day?"
+    a: "Very poorly. Choose a bright sunny day."
+  - q: "Can I cook a full meal?"
+    a: "No. It warms or melts small snacks."
+  - q: "Is the food safe to eat?"
+    a: "Use a clean plate. Do not eat food that sat warm for a long time."
+  - q: "How long does it take?"
+    a: "Two to three hours to make and one to two hours to test."
+viva:
+  - q: "Why is the inside of the lid covered with foil?"
+    a: "Shiny foil reflects more sunlight into the box."
+  - q: "Why is the base black?"
+    a: "Black absorbs more heat."
+  - q: "What does the plastic window do?"
+    a: "It lets sunlight in and keeps warm air from escaping."
+  - q: "Why use newspaper?"
+    a: "Trapped air in it slows heat loss."
+  - q: "Which effect keeps the oven warm?"
+    a: "The greenhouse effect."
+  - q: "What happens if the plastic is removed?"
+    a: "Warm air escapes and the temperature falls."
+  - q: "Why is solar energy called renewable?"
+    a: "The Sun keeps giving it and it does not run out in our lifetime."
+included: [support, viva-help]
+safety: >-
+  Ask an adult to cut the box. Do not stare into the foil glare, and take care as food and surfaces get hot.

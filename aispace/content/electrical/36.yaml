@@ -1,0 +1,47 @@
+category: electrical
+id: 36
+name: Open-Source Residential Battery Management Controller
+abstract: >-
+  Home batteries need close supervision to stay safe. This project adapts an open source BMS design to measure every cell, balance them, estimate charge and open a protection switch when voltage, current or temperature goes out of limits.
+applications:
+  - "Home energy storage"
+  - "Solar battery banks"
+  - "Electric mobility study"
+  - "BMS development research"
+bom:
+  - {qty: "1", part: "Cell monitoring IC board", purpose: "Measures cell voltages"}
+  - {qty: "1", part: "Microcontroller board", purpose: "Runs the firmware"}
+  - {qty: "1", part: "MOSFET or contactor protection switch", purpose: "Disconnects on faults"}
+  - {qty: "1", part: "Current shunt with amplifier", purpose: "Measures current"}
+  - {qty: "4", part: "NTC thermistor", purpose: "Temperature"}
+  - {qty: "4", part: "LiFePO4 cell", purpose: "Test pack"}
+  - {qty: "4", part: "Balancing resistor", purpose: "Passive balancing"}
+  - {qty: "1", part: "CAN or serial transceiver", purpose: "Reports status"}
+  - {qty: "1", part: "DC fuse and enclosure", purpose: "Safety"}
+faq:
+  - q: "Can I use it for my home inverter battery?"
+    a: "Not without proper testing and certification. It is a study and development project."
+  - q: "Why LiFePO4?"
+    a: "It is more thermally stable and has long cycle life."
+  - q: "Do you write the BMS from scratch?"
+    a: "It studies and adapts an open source design, which must be credited under its licence."
+  - q: "Which communication is supported?"
+    a: "CAN or serial, depending on the chosen design."
+viva:
+  - q: "What are the main duties of a BMS?"
+    a: "Monitoring, protection, balancing, state estimation and communication."
+  - q: "What is the usual LiFePO4 cell voltage range?"
+    a: "About 2.5 V to 3.65 V, with 3.2 V nominal."
+  - q: "How does a current shunt work?"
+    a: "Current through a small resistor makes a voltage proportional to it."
+  - q: "Why is charging below 0 degrees harmful?"
+    a: "Lithium can plate on the anode and damage the cell."
+  - q: "Why is SOC hard to read from LiFePO4 voltage?"
+    a: "Its discharge curve is very flat."
+  - q: "What is coulomb counting?"
+    a: "Integrating current over time to track charge."
+  - q: "Why is a fuse still needed with a BMS?"
+    a: "It is a last defence if electronic switching fails."
+included: [kit, report, support, viva-help]
+safety: >-
+  Battery packs can deliver dangerous currents and catch fire. Use fuses and insulated tools, and work under experienced supervision.

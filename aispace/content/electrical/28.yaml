@@ -1,0 +1,46 @@
+category: electrical
+id: 28
+name: IoT Smart Grid Monitor
+abstract: >-
+  Utilities often learn of a fault only when consumers call. This system places ESP32 sensor nodes at several points of a model network, sends voltage and current over MQTT to a server, shows live load profiles and marks the affected section when something goes wrong.
+applications:
+  - "Distribution monitoring study"
+  - "Campus electrical networks"
+  - "Smart grid teaching labs"
+  - "Load management research"
+bom:
+  - {qty: "3", part: "ESP32 development board", purpose: "Sensor nodes"}
+  - {qty: "3", part: "ZMPT101B voltage sensor", purpose: "Node voltage"}
+  - {qty: "3", part: "CT current sensor", purpose: "Node current"}
+  - {qty: "3", part: "Relay module", purpose: "Load switching"}
+  - {qty: "1", part: "Model distribution board with loads", purpose: "Test network"}
+  - {qty: "1", part: "Wi-Fi router", purpose: "Network"}
+  - {qty: "1", part: "Computer running MQTT broker and dashboard", purpose: "Data server"}
+  - {qty: "3", part: "Isolated power supply", purpose: "Node power"}
+faq:
+  - q: "Is it connected to the real grid?"
+    a: "It runs on a model network, preferably at low voltage."
+  - q: "How does it locate a fault?"
+    a: "By seeing which nodes lose voltage or report overload."
+  - q: "Can history be viewed?"
+    a: "Yes, data are stored on the server."
+  - q: "How many nodes can be added?"
+    a: "Many more, each with its own topic."
+viva:
+  - q: "What makes a grid smart?"
+    a: "Two-way communication, measurement and automated control."
+  - q: "Why is MQTT suitable?"
+    a: "It is light and supports many devices publishing to one broker."
+  - q: "How is a dead node detected?"
+    a: "By a missing heartbeat or the MQTT last will message."
+  - q: "What is a load profile?"
+    a: "Variation of demand with time."
+  - q: "What is under voltage and why does it matter?"
+    a: "Voltage below limits, which can overheat motors and affect equipment."
+  - q: "What is AMI?"
+    a: "Advanced metering infrastructure, meters that communicate with the utility."
+  - q: "Which security measures are needed?"
+    a: "Authentication, encryption and access control for devices and dashboard."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep the model network at low voltage where possible. Any 230 V section must be enclosed and supervised by a qualified person.

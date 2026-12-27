@@ -1,0 +1,42 @@
+category: craft
+id: 55
+name: Pipe Cleaner Lotus Flower
+abstract: >-
+  The lotus is India's national flower and a favourite for festivals. This craft builds it from three rings of looped petals, small inside and large outside, glued on a round base with a coiled centre.
+applications:
+  - "Diwali and pooja corner decoration"
+  - "Table centrepiece"
+  - "Festival gift"
+  - "School exhibitions"
+bom:
+  - {qty: "12", part: "Pipe cleaner in pink, light purple or two tone", purpose: "Petals"}
+  - {qty: "1", part: "Yellow or pink pipe cleaner", purpose: "Centre"}
+  - {qty: "1", part: "Paper or cardboard circle (5 cm)", purpose: "Base"}
+  - {qty: "1", part: "Craft glue", purpose: "Fixes petals"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+  - {qty: "1", part: "Battery tealight (optional)", purpose: "Festival glow"}
+faq:
+  - q: "How many pipe cleaners do I need?"
+    a: "About 10 to 12, depending on petal size and length."
+  - q: "Can I put a candle in it?"
+    a: "Use only a battery tealight. A real flame can set the flower on fire."
+  - q: "Is it hard to make?"
+    a: "It takes patience with the petals, but each step is simple."
+  - q: "How long does it take?"
+    a: "About one hour."
+viva:
+  - q: "Why are the petals made in three sizes?"
+    a: "So the layers look like a real lotus."
+  - q: "Which is India's national flower?"
+    a: "The lotus."
+  - q: "Where does a real lotus grow?"
+    a: "In ponds and still water."
+  - q: "Why are the large petals glued first?"
+    a: "They form the outer layer and the others sit inside."
+  - q: "Why do we squeeze the middle of each petal wider?"
+    a: "To give a lotus petal shape."
+  - q: "Why is a real flame unsafe here?"
+    a: "The fibres of pipe cleaners can burn."
+included: [support, viva-help]
+safety: >-
+  Use only battery tealights. An adult should help with cutting and hot glue.

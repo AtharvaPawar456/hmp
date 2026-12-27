@@ -1,0 +1,46 @@
+category: science
+id: 27
+name: Maglev Train Model with Ceramic Magnets
+abstract: >-
+  Some of the fastest trains float above their tracks. This model uses rows of magnets with like poles facing each other to lift a light foam train, so it glides with very little friction. You add coins and measure how the floating height changes.
+applications:
+  - "Science exhibitions"
+  - "Lessons on magnetism and friction"
+  - "Transport of the future display"
+  - "Load testing experiments"
+bom:
+  - {qty: "30", part: "Ceramic block magnet", purpose: "Track"}
+  - {qty: "8", part: "Small magnet", purpose: "Under the train"}
+  - {qty: "1", part: "Wooden base (60 cm)", purpose: "Holds the track"}
+  - {qty: "2", part: "Thin wood or acrylic strip", purpose: "Side guides"}
+  - {qty: "1", part: "Foam board", purpose: "Train body"}
+  - {qty: "1", part: "Strong glue", purpose: "Fixes magnets and guides"}
+  - {qty: "10", part: "Coin", purpose: "Test loads"}
+  - {qty: "1", part: "Ruler", purpose: "Measures height"}
+faq:
+  - q: "Does the train move by itself?"
+    a: "No. It floats, and you give it a gentle push."
+  - q: "Why do we need side walls?"
+    a: "Repelling magnets push sideways too, so the train would slide or flip without them."
+  - q: "Why does one spot pull the train down?"
+    a: "One magnet is probably upside down. Check every pole before gluing."
+  - q: "How long does it take?"
+    a: "Four to six hours."
+viva:
+  - q: "Why does the train float?"
+    a: "Like poles repel each other."
+  - q: "How does floating reduce friction?"
+    a: "The train does not touch the track."
+  - q: "What happens when more coins are added?"
+    a: "The gap gets smaller."
+  - q: "Why does the gap stop falling at some point?"
+    a: "Repulsion grows stronger as magnets come closer, until the load is too large."
+  - q: "Why can a permanent magnet train not be stable without guides?"
+    a: "Static magnets alone cannot hold an object steadily in all directions, as Earnshaw's theorem explains."
+  - q: "How do real maglev trains work?"
+    a: "They use controlled electromagnets or superconducting magnets for lift and propulsion."
+  - q: "What is an advantage of real maglev trains?"
+    a: "Very high speed with less wear and noise from rails."
+included: [support, viva-help]
+safety: >-
+  Magnets can pinch fingers and are dangerous if swallowed. An adult should help with glue and cutting.

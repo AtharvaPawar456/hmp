@@ -1,0 +1,70 @@
+category: software
+id: 93
+name: Air Quality Prediction
+highlight: "Forecast pollution levels for a city from weather and past readings."
+tags: [predictive analytics, air quality, aqi, time series, environment, machine learning]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, civil]
+levels: [be, final-year]
+abstract: >-
+  Air pollution affects health, and early warning helps people plan. This project combines past pollution readings with weather data to forecast air quality for the next day and shows the trend on a simple dashboard with plain advice levels.
+applications:
+  - "Environment studies"
+  - "School and public awareness"
+  - "City data analysis"
+  - "Forecasting practice"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data merging"}
+  - {qty: "1", part: "scikit-learn and XGBoost", purpose: "Models"}
+  - {qty: "1", part: "TensorFlow (optional)", purpose: "LSTM comparison"}
+  - {qty: "1", part: "Streamlit and Plotly", purpose: "Dashboard"}
+  - {qty: "1", part: "Central Pollution Control Board data or Kaggle India air quality dataset", purpose: "Pollution readings"}
+  - {qty: "1", part: "Open-Meteo weather data", purpose: "Weather inputs"}
+faq:
+  - q: "Is this an official air quality forecast?"
+    a: "No. It is a student model. Follow official advisories for health decisions."
+  - q: "Which cities can it cover?"
+    a: "Those with enough past data."
+  - q: "How far ahead can it predict?"
+    a: "Mainly the next day. Error grows further out."
+  - q: "Do I need sensors?"
+    a: "No. Public data is enough."
+viva:
+  - q: "What is AQI?"
+    a: "An index that expresses pollution level in simple bands."
+  - q: "What is PM2.5?"
+    a: "Fine particles of 2.5 micrometres or smaller."
+  - q: "Why does weather matter?"
+    a: "Wind and rain disperse or remove pollutants."
+  - q: "What are lag features?"
+    a: "Past values used as inputs."
+  - q: "What is an LSTM?"
+    a: "A neural network that learns from sequences."
+  - q: "Why compare with a persistence baseline?"
+    a: "Tomorrow equals today is often hard to beat."
+  - q: "How are missing values treated?"
+    a: "By interpolation or removal, with care for long gaps."
+included: [support, viva-help]
+description:
+  overview: "A next day air quality forecaster with a dashboard."
+  features:
+    - "City selection"
+    - "Next day forecast with category"
+    - "Trend charts"
+    - "Model and baseline comparison"
+    - "Plain advice by level"
+  tech: "Python, pandas, scikit-learn, XGBoost, optional TensorFlow, Streamlit and Plotly."
+  steps:
+    - "Gather pollution and weather data"
+    - "Clean and merge by date"
+    - "Create lag features"
+    - "Train and compare models"
+    - "Evaluate on recent months"
+    - "Build the dashboard"
+  learn:
+    - "Time series features"
+    - "Model comparison"
+    - "Handling messy data"
+    - "Communicating uncertainty"

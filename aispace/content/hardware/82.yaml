@@ -1,0 +1,48 @@
+category: hardware
+id: 82
+name: IoT-Based Smart Fire Extinguisher Cabinet with Auto Alert
+abstract: >-
+  Fire extinguishers are often missing or empty when needed. This smart cabinet checks that the cylinder is present by weight and IR sensing, watches its pressure, allows access by RFID and alerts a dashboard if the unit is removed without permission or loses pressure.
+applications:
+  - "Factories and warehouses"
+  - "Offices and commercial buildings"
+  - "Schools and hospitals"
+  - "Facility inspection records"
+bom:
+  - {qty: "1", part: "ESP32 microcontroller", purpose: "Monitoring and alerts"}
+  - {qty: "1", part: "Pressure transducer", purpose: "Reads cylinder pressure on a test rig"}
+  - {qty: "1", part: "Load cell with HX711 amplifier", purpose: "Checks cylinder weight"}
+  - {qty: "1", part: "IR proximity sensor", purpose: "Detects presence"}
+  - {qty: "1", part: "RC522 RFID module", purpose: "Authorises access"}
+  - {qty: "1", part: "5 V buzzer", purpose: "Local alarm"}
+  - {qty: "1", part: "I2C LCD display", purpose: "Shows status"}
+  - {qty: "1", part: "Relay module", purpose: "Controls the cabinet lock or lamp"}
+  - {qty: "1", part: "Power adapter", purpose: "Power"}
+  - {qty: "1", part: "Cabinet model with dummy cylinder", purpose: "Demonstration setup"}
+faq:
+  - q: "Do you open or modify a real extinguisher?"
+    a: "No. Use a dummy or an unmodified cylinder and simulate pressure."
+  - q: "Would the cabinet stay locked in a fire?"
+    a: "A real installation must allow instant access. Access control here is for monitoring and demonstration."
+  - q: "Does it replace servicing?"
+    a: "No. Extinguishers still need regular inspection by trained people."
+  - q: "How are alerts sent?"
+    a: "Over Wi-Fi to a dashboard, or by GSM if added."
+viva:
+  - q: "Why monitor both weight and pressure?"
+    a: "Weight shows presence and contents, and pressure shows whether it can discharge."
+  - q: "How does a pressure transducer work?"
+    a: "A diaphragm deforms under pressure and strain elements give a proportional signal."
+  - q: "Which extinguishers have a pressure gauge?"
+    a: "Stored pressure types such as dry powder. CO2 units are checked by weight."
+  - q: "What are the classes of fire?"
+    a: "Fires are grouped by fuel, such as solids, liquids, gases, metals and cooking oils, and each needs a suitable agent."
+  - q: "What is MQTT?"
+    a: "A lightweight publish and subscribe protocol."
+  - q: "Why is a fail-safe lock important?"
+    a: "On power loss or emergency the cabinet must open."
+  - q: "How would you scale to a building?"
+    a: "Give each cabinet an ID and show all on one dashboard."
+included: [kit, report, support, viva-help]
+safety: >-
+  Never open, puncture or heat an extinguisher cylinder. Use a dummy unit for testing.

@@ -1,0 +1,45 @@
+category: hardware
+id: 70
+name: IoT-Based Smart Street Lighting Monitoring and Adaptive Control System
+abstract: >-
+  Street lamps often run at full brightness on empty roads and faults go unnoticed. This model lights four lamps in sequence as a vehicle moves along the street, checks each lamp with its own LDR and reports status and faults to a Flask server and mobile app.
+applications:
+  - "Smart city street lighting"
+  - "Campus and society roads"
+  - "Highway lighting studies"
+  - "Remote maintenance monitoring"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Server and app communication"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Reads sensors and controls lamps"}
+  - {qty: "5", part: "IR sensor", purpose: "One at entry and one at each lamp"}
+  - {qty: "4", part: "LDR", purpose: "Checks that each lamp is glowing"}
+  - {qty: "4", part: "10 k ohm resistor", purpose: "LDR dividers"}
+  - {qty: "4", part: "LED street lamp", purpose: "Model lights"}
+  - {qty: "1", part: "Relay or transistor driver circuit", purpose: "Switches lamps"}
+  - {qty: "1", part: "Rechargeable supply with power management", purpose: "Powers the model"}
+  - {qty: "1", part: "Street model base with PCB and wires", purpose: "Assembly"}
+faq:
+  - q: "How does it know a lamp has failed?"
+    a: "The lamp is commanded on but its LDR sees no light."
+  - q: "Can it run actual street lamps?"
+    a: "No. It is a model with LEDs."
+  - q: "Does it work in daylight?"
+    a: "It can be demonstrated anytime. A separate day and night sensor can keep lamps off in daylight."
+  - q: "Is there a dashboard?"
+    a: "Yes, a web dashboard and mobile application show lamp status."
+viva:
+  - q: "Why use both Arduino Nano and ESP32?"
+    a: "One handles time-critical sensing and control, and the other handles network tasks."
+  - q: "How do the boards exchange data?"
+    a: "Through serial communication with voltage level matching."
+  - q: "How is sequential lighting done?"
+    a: "Each sensor turns on the next lamp and earlier lamps switch off after a delay."
+  - q: "Why place each LDR close to its lamp?"
+    a: "So it reads mainly that lamp and not the others."
+  - q: "How can daylight confuse fault detection?"
+    a: "Sunlight makes the LDR read bright even if the lamp has failed, so checks run in low light."
+  - q: "Why choose SQLite?"
+    a: "It is a small file based database, enough for a prototype."
+  - q: "How does adaptive lighting save energy?"
+    a: "Light is provided only where and when vehicles need it."
+included: [kit, report, support, viva-help]

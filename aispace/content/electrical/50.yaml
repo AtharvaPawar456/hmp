@@ -1,0 +1,48 @@
+category: electrical
+id: 50
+name: Bidirectional DC-DC Converter for Energy Storage
+abstract: >-
+  Storage must both take energy from a DC bus and give it back. This converter uses a half bridge and inductor that work as a buck while charging and a boost while discharging, with current and voltage loops for smooth mode changes.
+applications:
+  - "Microgrid storage interfaces"
+  - "EV powertrain study"
+  - "UPS systems"
+  - "Regenerative energy capture"
+bom:
+  - {qty: "2", part: "Power MOSFET", purpose: "Half bridge switches"}
+  - {qty: "1", part: "Gate driver IC", purpose: "Drives the bridge"}
+  - {qty: "1", part: "Power inductor", purpose: "Energy transfer"}
+  - {qty: "4", part: "Capacitor", purpose: "Bus and battery filtering"}
+  - {qty: "2", part: "Current sensor", purpose: "Loop feedback"}
+  - {qty: "2", part: "Voltage sensor", purpose: "Bus and battery voltage"}
+  - {qty: "1", part: "Microcontroller or DSP board", purpose: "Control loops"}
+  - {qty: "1", part: "Battery with BMS", purpose: "Storage"}
+  - {qty: "1", part: "DC supply and load", purpose: "DC bus emulation"}
+  - {qty: "1", part: "MATLAB, PLECS or LTspice", purpose: "Simulation"}
+faq:
+  - q: "Is simulation enough?"
+    a: "A small prototype is recommended with the simulation."
+  - q: "Can it connect to mains?"
+    a: "No. It is a DC to DC stage."
+  - q: "What control knowledge is needed?"
+    a: "PI controllers and cascaded loops."
+  - q: "What power level is the prototype?"
+    a: "Low power, chosen for safe bench testing."
+viva:
+  - q: "Why is one topology enough for two directions?"
+    a: "The same half bridge is a buck one way and a boost the other."
+  - q: "What is current mode control?"
+    a: "An inner loop regulates inductor current and an outer loop sets its reference."
+  - q: "Why must the inner loop be faster?"
+    a: "So the outer loop sees it as a nearly ideal current source."
+  - q: "How is mode changed smoothly?"
+    a: "By reversing the current reference through zero."
+  - q: "Why is dead time needed?"
+    a: "To avoid shoot through."
+  - q: "What if the battery is disconnected while charging?"
+    a: "Voltage may rise, so over voltage protection is needed."
+  - q: "How is efficiency measured in both modes?"
+    a: "Output power over input power in each direction."
+included: [kit, report, support, viva-help]
+safety: >-
+  A battery on a converter can supply very high fault current. Fuse it and start testing with current limits.

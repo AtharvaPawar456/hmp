@@ -1,0 +1,46 @@
+category: electrical
+id: 15
+name: Wireless BMS for EV Battery Packs
+abstract: >-
+  Battery packs in electric vehicles need many sense wires, which add weight and faults. This prototype places small wireless nodes on cells to report voltage and temperature over BLE to a master, which estimates charge, raises alarms and commands balancing.
+applications:
+  - "Electric vehicle packs"
+  - "Energy storage systems"
+  - "E-bikes"
+  - "BMS architecture research"
+bom:
+  - {qty: "4", part: "ESP32 or nRF microcontroller node", purpose: "Measures and transmits"}
+  - {qty: "4", part: "Cell voltage measurement ADC or IC", purpose: "Accurate cell voltage"}
+  - {qty: "4", part: "Thermistor", purpose: "Cell temperature"}
+  - {qty: "4", part: "Li-ion cell with holder", purpose: "Test pack"}
+  - {qty: "4", part: "Balancing resistor with MOSFET", purpose: "Passive balancing"}
+  - {qty: "1", part: "Master controller board", purpose: "Collects data"}
+  - {qty: "1", part: "Display", purpose: "Shows pack status"}
+  - {qty: "1", part: "Fuse set", purpose: "Protection"}
+faq:
+  - q: "Is it ready for a real vehicle?"
+    a: "No. It is a research prototype without automotive safety certification."
+  - q: "What if the wireless link drops?"
+    a: "The master must treat missing data as a fault and go to a safe state."
+  - q: "Do nodes drain the cells?"
+    a: "Slightly, so sleep modes matter."
+  - q: "How is accuracy checked?"
+    a: "By comparing with a calibrated multimeter and a wired setup."
+viva:
+  - q: "What is cell balancing?"
+    a: "Equalising the charge of series cells so none is overcharged or over-discharged."
+  - q: "How does passive balancing work?"
+    a: "A resistor drains extra charge from a higher cell."
+  - q: "Why is Li-ion voltage monitoring critical?"
+    a: "Overcharge or deep discharge damages cells and can cause thermal runaway."
+  - q: "How can state of charge be estimated?"
+    a: "By coulomb counting combined with open circuit voltage, or with a Kalman filter."
+  - q: "What is gained by going wireless?"
+    a: "Less wiring, lower weight and easier assembly."
+  - q: "What new risks appear?"
+    a: "Interference, latency and security of the radio link."
+  - q: "Why add a timestamp or sequence number?"
+    a: "To detect lost or old data."
+included: [kit, report, support, viva-help]
+safety: >-
+  Lithium cells can burn if shorted, punctured or overcharged. Use holders, fuses and protection, and never leave charging unattended.

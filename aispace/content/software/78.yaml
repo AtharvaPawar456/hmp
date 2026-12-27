@@ -1,0 +1,70 @@
+category: software
+id: 78
+name: Handwritten Answer Sheet Digitizer
+highlight: "Convert handwritten answer sheets into editable text using OCR."
+tags: [computer vision, ocr, handwriting recognition, document digitization, transformers, education]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year, pg]
+abstract: >-
+  Handwritten sheets are hard to search and store. This project cleans scanned pages, separates lines and converts handwriting into editable text with an OCR model, showing the image beside the text for correction. It suits students working on document processing.
+applications:
+  - "Digitizing answer sheets"
+  - "Old notes and records"
+  - "Form processing"
+  - "Research on handwriting recognition"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "OpenCV", purpose: "Deskewing and cleaning"}
+  - {qty: "1", part: "TrOCR or PaddleOCR", purpose: "Handwriting recognition"}
+  - {qty: "1", part: "Hugging Face Transformers", purpose: "Model runtime"}
+  - {qty: "1", part: "Flask or Streamlit", purpose: "Correction screen"}
+  - {qty: "1", part: "python-docx", purpose: "Export"}
+  - {qty: "1", part: "IAM handwriting dataset", purpose: "Training and testing"}
+faq:
+  - q: "How accurate is it?"
+    a: "It depends on neatness and scan quality, so check the text."
+  - q: "Does it read Hindi or Marathi handwriting?"
+    a: "Not by default. That needs a model and data for that script."
+  - q: "Can it grade the answers?"
+    a: "No. It only converts them. Grading is an extension with teacher review."
+  - q: "Do I need a scanner?"
+    a: "A clear phone photo also works."
+viva:
+  - q: "What is OCR?"
+    a: "Turning images of text into machine readable text."
+  - q: "Why is handwriting harder than print?"
+    a: "Shapes vary widely between writers."
+  - q: "What is binarization?"
+    a: "Converting an image to black and white."
+  - q: "Why segment lines first?"
+    a: "Many recognizers work on one line at a time."
+  - q: "What is character error rate?"
+    a: "The share of characters wrong compared with the true text."
+  - q: "What is deskewing?"
+    a: "Straightening a tilted page."
+  - q: "Why keep a correction screen?"
+    a: "Errors must be fixed by a person."
+included: [support, viva-help]
+description:
+  overview: "An OCR tool that turns handwritten pages into editable text."
+  features:
+    - "Scan or photo upload"
+    - "Image cleaning and line splitting"
+    - "Recognition with editable output"
+    - "Image and text side by side"
+    - "Export to document"
+  tech: "Python, OpenCV, TrOCR or PaddleOCR with Hugging Face Transformers, Flask or Streamlit and python-docx."
+  steps:
+    - "Collect sample pages"
+    - "Clean and straighten images"
+    - "Split into lines"
+    - "Run recognition"
+    - "Measure error rate"
+    - "Build correction and export screen"
+  learn:
+    - "Image preprocessing"
+    - "OCR models"
+    - "Error measurement"
+    - "Document workflows"

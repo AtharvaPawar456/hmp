@@ -1,0 +1,43 @@
+category: software
+id: 28
+name: "Question and Answering System using RAG : AI"
+abstract: >-
+  Finding an answer inside long documents is slow. With retrieval augmented generation, the system splits uploaded PDFs, Word or text files into chunks, finds the relevant ones for a question and lets a generative model answer from them. Each user sees only their own files.
+applications:
+  - "Searching research papers"
+  - "Company policy documents"
+  - "Study material question answering"
+  - "Legal or finance document lookup"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django", purpose: "Web application and authentication"}
+  - {qty: "1", part: "NLTK", purpose: "Text preprocessing"}
+  - {qty: "1", part: "Hugging Face Transformers or LLM API", purpose: "Embeddings and answers"}
+  - {qty: "1", part: "Vector index such as FAISS", purpose: "Finds similar chunks"}
+  - {qty: "1", part: "SQLite or PostgreSQL", purpose: "Stores users and sessions"}
+  - {qty: "1", part: "PDF and Word text extraction library", purpose: "Reads documents"}
+faq:
+  - q: "Can it answer from scanned pages?"
+    a: "Only with OCR added."
+  - q: "Will it make up answers?"
+    a: "Retrieval reduces this but cannot remove it, so check the source text."
+  - q: "Is my data private?"
+    a: "Files are separated by user. If you use an external AI API, the text is sent to that provider."
+  - q: "Can it run without internet?"
+    a: "Yes, with local models and enough computer memory."
+viva:
+  - q: "What is RAG?"
+    a: "Retrieving relevant text first and giving it to a language model to answer from."
+  - q: "Why not put the whole document in the prompt?"
+    a: "Models have limited context and cost rises with length."
+  - q: "Why do chunks overlap?"
+    a: "So that information at a boundary is not lost."
+  - q: "What is a vector database or index?"
+    a: "A store that finds the nearest embeddings quickly."
+  - q: "How is RAG different from fine-tuning?"
+    a: "RAG supplies knowledge at question time without changing model weights."
+  - q: "How can you evaluate answers?"
+    a: "Check retrieval accuracy and whether the answer is supported by the retrieved text."
+  - q: "What is prompt injection?"
+    a: "Instructions hidden in input that try to change the model's behaviour."
+included: [support, viva-help]

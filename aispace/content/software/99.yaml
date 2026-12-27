@@ -1,0 +1,70 @@
+category: software
+id: 99
+name: Visual Product Search
+highlight: "Upload a photo and find similar items in a shop's catalog."
+tags: [recommendation system, visual search, image embeddings, e-commerce, clip, similarity]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Shoppers often cannot describe what they want in words. This system turns catalog photos into embeddings and, when a user uploads a picture, returns the items that look most alike. It suits students interested in search and online shops.
+applications:
+  - "Clothing and furniture shops"
+  - "Craft and decor catalogs"
+  - "Duplicate product finding"
+  - "Learning vector search"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "CLIP or ResNet", purpose: "Image embeddings"}
+  - {qty: "1", part: "FAISS", purpose: "Fast similarity search"}
+  - {qty: "1", part: "FastAPI", purpose: "Search service"}
+  - {qty: "1", part: "React or Streamlit", purpose: "Upload screen"}
+  - {qty: "1", part: "SQLite", purpose: "Catalog details"}
+  - {qty: "1", part: "Fashion Product Images dataset from Kaggle", purpose: "Sample catalog"}
+faq:
+  - q: "Can I use my own catalog?"
+    a: "Yes, add your product photos and details."
+  - q: "Will the results match exactly?"
+    a: "No. It finds visually similar items."
+  - q: "Can I search by text too?"
+    a: "With CLIP, yes."
+  - q: "How large a catalog can it handle?"
+    a: "Thousands of items easily on a laptop."
+viva:
+  - q: "What is an image embedding?"
+    a: "A vector that captures what an image looks like."
+  - q: "Why use a pre-trained model?"
+    a: "It already understands many visual features."
+  - q: "What is cosine similarity?"
+    a: "A closeness measure between vectors."
+  - q: "Why use FAISS?"
+    a: "It searches many vectors quickly."
+  - q: "Why remove backgrounds?"
+    a: "So matching focuses on the item."
+  - q: "How is quality measured?"
+    a: "By whether the top results share the right category or look relevant."
+  - q: "What happens when products are added?"
+    a: "Their embeddings are added to the index."
+included: [support, viva-help]
+description:
+  overview: "A photo based product search for a shop catalog."
+  features:
+    - "Photo upload"
+    - "Top similar items"
+    - "Category filter"
+    - "Catalog indexing script"
+    - "Item details view"
+  tech: "Python, CLIP or ResNet, FAISS, FastAPI, SQLite and React or Streamlit."
+  steps:
+    - "Prepare a catalog"
+    - "Create embeddings"
+    - "Build the index"
+    - "Add the search API"
+    - "Make the upload screen"
+    - "Evaluate results and improve"
+  learn:
+    - "Image embeddings"
+    - "Vector search"
+    - "API building"
+    - "Search evaluation"

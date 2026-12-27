@@ -1,0 +1,45 @@
+category: hardware
+id: 66
+name: Smart Water Consumption Monitoring System for Homes
+abstract: >-
+  Homes waste water through leaks and overflowing tanks without noticing. This system measures water used with a flow sensor and tank level with an ultrasonic sensor, shows both on an LCD and cloud dashboard, and closes a solenoid valve when overflow or a leak is detected.
+applications:
+  - "Houses and apartments"
+  - "Hostels and housing societies"
+  - "Tracking water bills"
+  - "Water conservation projects"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Measures and uploads data"}
+  - {qty: "1", part: "YF-S201 water flow sensor", purpose: "Measures water used"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Measures tank level"}
+  - {qty: "1", part: "12 V solenoid valve", purpose: "Shuts off water"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the valve"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Shows usage"}
+  - {qty: "1", part: "12 V adapter with 5 V buck converter", purpose: "Powers valve and board"}
+  - {qty: "1", part: "PVC pipe and fittings", purpose: "Water path"}
+  - {qty: "1", part: "Small tank or container", purpose: "Test setup"}
+faq:
+  - q: "How does it find a leak?"
+    a: "Flow that continues for a long time or at odd hours is treated as a possible leak."
+  - q: "Can I fit it on my home pipeline?"
+    a: "The model is for demonstration. Home plumbing needs a plumber and suitably rated parts."
+  - q: "Is the flow reading exact?"
+    a: "It is good after calibration against a measuring container."
+  - q: "Is the water safe to drink?"
+    a: "The student parts are not certified for drinking water."
+viva:
+  - q: "How does the YF-S201 work?"
+    a: "Water turns a rotor with a magnet, and a Hall sensor gives pulses whose frequency is proportional to flow."
+  - q: "How do you get litres from pulses?"
+    a: "Count pulses and divide by the calibration pulses per litre."
+  - q: "Why use interrupts for counting?"
+    a: "So that no pulse is missed while other tasks run."
+  - q: "How is tank level calculated?"
+    a: "Tank height minus the distance from the sensor to the water."
+  - q: "What should the valve do on power failure?"
+    a: "It returns to its default state, so choose normally closed or open to suit safety needs."
+  - q: "Why add a diode across the solenoid?"
+    a: "To absorb the voltage spike when it is switched off."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep electrical parts above and away from water, and use a low-voltage valve.

@@ -1,0 +1,43 @@
+category: hardware
+id: 69
+name: Smart Parking Slot Detection and Reservation System
+abstract: >-
+  Drivers circle crowded parking lots looking for space. This system senses each slot with ultrasonic and IR sensors, shows free spaces online, lets users reserve one and allows entry only to registered RFID cards with a valid booking. It suits final-year students building smart city projects.
+applications:
+  - "Shopping mall parking"
+  - "Corporate and campus parking"
+  - "Residential societies"
+  - "Smart city prototypes"
+bom:
+  - {qty: "1", part: "ESP32 microcontroller", purpose: "Main controller and Wi-Fi"}
+  - {qty: "3", part: "HC-SR04 ultrasonic sensor", purpose: "Detects cars in slots"}
+  - {qty: "2", part: "IR sensor", purpose: "Detects cars at entry and exit"}
+  - {qty: "1", part: "RC522 RFID module", purpose: "Checks users"}
+  - {qty: "3", part: "RFID tag", purpose: "Identifies bookings"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Shows availability"}
+  - {qty: "2", part: "SG90 servo motor", purpose: "Entry and exit barriers"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers the model"}
+  - {qty: "1", part: "Parking model base", purpose: "Demonstration layout"}
+faq:
+  - q: "Does it include payment?"
+    a: "Booking and access are covered. Payment can be added as an extension."
+  - q: "Can I book from my phone?"
+    a: "Yes, through the Blynk app or web dashboard."
+  - q: "How many slots does the model have?"
+    a: "A few, chosen to suit the sensors and pins."
+  - q: "What if a user never arrives?"
+    a: "A time limit can release the booking."
+viva:
+  - q: "What is Firebase used for?"
+    a: "A cloud database that syncs slot and booking data in real time."
+  - q: "Why use ultrasonic sensors in slots?"
+    a: "They measure distance and are less affected by car colour than IR."
+  - q: "How is a reservation checked at entry?"
+    a: "The card ID is matched with an active booking in the database."
+  - q: "How do you stop double booking?"
+    a: "Update the slot status in one transaction before confirming."
+  - q: "Why could ultrasonic sensors interfere?"
+    a: "Echoes from one can reach another, so they are triggered in turn."
+  - q: "What happens if Wi-Fi fails?"
+    a: "Local detection continues, while bookings cannot sync."
+included: [kit, report, support, viva-help]

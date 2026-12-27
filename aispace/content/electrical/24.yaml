@@ -1,0 +1,46 @@
+category: electrical
+id: 24
+name: Inverted Pendulum Stabiliser
+abstract: >-
+  An upright pendulum falls unless it is corrected continuously. This project moves a cart or rotary arm under the pendulum using encoder or IMU feedback with PID or state feedback control, and tests how well it rejects pushes. It is an advanced control benchmark.
+applications:
+  - "Control education"
+  - "Balance research in robotics"
+  - "Self balancing vehicle study"
+  - "Controller comparison experiments"
+bom:
+  - {qty: "1", part: "Arduino or ESP32 board", purpose: "Runs the controller"}
+  - {qty: "1", part: "Rotary encoder or IMU", purpose: "Measures pendulum angle"}
+  - {qty: "1", part: "DC motor with encoder", purpose: "Moves the cart or arm"}
+  - {qty: "1", part: "Motor driver", purpose: "Powers the motor"}
+  - {qty: "1", part: "Cart and rail or rotary arm", purpose: "Mechanism"}
+  - {qty: "1", part: "Pendulum rod with weight", purpose: "Unstable load"}
+  - {qty: "1", part: "Motor power supply", purpose: "Power"}
+  - {qty: "2", part: "Limit switch", purpose: "Stops travel at the ends"}
+faq:
+  - q: "Can it swing up on its own?"
+    a: "Basic balancing starts from the upright position. Swing-up control is an extension."
+  - q: "Is it hard to build?"
+    a: "Mechanics need care because friction and backlash affect stability."
+  - q: "Which maths is needed?"
+    a: "Basic dynamics and control, plus state space for the advanced method."
+  - q: "Can I change gains live?"
+    a: "Yes, through the tuning interface."
+viva:
+  - q: "Why is the inverted pendulum unstable?"
+    a: "Any small tilt grows because gravity pulls it further from upright."
+  - q: "What is state feedback?"
+    a: "A control signal formed from all states, such as angle, angular speed, position and velocity, each with a gain."
+  - q: "How can the gains be chosen?"
+    a: "By pole placement or LQR."
+  - q: "Why linearise the model?"
+    a: "Near upright, a linear model is accurate and lets us use standard design methods."
+  - q: "What is controllability?"
+    a: "Whether the input can drive all states to desired values."
+  - q: "Why measure cart position as well as angle?"
+    a: "Otherwise the cart drifts to the end of the rail."
+  - q: "What limits real performance?"
+    a: "Sensor resolution, delay, motor saturation and friction."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep fingers clear of the moving cart or arm and fit end stops.

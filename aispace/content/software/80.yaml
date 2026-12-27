@@ -1,0 +1,72 @@
+category: software
+id: 80
+name: Driver Drowsiness Alert
+highlight: "Track eye closure and yawning and sound an alarm when a driver seems drowsy."
+tags: [computer vision, drowsiness detection, driver safety, mediapipe, opencv, real time]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, extc-ece, automobile]
+levels: [diploma, be, final-year]
+abstract: >-
+  Sleepiness while driving causes accidents. This system watches the driver through a camera, measures how long eyes stay closed and counts yawns, and sounds an alarm when signs of drowsiness appear. It is only a driver aid and never a reason to keep driving while tired.
+applications:
+  - "Driver aid demonstrations"
+  - "Fleet safety research"
+  - "Study alertness monitoring"
+  - "Embedded vision projects"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "OpenCV", purpose: "Video input"}
+  - {qty: "1", part: "MediaPipe Face Mesh", purpose: "Eye and mouth points"}
+  - {qty: "1", part: "Webcam or USB camera", purpose: "Input"}
+  - {qty: "1", part: "Buzzer or speaker", purpose: "Alarm"}
+  - {qty: "1", part: "Raspberry Pi (optional)", purpose: "Portable setup"}
+  - {qty: "1", part: "Yawning and drowsiness datasets from Kaggle", purpose: "Testing"}
+faq:
+  - q: "Can I rely on it to drive safely?"
+    a: "No. If you feel tired, stop and rest."
+  - q: "Does it work with glasses?"
+    a: "Often, but glare can reduce accuracy."
+  - q: "Does it work at night?"
+    a: "Poorly without an infrared camera and light."
+  - q: "Does it record video?"
+    a: "It does not need to store video."
+viva:
+  - q: "What is eye aspect ratio?"
+    a: "A ratio of eye height to width that falls when the eye closes."
+  - q: "How are blinks separated from sleep?"
+    a: "By how long the eyes stay closed."
+  - q: "How is a yawn detected?"
+    a: "By mouth opening staying large for some time."
+  - q: "What is PERCLOS?"
+    a: "The share of time the eyes are mostly closed in a window."
+  - q: "Why set thresholds per person?"
+    a: "Eye shapes differ."
+  - q: "Why are false alarms a problem?"
+    a: "Drivers may switch the system off."
+  - q: "What are its limits?"
+    a: "Poor light, head turns and covered eyes."
+included: [support, viva-help]
+description:
+  overview: "A real time drowsiness alarm using face landmarks."
+  features:
+    - "Live eye and mouth tracking"
+    - "Personal calibration at start"
+    - "Sound alarm"
+    - "Event log"
+    - "Warning that it is only an aid"
+  tech: "Python, OpenCV, MediaPipe Face Mesh and an optional Raspberry Pi with buzzer."
+  steps:
+    - "Capture video and find face points"
+    - "Compute eye and mouth ratios"
+    - "Calibrate for the user"
+    - "Set time based alarm rules"
+    - "Add sound and log"
+    - "Test in varied light, while parked or in simulation"
+  learn:
+    - "Landmark geometry"
+    - "Real time processing"
+    - "Threshold design"
+    - "Safety limits of AI"
+note: >-
+  This is a driver aid only. It is never a reason to keep driving when tired, so stop and rest.

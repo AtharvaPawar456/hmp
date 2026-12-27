@@ -1,0 +1,47 @@
+category: electrical
+id: 10
+name: Sine Wave Inverter with PIC and SG3524
+abstract: >-
+  Many appliances need clean AC even when only a battery is available. This inverter converts 12 V DC to sine wave AC using sinusoidal PWM from a PIC with the SG3524, a MOSFET stage, a step-up transformer and an LC filter. Students study waveform quality and efficiency.
+applications:
+  - "Home backup inverters"
+  - "Solar power systems"
+  - "Portable AC supply study"
+  - "Power electronics laboratory"
+bom:
+  - {qty: "1", part: "PIC microcontroller", purpose: "Generates the SPWM pattern"}
+  - {qty: "1", part: "SG3524 PWM IC", purpose: "PWM control and protection"}
+  - {qty: "4", part: "Power MOSFET", purpose: "Switching stage"}
+  - {qty: "2", part: "Gate driver IC", purpose: "Drives the MOSFETs"}
+  - {qty: "1", part: "Step-up transformer", purpose: "Raises the voltage"}
+  - {qty: "1", part: "LC filter (inductor and capacitor)", purpose: "Smooths the output"}
+  - {qty: "1", part: "12 V battery", purpose: "DC input"}
+  - {qty: "1", part: "Heat sink", purpose: "Cooling"}
+  - {qty: "1", part: "Fuse and protection circuit", purpose: "Overload and low battery protection"}
+faq:
+  - q: "Can I run household appliances?"
+    a: "Only small loads within the rating you design and test."
+  - q: "Is the output a pure sine?"
+    a: "It is close to sine after filtering. THD measurement shows how close."
+  - q: "Which software is used?"
+    a: "MPLAB X with XC8, and Proteus for simulation."
+  - q: "Is it safe for beginners?"
+    a: "No. The output is dangerous and needs supervision."
+viva:
+  - q: "What is SPWM?"
+    a: "PWM whose pulse width varies following a sine wave, so the average is sinusoidal."
+  - q: "What is modulation index?"
+    a: "The ratio of reference sine amplitude to carrier amplitude."
+  - q: "Why is an LC filter used?"
+    a: "It removes the switching frequency and keeps the fundamental."
+  - q: "What is THD?"
+    a: "Total harmonic distortion, the harmonic content compared with the fundamental."
+  - q: "Why is dead time required?"
+    a: "To prevent both devices in a leg from conducting together."
+  - q: "Why use a transformer?"
+    a: "To step the low voltage up and give isolation."
+  - q: "What affects efficiency?"
+    a: "Switching and conduction losses and transformer losses."
+included: [kit, report, support, viva-help]
+safety: >-
+  The output is 230 V AC and can be fatal. Enclose all live parts, fuse the battery and test only with a qualified supervisor.

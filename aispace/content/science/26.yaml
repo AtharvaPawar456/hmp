@@ -1,0 +1,46 @@
+category: science
+id: 26
+name: Arduino Heat and Smoke Alarm
+abstract: >-
+  Heat and smoke are early signs of fire. This alarm uses a temperature sensor and an MQ-2 gas and smoke sensor with an Arduino Uno. It gives a warning when it gets hot and a full alarm when heat and smoke or gas rise together. The demonstration is done without real fire.
+applications:
+  - "Science exhibitions"
+  - "Fire safety awareness"
+  - "Learning sensors and programming"
+  - "Model of building alarms"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Controller"}
+  - {qty: "1", part: "MQ-2 gas and smoke sensor module", purpose: "Detects smoke and gas"}
+  - {qty: "1", part: "DHT11 or LM35 temperature sensor", purpose: "Measures temperature"}
+  - {qty: "1", part: "Active buzzer", purpose: "Alarm sound"}
+  - {qty: "3", part: "LED (green, yellow and red)", purpose: "Status"}
+  - {qty: "3", part: "220 ohm resistor", purpose: "Protects LEDs"}
+  - {qty: "1", part: "Breadboard with jumper wires", purpose: "Connections"}
+  - {qty: "1", part: "USB power bank", purpose: "Power"}
+faq:
+  - q: "Can this protect my house from fire?"
+    a: "No. It is a learning model. Use certified smoke alarms."
+  - q: "How do I test without fire?"
+    a: "Use warm air from a hair dryer and a smoke free gas sample with an adult."
+  - q: "Why does the MQ-2 read high at first?"
+    a: "Its heater needs some minutes to warm up."
+  - q: "How long does it take?"
+    a: "Four to five hours."
+viva:
+  - q: "Why use two sensors?"
+    a: "To reduce false alarms and give staged warnings."
+  - q: "What is the warning temperature in this build?"
+    a: "Above 45 degrees Celsius."
+  - q: "How does the MQ-2 work?"
+    a: "A heated sensing layer changes resistance when gas or smoke reaches it."
+  - q: "What is a baseline reading?"
+    a: "The value in clean air used for comparison."
+  - q: "What is the difference between an active and passive buzzer?"
+    a: "An active buzzer sounds with DC, while a passive one needs a changing signal."
+  - q: "Why is a threshold needed?"
+    a: "To decide when a reading is dangerous."
+  - q: "What should you do in a real fire?"
+    a: "Alert others, leave quickly and call the fire brigade on 101."
+included: [support, viva-help]
+safety: >-
+  Never use real fire or release cylinder gas to test the alarm. An adult must supervise the hair dryer and any gas sample.

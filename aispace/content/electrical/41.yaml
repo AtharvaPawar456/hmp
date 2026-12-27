@@ -1,0 +1,48 @@
+category: electrical
+id: 41
+name: Solar EV Charging Station
+abstract: >-
+  Electric vehicles are cleanest when the charging energy is renewable. This project designs a charging station fed by solar panels, buffered by a battery and backed by the grid, where a controller sets charging power from sunlight, battery level and grid availability.
+applications:
+  - "Workplace and campus charging"
+  - "Rural charging points"
+  - "E-bike and e-rickshaw charging study"
+  - "Energy management research"
+bom:
+  - {qty: "1", part: "Solar panel", purpose: "Primary source"}
+  - {qty: "1", part: "MPPT charge controller", purpose: "Harvests maximum power"}
+  - {qty: "1", part: "Buffer battery with BMS", purpose: "Stores energy"}
+  - {qty: "1", part: "Bidirectional DC-DC converter", purpose: "Charges and discharges the buffer"}
+  - {qty: "1", part: "E-bike charger module", purpose: "Charges the vehicle battery"}
+  - {qty: "1", part: "Arduino or ESP32 board", purpose: "Energy management"}
+  - {qty: "1", part: "Current and voltage sensor set", purpose: "Monitors power flow"}
+  - {qty: "2", part: "Relay or contactor", purpose: "Source selection"}
+  - {qty: "2", part: "Fuse and protection device", purpose: "Safety"}
+  - {qty: "1", part: "E-bike battery as test load", purpose: "Demonstration vehicle"}
+faq:
+  - q: "Can it charge an electric car?"
+    a: "No. The prototype works at e-bike scale."
+  - q: "Is a grid connection needed?"
+    a: "It is a backup. The demonstration can emulate it with a supply."
+  - q: "Can it be done only in simulation?"
+    a: "Yes, Simulink can verify the control logic."
+  - q: "How long does a charge take?"
+    a: "It depends on battery size and available power."
+viva:
+  - q: "Why is a DC bus used?"
+    a: "Solar, battery and charger are DC, so fewer conversion stages are needed."
+  - q: "What is the buffer battery for?"
+    a: "To supply charging when sunlight is low and absorb surplus."
+  - q: "Why limit the charging current?"
+    a: "To protect the vehicle battery and match available power."
+  - q: "What are CC and CV charging?"
+    a: "Constant current first, then constant voltage as the battery fills."
+  - q: "What are safety interlocks?"
+    a: "Conditions that must be met before power is applied, such as a good connection."
+  - q: "How is solar array size estimated?"
+    a: "From daily charging energy, sun hours and losses."
+  - q: "What is V2G?"
+    a: "Vehicle to grid, returning energy from a vehicle battery to the grid."
+included: [kit, report, support, viva-help]
+safety: >-
+  Battery and charger circuits carry high current and mains may be involved. Fuse everything and work under qualified supervision.

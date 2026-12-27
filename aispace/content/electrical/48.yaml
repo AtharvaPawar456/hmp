@@ -1,0 +1,44 @@
+category: electrical
+id: 48
+name: Energy-Efficient Street Lighting
+abstract: >-
+  Street lights often burn at full power on empty roads. This controller switches lamps on at dusk, dims them when no one is near and brightens them on motion, lets neighbouring poles warn each other and measures the energy saved.
+applications:
+  - "Municipal street lighting"
+  - "Campus roads"
+  - "Highway service areas"
+  - "Parking areas"
+bom:
+  - {qty: "2", part: "Arduino or ESP32 board", purpose: "Pole controllers"}
+  - {qty: "2", part: "LED street light module", purpose: "Lamps"}
+  - {qty: "2", part: "LED driver with PWM input", purpose: "Dimming"}
+  - {qty: "1", part: "LDR with resistor", purpose: "Detects dusk"}
+  - {qty: "2", part: "PIR or radar sensor", purpose: "Detects movement"}
+  - {qty: "1", part: "Energy meter module", purpose: "Measures consumption"}
+  - {qty: "1", part: "DC power supply", purpose: "Power"}
+  - {qty: "1", part: "Model road and poles", purpose: "Demonstration"}
+faq:
+  - q: "How much energy is saved?"
+    a: "It depends on traffic and dimming level. The project measures it."
+  - q: "Is it safe to dim road lights?"
+    a: "Lights stay at a minimum level and brighten on movement. Real roads must follow lighting standards."
+  - q: "Do poles talk to each other?"
+    a: "Yes, so that lamps ahead brighten early."
+  - q: "Is the dashboard included?"
+    a: "It is an optional MQTT feature, so confirm with us."
+viva:
+  - q: "How does PWM dim an LED?"
+    a: "By switching it rapidly and varying the on time."
+  - q: "Why use both LDR and PIR?"
+    a: "One tells day from night and the other detects people."
+  - q: "What is the limit of a PIR for vehicles?"
+    a: "Its range is short and it works poorly for distant or fast objects, where radar is better."
+  - q: "Why keep a minimum brightness?"
+    a: "For safety and visibility."
+  - q: "What is luminous efficacy?"
+    a: "Light output per watt of power."
+  - q: "How are savings calculated?"
+    a: "Compare measured energy with a lamp always at full brightness."
+  - q: "How can faults be reported?"
+    a: "By checking current drawn when the lamp is commanded on."
+included: [kit, report, support, viva-help]

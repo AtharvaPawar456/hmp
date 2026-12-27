@@ -1,0 +1,43 @@
+category: science
+id: 30
+name: Classroom Temperature Data Logger with Arduino and Python
+abstract: >-
+  How does the temperature in your classroom change during the day? An Arduino with a DHT22 sends readings to a laptop every minute, a Python script saves them with time stamps and another draws graphs and finds the highest, lowest and average values.
+applications:
+  - "Science and computer projects"
+  - "Studying classroom comfort"
+  - "Learning data analysis with Python"
+  - "Environmental monitoring practice"
+bom:
+  - {qty: "1", part: "Arduino Uno", purpose: "Reads the sensor"}
+  - {qty: "1", part: "DHT22 sensor", purpose: "Temperature and humidity"}
+  - {qty: "1", part: "10 k ohm resistor (if not on module)", purpose: "Pull-up for data line"}
+  - {qty: "1", part: "USB cable", purpose: "Sends data to the laptop"}
+  - {qty: "1", part: "Laptop with Python 3", purpose: "Records and analyses"}
+  - {qty: "1", part: "pyserial, pandas and matplotlib libraries", purpose: "Logging and graphs"}
+  - {qty: "1", part: "Breadboard with wires", purpose: "Connections"}
+faq:
+  - q: "Does the laptop need to stay on?"
+    a: "Yes, for the whole logging time, as it saves the data."
+  - q: "Do I need to know Python?"
+    a: "Basics are enough, and the project helps you learn."
+  - q: "Can I open the data in Excel?"
+    a: "Yes, it is a CSV file."
+  - q: "How long does it take?"
+    a: "Five to six hours, plus one day of logging."
+viva:
+  - q: "What is serial communication?"
+    a: "Sending data one bit after another over a connection."
+  - q: "What is a CSV file?"
+    a: "A text file in which values are separated by commas."
+  - q: "Why add time stamps?"
+    a: "To know when each reading was taken."
+  - q: "What does pandas do?"
+    a: "It loads and analyses tables of data."
+  - q: "What is relative humidity?"
+    a: "The amount of water vapour in air compared with the most it can hold at that temperature."
+  - q: "Why should the sensor be away from windows?"
+    a: "Direct sunlight would give wrong readings."
+  - q: "How can you check that the sensor is reliable?"
+    a: "Compare it with a trusted thermometer."
+included: [support, viva-help]

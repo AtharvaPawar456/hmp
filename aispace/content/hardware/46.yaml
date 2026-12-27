@@ -1,0 +1,42 @@
+category: hardware
+id: 46
+name: Smart Automatic Street Light System
+abstract: >-
+  Street lights left on in daylight waste a lot of electricity. This model uses an LDR to sense daylight and an Arduino Nano to switch lamps on at dusk and off at dawn through a relay. It needs no manual switching and is a clear example of smart city automation.
+applications:
+  - "Road and campus lighting"
+  - "Parking lots and garages"
+  - "Garden and gate lamps"
+  - "Energy saving demonstrations"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Makes the switching decision"}
+  - {qty: "1", part: "LDR", purpose: "Senses ambient light"}
+  - {qty: "1", part: "10 k ohm resistor", purpose: "Forms a voltage divider with the LDR"}
+  - {qty: "1", part: "5 V relay module", purpose: "Switches the lamp circuit"}
+  - {qty: "4", part: "LED", purpose: "Represents street lamps"}
+  - {qty: "4", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "5 V to 9 V power supply", purpose: "Powers the circuit"}
+  - {qty: "1", part: "Cardboard road model and jumper wires", purpose: "Demonstration setup"}
+faq:
+  - q: "Does it save energy by itself?"
+    a: "It stops lamps running in daylight. The saving depends on how the lamps were used before."
+  - q: "Will a car headlight switch it off?"
+    a: "A brief flash can be ignored by adding a time delay in the code."
+  - q: "Can it run real street lamps?"
+    a: "The model uses LEDs. Real lamps need rated switching gear installed by a professional."
+  - q: "Is this suitable for beginners?"
+    a: "Yes. It is one of the easiest Arduino projects."
+viva:
+  - q: "What is an LDR?"
+    a: "A resistor whose resistance falls when more light falls on it."
+  - q: "Why is a voltage divider needed?"
+    a: "The Arduino reads voltage, not resistance, and the divider converts one to the other."
+  - q: "Why add hysteresis?"
+    a: "To stop flickering at dusk when the light level is near the limit."
+  - q: "Where should the LDR be placed?"
+    a: "Where daylight reaches it but the lamp it controls does not."
+  - q: "Why use a relay?"
+    a: "It lets the low-voltage board switch a higher power circuit safely isolated."
+  - q: "How could it dim lights when the road is empty?"
+    a: "Add motion sensors and control LED brightness with PWM."
+included: [kit, report, support, viva-help]

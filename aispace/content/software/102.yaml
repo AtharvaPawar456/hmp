@@ -1,0 +1,69 @@
+category: software
+id: 102
+name: Speech Emotion Recognition
+highlight: "Detect emotions such as anger or happiness from voice clips."
+tags: [speech ai, emotion recognition, audio classification, mfcc, deep learning, librosa]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [be, final-year]
+abstract: >-
+  Tone of voice carries feelings. This project extracts sound features from short voice clips and classifies emotions such as happy, sad, angry or neutral. It shows results with confidence and discusses why emotion detection is uncertain.
+applications:
+  - "Call quality study"
+  - "Human computer interaction"
+  - "Audio classification learning"
+  - "Research on voice interfaces"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "librosa", purpose: "Audio features"}
+  - {qty: "1", part: "TensorFlow or PyTorch", purpose: "Model"}
+  - {qty: "1", part: "scikit-learn", purpose: "Baseline and metrics"}
+  - {qty: "1", part: "Streamlit", purpose: "Record and upload screen"}
+  - {qty: "1", part: "RAVDESS and TESS emotion speech datasets", purpose: "Training data"}
+faq:
+  - q: "Can it know how someone really feels?"
+    a: "No. It guesses from voice patterns."
+  - q: "Does it work in Indian languages?"
+    a: "Accuracy is likely lower, since the data is mainly acted English."
+  - q: "Can I record in the app?"
+    a: "Yes, or upload a clip."
+  - q: "Should it be used to judge people?"
+    a: "No."
+viva:
+  - q: "What are MFCCs?"
+    a: "Compact features of the sound spectrum based on human hearing."
+  - q: "What is a spectrogram?"
+    a: "A picture of frequency strength over time."
+  - q: "Why is acted speech a limitation?"
+    a: "Acted emotions are clearer than real ones."
+  - q: "Why split by speaker?"
+    a: "So the test uses voices unseen in training."
+  - q: "What is data augmentation for audio?"
+    a: "Adding noise or changing pitch and speed."
+  - q: "Why use a confusion matrix?"
+    a: "To see which emotions are mixed up."
+  - q: "What ethical care is needed?"
+    a: "Record with consent and avoid judging people with it."
+included: [support, viva-help]
+description:
+  overview: "A voice clip emotion classifier with confidence."
+  features:
+    - "Record or upload audio"
+    - "Emotion result with confidence"
+    - "Waveform and spectrogram"
+    - "Speaker independent testing"
+    - "Clear limits statement"
+  tech: "Python, librosa, TensorFlow or PyTorch, scikit-learn and Streamlit."
+  steps:
+    - "Prepare emotion datasets"
+    - "Extract MFCC and spectrogram features"
+    - "Train a baseline"
+    - "Train a neural model"
+    - "Test on unseen speakers"
+    - "Build the screen"
+  learn:
+    - "Audio features"
+    - "Classification"
+    - "Honest evaluation"
+    - "Ethical use"

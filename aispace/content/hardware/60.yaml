@@ -1,0 +1,44 @@
+category: hardware
+id: 60
+name: Smart Soil Quality Analysis and Automated Fertilizer Recommendation System
+abstract: >-
+  Farmers often add fertiliser without knowing what the soil already has. This system reads nitrogen, phosphorus, potassium, pH and moisture with sensors, shows them on a screen and cloud dashboard, and suggests fertiliser for the chosen crop from set requirement values. The advice is indicative and should be checked against a soil laboratory report.
+applications:
+  - "Precision farming trials"
+  - "Greenhouse nutrient management"
+  - "Agricultural college projects"
+  - "Demonstrations of balanced fertiliser use"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads sensors and runs the logic"}
+  - {qty: "1", part: "RS485 soil NPK sensor", purpose: "Estimates nitrogen, phosphorus and potassium"}
+  - {qty: "1", part: "MAX485 TTL to RS485 converter", purpose: "Connects the NPK sensor"}
+  - {qty: "1", part: "Soil pH sensor module", purpose: "Measures acidity"}
+  - {qty: "1", part: "Capacitive soil moisture sensor", purpose: "Measures water content"}
+  - {qty: "1", part: "0.96 inch OLED display", purpose: "Shows readings"}
+  - {qty: "1", part: "12 V power adapter with 5 V buck converter", purpose: "Powers sensors and board"}
+  - {qty: "1", part: "Jumper wires and PCB", purpose: "Assembly"}
+faq:
+  - q: "Are the NPK readings as good as a lab test?"
+    a: "No. Low-cost probes give estimates. Compare them with a laboratory test."
+  - q: "Does it add fertiliser by itself?"
+    a: "It recommends what to add. Automatic dosing needs pumps and tanks, which are an extension."
+  - q: "Which crops are supported?"
+    a: "Those whose requirement values you enter in the program."
+  - q: "Can it run in a field without Wi-Fi?"
+    a: "It can show readings on the display. Cloud logging needs a network."
+viva:
+  - q: "What do N, P and K do for plants?"
+    a: "Nitrogen supports leaf growth, phosphorus roots and flowering, and potassium overall strength and water balance."
+  - q: "Why is pH important?"
+    a: "It controls how well plants can take up nutrients."
+  - q: "What protocol does the NPK sensor use?"
+    a: "Modbus RTU over RS485."
+  - q: "Why use RS485?"
+    a: "It uses differential signals, which resist noise over long cables."
+  - q: "How is the recommendation worked out?"
+    a: "The required amount minus the measured amount for the crop, converted into a suitable fertiliser quantity."
+  - q: "Why does moisture affect readings?"
+    a: "Probe readings depend on conductivity, which changes with water in the soil."
+  - q: "What is the harm of too much fertiliser?"
+    a: "It damages soil, wastes money and pollutes water."
+included: [kit, report, support, viva-help]

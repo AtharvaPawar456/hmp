@@ -1,0 +1,43 @@
+category: software
+id: 26
+name: AI Video Summarization and Quiz Generation Project
+abstract: >-
+  Long videos take time to revise. This web application takes a video or link, turns its speech into a transcript, summarizes it with NLP and generative AI and creates a quiz to check understanding. Each user has a secure account.
+applications:
+  - "Students revising lectures"
+  - "Teachers preparing quizzes"
+  - "Coaching and training centres"
+  - "Corporate learning"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django", purpose: "Web application and login"}
+  - {qty: "1", part: "NLTK", purpose: "Text cleaning and keywords"}
+  - {qty: "1", part: "Speech to text model such as Whisper", purpose: "Makes the transcript"}
+  - {qty: "1", part: "Generative AI API or local open model", purpose: "Summaries and questions"}
+  - {qty: "1", part: "FFmpeg", purpose: "Extracts audio from video"}
+  - {qty: "1", part: "SQLite database", purpose: "Stores users and results"}
+faq:
+  - q: "Does it work with any video?"
+    a: "It needs clear speech. Noisy audio gives weaker transcripts."
+  - q: "Can I use any online video link?"
+    a: "Only where the platform's terms and the owner allow it."
+  - q: "Are the quiz questions always correct?"
+    a: "No. Review them before using in class."
+  - q: "Do I need a powerful computer?"
+    a: "Short videos run on a normal laptop, though transcription is slower without a GPU."
+viva:
+  - q: "What are the main stages?"
+    a: "Audio extraction, speech to text, cleaning, summarizing and question generation."
+  - q: "What is extractive and abstractive summarization?"
+    a: "Extractive picks existing sentences, abstractive writes new ones."
+  - q: "Why split the transcript into chunks?"
+    a: "Models accept limited input length."
+  - q: "What is a hallucination?"
+    a: "Output that sounds right but is not supported by the source."
+  - q: "How can quiz quality be checked?"
+    a: "Compare each question and answer with the transcript text."
+  - q: "Why use authentication?"
+    a: "To keep each user's videos and results private."
+  - q: "How do you measure transcript accuracy?"
+    a: "With word error rate."
+included: [support, viva-help]

@@ -1,0 +1,47 @@
+category: electrical
+id: 13
+name: Soft Starter for Three-Phase Induction Motor
+abstract: >-
+  Starting a motor directly on line draws a large inrush current and jerks the load. This soft starter raises the motor voltage gradually by changing thyristor firing angles, then closes a bypass contactor, and compares current with and without it.
+applications:
+  - "Pumps and fans"
+  - "Conveyors"
+  - "Compressors"
+  - "Motor protection study"
+bom:
+  - {qty: "1", part: "PIC microcontroller", purpose: "Times the firing pulses"}
+  - {qty: "6", part: "SCR or thyristor module", purpose: "Controls motor voltage"}
+  - {qty: "1", part: "Zero-crossing detector circuit", purpose: "Synchronises with mains"}
+  - {qty: "6", part: "Opto-isolated firing driver", purpose: "Triggers thyristors safely"}
+  - {qty: "3", part: "Current transformer", purpose: "Measures line current"}
+  - {qty: "1", part: "Three-phase contactor", purpose: "Bypass after ramp"}
+  - {qty: "1", part: "Three-phase induction motor", purpose: "Load"}
+  - {qty: "1", part: "MCB and overload relay", purpose: "Protection"}
+  - {qty: "6", part: "Snubber network", purpose: "Limits voltage spikes"}
+faq:
+  - q: "Can this be built at home?"
+    a: "No. It needs a three-phase supply and an electrical lab."
+  - q: "Does it save energy while running?"
+    a: "Its main job is gentle starting. The bypass takes over afterwards."
+  - q: "Can the ramp time be changed?"
+    a: "Yes, in the firmware."
+  - q: "Is it the same as a VFD?"
+    a: "No. It changes voltage only, not frequency."
+viva:
+  - q: "Why is starting current high?"
+    a: "At standstill there is little back EMF, so current may be five to seven times rated."
+  - q: "How does phase angle control reduce voltage?"
+    a: "Delaying the firing means only part of each half cycle reaches the motor."
+  - q: "How does torque vary with voltage?"
+    a: "Roughly with the square of voltage."
+  - q: "Why detect zero crossing?"
+    a: "It is the timing reference for the firing angle."
+  - q: "Why use opto isolators?"
+    a: "To separate the low-voltage controller from mains."
+  - q: "Why bypass the thyristors after starting?"
+    a: "To avoid their losses and heating."
+  - q: "What is a drawback of phase control?"
+    a: "It creates harmonics in the supply."
+included: [kit, report, support, viva-help]
+safety: >-
+  This uses a three-phase mains supply, which is extremely dangerous. Work only in an electrical lab with qualified supervision, protection and earthing.

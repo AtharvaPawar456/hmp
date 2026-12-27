@@ -1,0 +1,74 @@
+category: software
+id: 60
+name: Chat with Your Database
+highlight: "Ask questions in plain English, get safe read-only SQL and see the results as charts."
+tags: [generative ai, text to sql, database, data visualization, analytics, chatbot]
+difficulty: advanced
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Managers need answers from data but may not know SQL. This chatbot turns a plain English question into a query, checks that it only reads data, runs it with a read-only database user and shows a table or chart along with the query used. It suits final-year students working with databases and AI.
+applications:
+  - "Small business sales reports"
+  - "College record queries"
+  - "Internal dashboards"
+  - "Learning SQL by example"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "PostgreSQL or SQLite", purpose: "Sample database"}
+  - {qty: "1", part: "LLM API or local model", purpose: "Writes SQL"}
+  - {qty: "1", part: "SQLAlchemy", purpose: "Database access and schema reading"}
+  - {qty: "1", part: "sqlglot", purpose: "Parses and validates queries"}
+  - {qty: "1", part: "Plotly", purpose: "Charts"}
+  - {qty: "1", part: "Streamlit", purpose: "Chat interface"}
+  - {qty: "1", part: "Public sample dataset such as Chinook", purpose: "Test data"}
+faq:
+  - q: "Can it delete or change data?"
+    a: "No. The database user has read permission only and other statements are rejected."
+  - q: "Are the answers always right?"
+    a: "No. The generated SQL is shown so you can check it."
+  - q: "Can I connect my own database?"
+    a: "Yes, with a read-only account."
+  - q: "Is data sent to an AI service?"
+    a: "Only the question and table structure need to be sent. A local model avoids even that."
+viva:
+  - q: "What is text to SQL?"
+    a: "Converting a natural language question into a SQL query."
+  - q: "What is SQL injection?"
+    a: "Harmful SQL slipped into input so the database runs unintended commands."
+  - q: "What is prompt injection?"
+    a: "Text that tries to make the model ignore its instructions."
+  - q: "Which safeguards are used?"
+    a: "A read-only user, parsing to allow only SELECT, row limits, time limits and a table allow list."
+  - q: "Why is the read-only user the main protection?"
+    a: "It works even if the model or checks fail."
+  - q: "Why send the schema to the model?"
+    a: "So it uses correct table and column names."
+  - q: "How do you evaluate accuracy?"
+    a: "Compare results with those of hand written queries on test questions."
+included: [support, viva-help]
+description:
+  overview: "A chat interface that answers data questions by generating and safely running SQL."
+  features:
+    - "Plain English questions"
+    - "Read-only database user and SELECT only check"
+    - "Row and time limits"
+    - "Table and chart output with the SQL shown"
+    - "Injection safeguards: parsed queries, allow listed tables and instructions kept apart from data"
+  tech: "Python, SQLAlchemy and sqlglot for schema reading and query checking, PostgreSQL or SQLite, a local model through Ollama or a paid LLM API, Plotly for charts and Streamlit for chat."
+  steps:
+    - "Prepare a sample database and a read-only user"
+    - "Read the schema and build the prompt"
+    - "Generate SQL with example questions"
+    - "Parse and reject anything other than a single SELECT"
+    - "Run with limits and render tables and charts"
+    - "Test with tricky and malicious inputs"
+    - "Measure accuracy on a question set"
+  learn:
+    - "SQL and database permissions"
+    - "LLM prompting"
+    - "Input validation"
+    - "Data visualization"
+note: >-
+  Always use a read-only database account. Generated SQL is validated, but SQL injection and prompt injection risks remain, so never connect it to sensitive data without proper review.

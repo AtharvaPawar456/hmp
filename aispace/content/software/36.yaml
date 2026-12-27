@@ -1,0 +1,42 @@
+needs_review: "This is a service for businesses, not a student project, so viva questions may not apply. Should the viva section be shown for it at all?"
+category: software
+id: 36
+name: WhatsApp Retention Marketing for Cafés
+abstract: >-
+  Many cafés have happy regulars but no easy way to invite them back. This service sets up a QR code sign-up, a simple customer list and automatic birthday, festival and offer messages on WhatsApp, with the customer's clear consent. It is meant for café and restaurant owners.
+applications:
+  - "Cafés and coffee shops"
+  - "Restaurants"
+  - "Bakeries and dessert shops"
+  - "Juice and snack outlets"
+bom:
+  - {qty: "1", part: "WhatsApp business messaging platform", purpose: "Sends approved messages"}
+  - {qty: "1", part: "Automation tool or script", purpose: "Schedules and triggers messages"}
+  - {qty: "1", part: "Mobile sign-up page", purpose: "Collects details with consent"}
+  - {qty: "1", part: "QR code standee or table card", purpose: "Lets customers join"}
+  - {qty: "1", part: "Customer dashboard or spreadsheet", purpose: "Stores the list"}
+faq:
+  - q: "Do my customers need to install anything?"
+    a: "They only need WhatsApp and a phone camera or link."
+  - q: "Do customers agree to receive messages?"
+    a: "Yes. The sign-up asks for clear consent, and people can stop at any time."
+  - q: "Are there message charges?"
+    a: "WhatsApp business messaging has platform charges. Ask us about them before starting."
+  - q: "Who owns the customer list?"
+    a: "You do."
+  - q: "What do I need to do?"
+    a: "Share your offers and messages for approval and place the QR code where customers can see it."
+viva:
+  - q: "What is customer retention?"
+    a: "Getting existing customers to come back."
+  - q: "Why is consent needed?"
+    a: "Sending unwanted messages harms trust and breaks platform rules and data protection law."
+  - q: "What is a message template?"
+    a: "A pre-approved message format used to start business messages."
+  - q: "Why use a QR code?"
+    a: "It lets customers join quickly without typing a web address."
+  - q: "How can results be measured?"
+    a: "By sign-ups, offer redemptions and repeat visits."
+  - q: "Why should messages not be too frequent?"
+    a: "Customers may opt out or block the number."
+included: [support]

@@ -1,0 +1,69 @@
+category: software
+id: 100
+name: Music Recommender by Mood
+highlight: "Build playlists from audio features and the listener's chosen mood."
+tags: [recommendation system, music, mood, audio features, playlist, machine learning]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [be, final-year]
+abstract: >-
+  Music choice often depends on how we feel. This project extracts or reads audio features such as tempo and energy, groups songs by mood and builds a playlist for the mood the listener selects. Likes and skips can improve suggestions.
+applications:
+  - "Personal playlists"
+  - "Study and relaxation mixes"
+  - "Event music planning"
+  - "Audio feature learning"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "librosa", purpose: "Extracts audio features"}
+  - {qty: "1", part: "scikit-learn", purpose: "Clustering and classification"}
+  - {qty: "1", part: "Streamlit", purpose: "Player interface"}
+  - {qty: "1", part: "SQLite", purpose: "Songs and preferences"}
+  - {qty: "1", part: "Free Music Archive or Kaggle Spotify features dataset", purpose: "Data"}
+faq:
+  - q: "Does it read my mood from my face?"
+    a: "No. You choose the mood."
+  - q: "Can it use my own songs?"
+    a: "Yes, audio files you are allowed to use."
+  - q: "Is mood labelling exact?"
+    a: "No. Mood is personal."
+  - q: "Does it stream from music apps?"
+    a: "No. It works with its own library or dataset."
+viva:
+  - q: "What is tempo?"
+    a: "Speed of music in beats per minute."
+  - q: "What are MFCCs?"
+    a: "Features describing the shape of sound's spectrum."
+  - q: "What is clustering?"
+    a: "Grouping similar items without labels."
+  - q: "What is valence?"
+    a: "How positive a piece of music sounds."
+  - q: "How do likes and skips help?"
+    a: "They adjust scores for that listener."
+  - q: "Why scale features?"
+    a: "So one large valued feature does not dominate."
+  - q: "What is a limitation?"
+    a: "Features cannot capture lyrics or memories."
+included: [support, viva-help]
+description:
+  overview: "A mood based playlist builder from audio features."
+  features:
+    - "Mood selection"
+    - "Playlist generation"
+    - "Audio feature extraction"
+    - "Like and skip feedback"
+    - "Save playlists"
+  tech: "Python, librosa, scikit-learn, SQLite and Streamlit."
+  steps:
+    - "Collect songs or feature data"
+    - "Extract features"
+    - "Define mood groups"
+    - "Build ranking with feedback"
+    - "Create the player screen"
+    - "Test with listeners"
+  learn:
+    - "Audio features"
+    - "Clustering"
+    - "Personalization"
+    - "User testing"

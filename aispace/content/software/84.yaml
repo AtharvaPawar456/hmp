@@ -1,0 +1,72 @@
+category: software
+id: 84
+name: Crowd Counting and Queue Monitor
+highlight: "Estimate how busy a canteen or counter is in real time."
+tags: [computer vision, crowd counting, queue monitoring, yolo, dashboard, real time]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [be, final-year]
+abstract: >-
+  Long queues waste time at canteens and counters. This system counts people in a camera view, estimates how busy the area is and shows a live dashboard with peak hours. It only counts people and does no face recognition or identification.
+applications:
+  - "Canteen crowd display"
+  - "Bank or office counters"
+  - "Library seating"
+  - "Event entry planning"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "YOLO person detector", purpose: "Counts people"}
+  - {qty: "1", part: "OpenCV", purpose: "Video processing"}
+  - {qty: "1", part: "ByteTrack or SORT", purpose: "Tracking"}
+  - {qty: "1", part: "FastAPI", purpose: "Live data"}
+  - {qty: "1", part: "Streamlit or web dashboard", purpose: "Display"}
+  - {qty: "1", part: "COCO pre-trained weights and public crowd videos", purpose: "Testing"}
+faq:
+  - q: "Does it identify people?"
+    a: "No. It only counts and does not recognize faces."
+  - q: "Does it store video?"
+    a: "It can keep only counts and times."
+  - q: "Is the count exact?"
+    a: "No. People hidden behind others may be missed."
+  - q: "How is waiting time estimated?"
+    a: "From queue length and average service time."
+viva:
+  - q: "Why detect people instead of faces?"
+    a: "Counting needs no identity, which protects privacy."
+  - q: "What is tracking used for?"
+    a: "To avoid counting the same person many times."
+  - q: "What is occlusion?"
+    a: "One person hiding another from the camera."
+  - q: "How are queue areas defined?"
+    a: "By drawing a region on the frame."
+  - q: "When would a density map be better?"
+    a: "For very dense crowds where individuals cannot be separated."
+  - q: "How do you check accuracy?"
+    a: "Compare with manual counts on sample clips."
+  - q: "What notice should be given?"
+    a: "Signs that a counting camera is in use."
+included: [support, viva-help]
+description:
+  overview: "A privacy friendly live people counter and queue dashboard."
+  features:
+    - "Live count in chosen areas"
+    - "Busy level indicator"
+    - "Waiting time estimate"
+    - "Peak hour charts"
+    - "No face recognition and no identification"
+  tech: "Python, a YOLO person detector, OpenCV, a tracker such as SORT, FastAPI and a web dashboard."
+  steps:
+    - "Set the camera view and regions"
+    - "Detect and track people"
+    - "Compute counts and waiting time"
+    - "Store only summary data"
+    - "Build the dashboard"
+    - "Compare with manual counts"
+  learn:
+    - "Detection and tracking"
+    - "Real time dashboards"
+    - "Privacy by design"
+    - "Accuracy testing"
+note: >-
+  The system only counts people. It does no face recognition or identification, and people should be told a camera is in use.

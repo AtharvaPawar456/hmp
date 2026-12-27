@@ -1,0 +1,46 @@
+category: hardware
+id: 68
+name: Hybrid Renewable Energy Monitoring and Control System
+abstract: >-
+  Sunlight and wind are not available all the time, so using both gives a steadier supply. This system measures voltage and current from a small solar panel and wind turbine, calculates power, switches between them or to battery charging with relays and logs the data online.
+applications:
+  - "Off-grid sensor and weather station power"
+  - "Rural lighting concepts"
+  - "Renewable energy laboratories"
+  - "Study of energy management"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Measures and controls"}
+  - {qty: "1", part: "Solar panel (6 V to 12 V)", purpose: "Solar source"}
+  - {qty: "1", part: "Small DC wind turbine", purpose: "Wind source"}
+  - {qty: "2", part: "ACS712 current sensor", purpose: "Measures current"}
+  - {qty: "2", part: "Resistor voltage divider", purpose: "Measures voltage"}
+  - {qty: "1", part: "2-channel relay module", purpose: "Switches sources"}
+  - {qty: "1", part: "Rechargeable battery with charging protection", purpose: "Storage"}
+  - {qty: "1", part: "Buck-boost converter", purpose: "Steadies the voltage"}
+  - {qty: "1", part: "16x2 LCD with I2C adapter", purpose: "Shows power"}
+  - {qty: "2", part: "Blocking diode", purpose: "Stops reverse current"}
+faq:
+  - q: "How much power does it make?"
+    a: "Only a few watts, enough for demonstration and small loads."
+  - q: "How do I show wind in the lab?"
+    a: "Use a table fan in front of the turbine."
+  - q: "Can it run home appliances?"
+    a: "No. That needs a much larger system with an inverter."
+  - q: "Is data visible on a phone?"
+    a: "Yes, through Blynk or ThingSpeak."
+viva:
+  - q: "How is power calculated?"
+    a: "Voltage multiplied by current."
+  - q: "Why are blocking diodes needed?"
+    a: "To stop the battery from feeding current back into the panel or turbine."
+  - q: "What does a buck-boost converter do?"
+    a: "It gives a steady output whether the input is higher or lower than it."
+  - q: "Why combine solar and wind?"
+    a: "They often peak at different times, which improves availability."
+  - q: "What is MPPT?"
+    a: "Tracking the operating point where a source gives maximum power."
+  - q: "Why must the battery be protected?"
+    a: "Overcharge and deep discharge shorten its life and can be dangerous."
+  - q: "Why calibrate the ACS712?"
+    a: "Its zero offset and noise affect small current readings."
+included: [kit, report, support, viva-help]

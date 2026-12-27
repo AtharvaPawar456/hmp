@@ -1,0 +1,46 @@
+category: electrical
+id: 27
+name: IoT-Based DIY PLC System
+abstract: >-
+  Commercial PLCs are costly for students. This project turns an ESP32 into a small PLC that runs ladder logic in a scan cycle, with isolated inputs and relay outputs, and publishes its status over MQTT for remote monitoring.
+applications:
+  - "Small automation tasks"
+  - "Teaching PLC programming"
+  - "Pump and motor sequencing demonstrations"
+  - "Industrial IoT study"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "PLC processor"}
+  - {qty: "8", part: "Optocoupler", purpose: "Isolates inputs"}
+  - {qty: "1", part: "8-channel relay module", purpose: "Outputs"}
+  - {qty: "1", part: "Level shifter set", purpose: "Matches logic voltages"}
+  - {qty: "1", part: "24 V supply with 5 V regulator", purpose: "Field and logic power"}
+  - {qty: "16", part: "Terminal block", purpose: "Field wiring"}
+  - {qty: "1", part: "DIN rail enclosure", purpose: "Mounting"}
+  - {qty: "4", part: "Push button or sensor", purpose: "Test inputs"}
+faq:
+  - q: "Can it replace a factory PLC?"
+    a: "No. Industrial PLCs have certifications and ruggedness this does not."
+  - q: "Which language is used for programs?"
+    a: "Ladder logic through an open interpreter or library."
+  - q: "Does it keep working without Wi-Fi?"
+    a: "Yes. The logic runs locally."
+  - q: "How many inputs and outputs are there?"
+    a: "The base design has a few of each and can be expanded."
+viva:
+  - q: "What is a scan cycle?"
+    a: "Read inputs, execute the logic, then update outputs, repeatedly."
+  - q: "Why are inputs opto isolated?"
+    a: "To protect the controller from field voltages and noise."
+  - q: "What is a latch in ladder logic?"
+    a: "A rung where an output contact holds itself on until a stop condition breaks it."
+  - q: "What types of timers are common?"
+    a: "On delay and off delay timers."
+  - q: "Why is 24 V used in industry?"
+    a: "It is safer than mains and resists noise well."
+  - q: "What is MQTT used for here?"
+    a: "Publishing input and output states and receiving remote commands."
+  - q: "Why should safety stops not depend only on software?"
+    a: "A software fault could prevent stopping, so hardwired emergency stops are needed."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep field wiring at low voltage for the demonstration. Mains loads on relays need a qualified electrician and enclosure.

@@ -1,0 +1,43 @@
+category: hardware
+id: 72
+name: Automated Inventory Management System using RFID and IoT
+abstract: >-
+  Counting stock by hand takes time and leads to mistakes. This system reads an RFID tag on each item with an ESP32 and RC522, updates the stock count in a central database and shows the result on an OLED screen and web dashboard.
+applications:
+  - "Warehouses"
+  - "Retail shop stock rooms"
+  - "Laboratory and tool issue counters"
+  - "Asset tracking in offices"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads tags and sends data"}
+  - {qty: "1", part: "RC522 RFID reader", purpose: "Reads item tags"}
+  - {qty: "10", part: "RFID tag or card", purpose: "Identifies items"}
+  - {qty: "1", part: "0.96 inch I2C OLED display", purpose: "Shows item and count"}
+  - {qty: "1", part: "Buzzer", purpose: "Confirms scans"}
+  - {qty: "2", part: "LED", purpose: "Shows in or out mode"}
+  - {qty: "1", part: "Push button", purpose: "Selects check-in or check-out"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the unit"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Can it scan a whole box at once?"
+    a: "No. The RC522 reads tags one at a time at a few centimetres."
+  - q: "Where is the data stored?"
+    a: "In a MySQL or Firebase database."
+  - q: "Can I get low stock alerts?"
+    a: "Yes, by setting a minimum level in the dashboard."
+  - q: "Do tags need batteries?"
+    a: "No, these tags are passive."
+viva:
+  - q: "What is the difference between active and passive RFID?"
+    a: "Active tags have a battery and longer range, while passive tags draw power from the reader."
+  - q: "Which interface connects the RC522?"
+    a: "SPI at 3.3 V."
+  - q: "How does the system know in from out?"
+    a: "From the selected mode, or from whether the item is already marked present."
+  - q: "How do you avoid double counting?"
+    a: "Ignore repeat reads of the same tag within a few seconds."
+  - q: "Why use HTTP to send data?"
+    a: "It is simple and works with common web servers."
+  - q: "What is a limitation near metal?"
+    a: "Metal detunes the tag antenna and reduces reading."
+included: [kit, report, support, viva-help]

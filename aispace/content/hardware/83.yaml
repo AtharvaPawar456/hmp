@@ -1,0 +1,48 @@
+category: hardware
+id: 83
+name: Smart Home Intrusion Detection and Automated Response System
+abstract: >-
+  A simple alarm only makes noise after a break-in. This system watches doors with magnetic switches and rooms with a PIR sensor, sounds an alarm, locks an inner door through a relay, takes a photo with an ESP32-CAM and notifies the owner over Wi-Fi or GSM.
+applications:
+  - "Homes and apartments"
+  - "Shops and small offices"
+  - "Store rooms"
+  - "Holiday homes"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Central control"}
+  - {qty: "1", part: "ESP32-CAM module", purpose: "Captures images"}
+  - {qty: "1", part: "PIR motion sensor", purpose: "Detects movement"}
+  - {qty: "2", part: "Magnetic reed switch", purpose: "Detects door or window opening"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the lock"}
+  - {qty: "1", part: "12 V solenoid door lock", purpose: "Secures a model door"}
+  - {qty: "1", part: "Piezo buzzer", purpose: "Alarm"}
+  - {qty: "1", part: "SIM800L GSM module", purpose: "SMS alerts"}
+  - {qty: "1", part: "12 V supply with 5 V and 4 V regulators", purpose: "Power"}
+  - {qty: "1", part: "Jumper wires and PCB", purpose: "Assembly"}
+faq:
+  - q: "How do I arm and disarm it?"
+    a: "Through the mobile app."
+  - q: "Will pets trigger it?"
+    a: "A PIR sensor can. Mount it higher or combine it with door sensors."
+  - q: "Is it safe to lock doors automatically?"
+    a: "Only with a way to open from inside. Never trap people."
+  - q: "Does it work during a power cut?"
+    a: "Only with a battery backup."
+viva:
+  - q: "How does a reed switch work?"
+    a: "Two thin contacts close when a magnet is near and open when it moves away."
+  - q: "What is perimeter protection?"
+    a: "Detecting entry at doors and windows before the intruder is inside."
+  - q: "Why use two sensor types?"
+    a: "To cover both entry and movement and to reduce false alarms."
+  - q: "How are images sent?"
+    a: "The camera uploads them over Wi-Fi to a server or app."
+  - q: "Why keep a GSM path?"
+    a: "It sends alerts even if the internet is cut."
+  - q: "What state logic does the system need?"
+    a: "Disarmed, armed, entry delay and alarm states."
+  - q: "What security risk does an IoT camera have?"
+    a: "Weak passwords can expose the video to strangers."
+included: [kit, report, support, viva-help]
+safety: >-
+  A lock must never prevent people from getting out in an emergency. Use low-voltage parts only.

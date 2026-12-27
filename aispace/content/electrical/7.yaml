@@ -1,0 +1,47 @@
+category: electrical
+id: 7
+name: Solar Water Pumping System
+abstract: >-
+  Farmers without reliable grid power often depend on costly diesel pumps. This project drives a DC or BLDC pump from solar panels, adjusts speed to the available sunlight, protects against dry running and can be sized in MATLAB before building.
+applications:
+  - "Farm irrigation"
+  - "Livestock watering"
+  - "Village water supply"
+  - "Solar system sizing study"
+bom:
+  - {qty: "1", part: "Solar panel", purpose: "Energy source"}
+  - {qty: "1", part: "DC or BLDC water pump", purpose: "Moves water"}
+  - {qty: "1", part: "Motor controller", purpose: "Drives the pump"}
+  - {qty: "1", part: "MPPT module", purpose: "Extracts more power"}
+  - {qty: "1", part: "Arduino board", purpose: "Control and logging"}
+  - {qty: "1", part: "Float switch", purpose: "Dry-run protection"}
+  - {qty: "1", part: "Water tank", purpose: "Storage"}
+  - {qty: "1", part: "Pipe set", purpose: "Water path"}
+  - {qty: "1", part: "Fuse and switch", purpose: "Protection"}
+faq:
+  - q: "Is a battery needed?"
+    a: "Not necessarily. Water can be pumped in the day and stored in a tank."
+  - q: "Is MATLAB compulsory?"
+    a: "No. Simulation is optional."
+  - q: "What size is the model?"
+    a: "A small demonstration pump. Farm pumps need proper site sizing."
+  - q: "Does it pump on cloudy days?"
+    a: "Less, and it may stop in very low light."
+viva:
+  - q: "What is total dynamic head?"
+    a: "The vertical lift plus friction losses the pump must overcome."
+  - q: "How is hydraulic power calculated?"
+    a: "Density times gravity times flow rate times head."
+  - q: "Why store water instead of electricity?"
+    a: "A tank is cheaper and longer lasting than batteries."
+  - q: "Why is dry running harmful?"
+    a: "The pump overheats and seals are damaged."
+  - q: "How does MPPT help a pump?"
+    a: "It keeps the panel at its best point so the pump starts and runs in weaker light."
+  - q: "Why is a BLDC motor efficient?"
+    a: "It has no brushes, so losses and wear are lower."
+  - q: "How do you size the array?"
+    a: "From daily water need, head, efficiency and peak sun hours."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep electrical connections away from water and fuse the panel output.

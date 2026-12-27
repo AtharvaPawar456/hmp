@@ -1,0 +1,70 @@
+category: software
+id: 90
+name: Customer Churn Prediction
+highlight: "Find customers likely to leave and suggest how to keep them."
+tags: [predictive analytics, customer churn, classification, retention, business analytics, explainable ai]
+difficulty: intermediate
+time: "20-30 hrs"
+branches: [computer-it, ai-ds]
+levels: [be, final-year]
+abstract: >-
+  Keeping a customer usually costs less than finding a new one. This project predicts which customers may leave, shows the main reasons and suggests retention actions for each group. It uses a public telecom dataset and a clear dashboard.
+applications:
+  - "Telecom and subscription services"
+  - "Gyms and coaching centres"
+  - "Online services"
+  - "Business analytics study"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "pandas", purpose: "Data handling"}
+  - {qty: "1", part: "scikit-learn and XGBoost", purpose: "Models"}
+  - {qty: "1", part: "imbalanced-learn", purpose: "Handles class imbalance"}
+  - {qty: "1", part: "SHAP", purpose: "Reasons for predictions"}
+  - {qty: "1", part: "Streamlit and Plotly", purpose: "Dashboard"}
+  - {qty: "1", part: "Telco Customer Churn dataset from Kaggle", purpose: "Data"}
+faq:
+  - q: "Will it tell for sure who will leave?"
+    a: "No. It gives a probability."
+  - q: "Can I use my own customer data?"
+    a: "Yes, with similar fields and with personal details removed."
+  - q: "Are the retention actions automatic?"
+    a: "No. They are suggestions."
+  - q: "Which model is used?"
+    a: "Several are compared."
+viva:
+  - q: "What is churn?"
+    a: "Customers stopping use of a service."
+  - q: "Why is accuracy misleading here?"
+    a: "Few customers leave, so always predicting stay looks accurate."
+  - q: "What is ROC AUC?"
+    a: "How well the model ranks leavers above stayers."
+  - q: "What does SMOTE do?"
+    a: "Creates synthetic examples of the smaller class in training data."
+  - q: "Why apply SMOTE only to training data?"
+    a: "To avoid giving an unrealistically good test result."
+  - q: "What is the precision and recall trade-off?"
+    a: "Catching more leavers also flags more who would stay."
+  - q: "How are reasons shown?"
+    a: "With SHAP values per customer."
+included: [support, viva-help]
+description:
+  overview: "A churn predictor with reasons and suggested actions."
+  features:
+    - "CSV upload"
+    - "Churn probability per customer"
+    - "Top reasons"
+    - "Segment wise retention ideas"
+    - "Dashboard of at risk customers"
+  tech: "Python, pandas, scikit-learn, XGBoost, imbalanced-learn, SHAP, Streamlit and Plotly."
+  steps:
+    - "Explore the dataset"
+    - "Prepare features"
+    - "Handle imbalance"
+    - "Train and tune models"
+    - "Explain predictions"
+    - "Build the dashboard and action rules"
+  learn:
+    - "Classification on imbalanced data"
+    - "Model evaluation"
+    - "Explainability"
+    - "Turning predictions into actions"

@@ -1,0 +1,42 @@
+category: electrical
+id: 46
+name: PV Power Forecasting with LSTM
+abstract: >-
+  Solar output rises and falls with the weather, so knowing it in advance helps plan storage and supply. This software project cleans past irradiance, temperature and power data, trains an LSTM to predict the next few hours and compares it with simple baselines.
+applications:
+  - "Grid operation planning"
+  - "Battery scheduling"
+  - "Solar plant performance study"
+  - "Time series machine learning research"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "TensorFlow or PyTorch", purpose: "LSTM model"}
+  - {qty: "1", part: "Pandas", purpose: "Data cleaning and windowing"}
+  - {qty: "1", part: "scikit-learn", purpose: "Baselines and metrics"}
+  - {qty: "1", part: "Matplotlib", purpose: "Plots"}
+  - {qty: "1", part: "Historical weather and PV output dataset", purpose: "Training data"}
+faq:
+  - q: "Is any hardware needed?"
+    a: "No. A PV data logger is an optional data source."
+  - q: "Do I need a GPU?"
+    a: "No. These datasets train on an ordinary laptop."
+  - q: "How accurate is it?"
+    a: "Accuracy drops on cloudy days and for longer horizons. You report measured errors."
+  - q: "Which branches suit it?"
+    a: "Electrical and computer students."
+viva:
+  - q: "What is an LSTM?"
+    a: "A recurrent neural network with gates that remember information over long sequences."
+  - q: "Why is it suited to forecasting?"
+    a: "Past values influence future ones, and it learns that pattern."
+  - q: "What is windowing?"
+    a: "Turning a time series into input sequences and target values."
+  - q: "What is the persistence baseline?"
+    a: "Assuming the next value equals the latest one."
+  - q: "Why not shuffle before splitting the data?"
+    a: "Future information would leak into training."
+  - q: "What do RMSE and MAE show?"
+    a: "Typical error size, with RMSE penalising large errors more."
+  - q: "Why scale the inputs?"
+    a: "It helps the network train steadily."
+included: [report, support, viva-help]

@@ -1,0 +1,45 @@
+category: hardware
+id: 20
+name: Smart Irrigation System
+abstract: >-
+  Watering by guesswork wastes water and harms plants. This system reads soil moisture with a sensor and uses an ESP32 to switch a pump through a relay when the soil is dry. Readings and pump status are logged to ThingSpeak, viewed on a website and app, and used to estimate when the soil will next dry out. It suits students interested in IoT and farming.
+applications:
+  - "Home gardens and potted plants"
+  - "Nurseries and kitchen gardens"
+  - "Greenhouse watering"
+  - "Small farm trial plots"
+  - "Water conservation demonstrations"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads moisture and controls the pump"}
+  - {qty: "1", part: "Capacitive soil moisture sensor", purpose: "Measures how wet the soil is"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the pump"}
+  - {qty: "1", part: "Mini submersible DC pump (5 V or 12 V)", purpose: "Moves water to the plants"}
+  - {qty: "1", part: "Water pipe", purpose: "Carries water to the soil"}
+  - {qty: "1", part: "1N4007 flyback diode", purpose: "Suppresses pump voltage spikes"}
+  - {qty: "1", part: "DC power supply suited to the pump", purpose: "Powers the system"}
+  - {qty: "1", part: "Water container and plant pot", purpose: "Test setup"}
+faq:
+  - q: "Can it water a full farm?"
+    a: "The kit-sized build is for small areas. Larger fields need bigger pumps, valves and several sensors."
+  - q: "Why does my sensor reading differ in other soil?"
+    a: "Every soil holds water differently, so set the dry and wet values again for your soil."
+  - q: "Does it work without internet?"
+    a: "Automatic watering can run from the board itself. Logging and remote viewing need Wi-Fi."
+  - q: "Will it water during rain?"
+    a: "Not unless the soil is dry. A rain sensor can be added as an improvement."
+viva:
+  - q: "Why is a capacitive sensor preferred over a resistive one?"
+    a: "It has no exposed metal carrying current through the soil, so it corrodes far less."
+  - q: "How is the pump switched?"
+    a: "The ESP32 drives a relay, which connects the pump to its own supply."
+  - q: "Why use two threshold values?"
+    a: "Switching on below one level and off above a higher level stops the relay from chattering."
+  - q: "How can soil drying time be predicted?"
+    a: "By fitting the rate of fall in moisture over time and extending it to the dry threshold."
+  - q: "Why should the analog pin be on ADC1?"
+    a: "On the ESP32, ADC2 cannot be used reliably while Wi-Fi is active."
+  - q: "What protects the plant if the sensor fails?"
+    a: "A maximum pump run time and a check for unrealistic readings."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep electronics away from water. If a mains pump is used, the relay wiring must be done by a qualified electrician.

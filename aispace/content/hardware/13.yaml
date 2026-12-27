@@ -1,0 +1,49 @@
+category: hardware
+id: 13
+name: Smart Locker System
+abstract: >-
+  A single key or PIN is easy to lose or share. This smart locker registers each client and opens only after several checks, using fingerprint, RFID card and one-time passwords sent by email and mobile app, each valid for 20 seconds. An ESP32 drives the electronic lock while a Flask server manages users. It suits final-year students working on security and IoT.
+applications:
+  - "Bank and office document lockers"
+  - "College and gym lockers"
+  - "Parcel collection points"
+  - "Secure storage for lab equipment"
+  - "Personal safes at home"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs the authentication flow and Wi-Fi link"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Manages keypad and indicators"}
+  - {qty: "1", part: "R307 fingerprint sensor", purpose: "Verifies the user's finger"}
+  - {qty: "1", part: "RC522 RFID reader with cards", purpose: "Reads the access card"}
+  - {qty: "1", part: "4x4 keypad", purpose: "Enters the one-time passwords"}
+  - {qty: "1", part: "12 V solenoid lock", purpose: "Holds the locker door shut"}
+  - {qty: "1", part: "Relay module", purpose: "Switches the solenoid"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Moves the latch or door flap"}
+  - {qty: "1", part: "OLED display", purpose: "Guides the user through each step"}
+  - {qty: "1", part: "Buzzer and red and blue LEDs", purpose: "Signals success or failure"}
+  - {qty: "1", part: "12 V adapter with 5 V buck converter", purpose: "Powers lock and electronics"}
+  - {qty: "1", part: "Small locker box", purpose: "Physical locker body"}
+faq:
+  - q: "Is this safe enough to store real valuables?"
+    a: "It is a student prototype that shows multi-factor security. A commercial locker needs a stronger body, tamper protection and a security review."
+  - q: "What happens if power fails?"
+    a: "A solenoid lock stays locked without power, so a battery backup or mechanical key is advised."
+  - q: "Do I need a paid service for the OTP?"
+    a: "Email OTP can be sent from a Google account using an app password. Sending limits apply."
+  - q: "What if my finger is not read?"
+    a: "Clean and dry the finger and sensor. You can also enrol more than one finger."
+viva:
+  - q: "What is multi-factor authentication?"
+    a: "It combines different kinds of proof, such as something you have, something you are and something you receive, so one stolen item is not enough."
+  - q: "Why is the OTP valid for only 20 seconds?"
+    a: "A short life limits the time an intercepted or seen code can be misused."
+  - q: "How does RFID card reading work here?"
+    a: "The RC522 powers the passive card by a 13.56 MHz field and reads its unique ID."
+  - q: "Where is the fingerprint stored?"
+    a: "The sensor module stores templates internally and returns only the matching ID to the controller."
+  - q: "Why is a relay or driver needed for the solenoid?"
+    a: "The solenoid needs 12 V and more current than a pin can give. A flyback diode protects against the voltage spike."
+  - q: "What is a weakness of low-cost RFID cards?"
+    a: "Many can be cloned, which is why the card is only one of several factors."
+  - q: "How is the server data protected?"
+    a: "Store password hashes, expire OTPs after use, use HTTPS where possible and limit repeated wrong attempts."
+included: [kit, report, support, viva-help]

@@ -1,0 +1,44 @@
+category: craft
+id: 57
+name: Pipe Cleaner Flower Vase Bouquet
+abstract: >-
+  A vase of flowers that never wilts brightens any desk. You make daisies, a rose, lavender, a heart and curly stems, then decorate a paper roll or tin as the vase and arrange them.
+applications:
+  - "Study desk decoration"
+  - "Gifts for family"
+  - "Reuse of paper rolls and tins"
+  - "Group craft activity"
+bom:
+  - {qty: "20", part: "Pipe cleaner in many colours", purpose: "Flowers and shapes"}
+  - {qty: "8", part: "Green pipe cleaner", purpose: "Stems"}
+  - {qty: "1", part: "Empty paper roll or small tin", purpose: "Vase"}
+  - {qty: "1", part: "Coloured paper, lace and jute twine set", purpose: "Vase decoration"}
+  - {qty: "1", part: "Felt heart", purpose: "Ornament"}
+  - {qty: "1", part: "Craft glue", purpose: "Fixing"}
+  - {qty: "1", part: "Cotton or play dough", purpose: "Holds stems"}
+  - {qty: "1", part: "Child safe scissors", purpose: "Cutting with an adult"}
+faq:
+  - q: "Which classes is it for?"
+    a: "It suits young children to class 10, as simple or detailed flowers can be chosen."
+  - q: "Do I need a real vase?"
+    a: "No. A paper roll or small tin works."
+  - q: "How long does it take?"
+    a: "About one to two hours."
+  - q: "Can I change the flowers?"
+    a: "Yes, mix any shapes and colours."
+viva:
+  - q: "Why did you use old rolls or tins?"
+    a: "To reuse waste material."
+  - q: "Why are the stems of different heights?"
+    a: "So every flower can be seen."
+  - q: "What holds the stems upright?"
+    a: "Play dough or cotton inside the vase."
+  - q: "How did you make curly stems?"
+    a: "By wrapping them around a pencil."
+  - q: "What is recycling or reuse?"
+    a: "Using something again instead of throwing it away."
+  - q: "Why do flowers have bright colours?"
+    a: "To attract insects."
+included: [support, viva-help]
+safety: >-
+  Check that tin edges are not sharp, and have an adult cut the pipe cleaners.

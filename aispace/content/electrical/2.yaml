@@ -1,0 +1,46 @@
+category: electrical
+id: 2
+name: PZEM-004T MQTT Energy Meter with SMS Alerts
+abstract: >-
+  Factories and homes need to know their electrical readings without watching a meter. This project reads voltage, current, power, energy, frequency and power factor from a PZEM-004T module, publishes them over MQTT with an ESP32, plots them on a Node-RED dashboard and sends SMS alerts when limits are crossed.
+applications:
+  - "Home and building monitoring"
+  - "Industrial sub-metering"
+  - "Solar consumption tracking"
+  - "Electrical laboratory training"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads the module and publishes data"}
+  - {qty: "1", part: "PZEM-004T module with CT", purpose: "Measures electrical parameters"}
+  - {qty: "1", part: "SIM800L GSM module", purpose: "Sends SMS alerts"}
+  - {qty: "1", part: "5 V power supply", purpose: "Powers the electronics"}
+  - {qty: "1", part: "4 V regulator", purpose: "Feeds the GSM module"}
+  - {qty: "1", part: "Terminal block set", purpose: "Safe mains connections"}
+  - {qty: "1", part: "Insulated enclosure", purpose: "Protection"}
+  - {qty: "1", part: "Test load such as a lamp", purpose: "Demonstration"}
+faq:
+  - q: "Do I need to calibrate sensors?"
+    a: "The module comes factory calibrated, so no analog tuning is needed."
+  - q: "Where does the dashboard run?"
+    a: "Node-RED and the Mosquitto broker can run on a laptop or small computer."
+  - q: "Is GSM compulsory?"
+    a: "No. It is needed only for SMS alerts."
+  - q: "Can I add more meters?"
+    a: "Yes, each publishes to its own topic."
+viva:
+  - q: "What is MQTT?"
+    a: "A lightweight publish and subscribe messaging protocol that works through a broker."
+  - q: "What does a broker do?"
+    a: "It receives messages and delivers them to subscribers of the topic."
+  - q: "How does the ESP32 talk to the PZEM-004T?"
+    a: "Through a serial interface using a Modbus style protocol."
+  - q: "Why send data as JSON?"
+    a: "It is readable and easy for software to parse."
+  - q: "Why is a CT used?"
+    a: "It measures current while isolating the circuit."
+  - q: "What is the difference between power and energy?"
+    a: "Power is the rate of use and energy is power multiplied by time."
+  - q: "Why add hysteresis to alerts?"
+    a: "So one reading near the limit does not send many messages."
+included: [kit, report, support, viva-help]
+safety: >-
+  The module connects directly to 230 V mains. Wire it only with power off, inside an enclosure and under qualified supervision.

@@ -1,0 +1,68 @@
+category: software
+id: 79
+name: Invoice and Receipt Data Extractor
+highlight: "Read bills and export vendor, date, tax and total to a spreadsheet."
+tags: [computer vision, ocr, invoice extraction, document ai, data entry, automation]
+difficulty: intermediate
+time: "25-35 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  Typing bill details by hand is slow and error prone. This tool reads photos or PDFs of invoices and receipts, pulls out vendor, date, tax and total, checks the sums and exports rows to a spreadsheet after the user confirms them.
+applications:
+  - "Small shop accounts"
+  - "Expense claims"
+  - "Office data entry"
+  - "Learning document extraction"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "OpenCV", purpose: "Image cleanup"}
+  - {qty: "1", part: "PaddleOCR or Tesseract", purpose: "Text recognition"}
+  - {qty: "1", part: "Regular expressions and LayoutLM or a vision language model", purpose: "Field extraction"}
+  - {qty: "1", part: "openpyxl", purpose: "Spreadsheet export"}
+  - {qty: "1", part: "Streamlit", purpose: "Upload and review"}
+  - {qty: "1", part: "SROIE or CORD receipt dataset", purpose: "Testing"}
+faq:
+  - q: "Does it handle all bill formats?"
+    a: "Not perfectly. Unusual layouts need checking."
+  - q: "Is it accounting software?"
+    a: "No. It extracts data for you to verify and use."
+  - q: "Can it read photos from a phone?"
+    a: "Yes, if they are clear and flat."
+  - q: "Are GST numbers captured?"
+    a: "They can be added as a field."
+viva:
+  - q: "What is layout aware extraction?"
+    a: "Using text position as well as words."
+  - q: "How are totals validated?"
+    a: "By checking that subtotal plus tax equals the total."
+  - q: "What is a regular expression?"
+    a: "A pattern used to find text such as dates and amounts."
+  - q: "Why preprocess images?"
+    a: "Clean images give better OCR."
+  - q: "How is accuracy measured?"
+    a: "Field level precision and recall."
+  - q: "Why confirm before export?"
+    a: "A wrong digit can matter."
+included: [support, viva-help]
+description:
+  overview: "A bill reader that turns invoices into spreadsheet rows."
+  features:
+    - "Image and PDF upload"
+    - "Vendor, date, tax and total fields"
+    - "Sum checks"
+    - "Review and edit"
+    - "Excel or CSV export"
+  tech: "Python, OpenCV, PaddleOCR or Tesseract, rules with LayoutLM or a local vision model, openpyxl and Streamlit."
+  steps:
+    - "Collect sample bills with private details removed"
+    - "Clean images and run OCR"
+    - "Extract fields with rules and a model"
+    - "Validate totals and dates"
+    - "Build the review screen"
+    - "Export and test on new layouts"
+  learn:
+    - "OCR pipelines"
+    - "Information extraction"
+    - "Data validation"
+    - "Spreadsheet automation"

@@ -1,0 +1,45 @@
+category: science
+id: 18
+name: "Periscope and Kaleidoscope: Reflection of Light"
+abstract: >-
+  Mirrors can help you see over a wall or make beautiful patterns. In this project you build a periscope with two mirrors at 45 degrees and a kaleidoscope with three mirror strips. Both show how light reflects.
+applications:
+  - "Science exhibitions"
+  - "Lessons on reflection"
+  - "Seeing over crowds or walls"
+  - "Art and symmetry activities"
+bom:
+  - {qty: "2", part: "Small plane mirror (5 cm square)", purpose: "Periscope mirrors"}
+  - {qty: "3", part: "Mirror strip or mirror sheet", purpose: "Kaleidoscope sides"}
+  - {qty: "1", part: "Long cardboard box or juice cartons", purpose: "Periscope body"}
+  - {qty: "1", part: "Cardboard tube", purpose: "Kaleidoscope body"}
+  - {qty: "1", part: "Handful of coloured beads and bangle pieces", purpose: "Make patterns"}
+  - {qty: "1", part: "Clear plastic sheet", purpose: "End cap"}
+  - {qty: "1", part: "Tape and glue", purpose: "Assembly"}
+faq:
+  - q: "Can I use mirror sheet instead of glass?"
+    a: "Yes, plastic mirror sheet is safer."
+  - q: "Why can I not see anything through the periscope?"
+    a: "Check that both mirrors are at 45 degrees and face each other."
+  - q: "Do I get two models?"
+    a: "The project covers making both a periscope and a kaleidoscope."
+  - q: "How long does it take?"
+    a: "Two to three hours."
+viva:
+  - q: "State the laws of reflection."
+    a: "The angle of incidence equals the angle of reflection, and both rays and the normal lie in one plane."
+  - q: "Why are the periscope mirrors at 45 degrees?"
+    a: "Each one turns the light by 90 degrees."
+  - q: "Why do we see many patterns in a kaleidoscope?"
+    a: "Light reflects again and again between the three mirrors."
+  - q: "Is the image in a plane mirror real or virtual?"
+    a: "Virtual."
+  - q: "Where are periscopes used?"
+    a: "In submarines and for seeing over obstacles."
+  - q: "What is symmetry?"
+    a: "When parts of a shape or pattern match each other."
+  - q: "What happens if one mirror angle is changed?"
+    a: "The view shifts or disappears."
+included: [support, viva-help]
+safety: >-
+  Use plastic mirrors where possible. An adult should handle glass mirrors and cutting.

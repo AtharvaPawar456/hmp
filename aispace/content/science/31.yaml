@@ -1,0 +1,47 @@
+category: science
+id: 31
+name: Hydroelectric Power Plant Working Model
+abstract: >-
+  Dams make electricity from falling water. This model has a raised tank, a pipe that carries water to a spoon turbine and a DC motor that lights LEDs, with a small pump returning the water. You measure how the water height changes the voltage.
+applications:
+  - "Science exhibitions"
+  - "Renewable energy lessons"
+  - "Model of a dam and power house"
+  - "Experiments on water head"
+bom:
+  - {qty: "2", part: "Plastic container", purpose: "Reservoir and lower tray"}
+  - {qty: "1", part: "Flexible pipe (1 m)", purpose: "Penstock"}
+  - {qty: "12", part: "Plastic spoon", purpose: "Turbine cups"}
+  - {qty: "1", part: "Bottle cap hub", purpose: "Holds the spoons"}
+  - {qty: "1", part: "DC motor", purpose: "Generator"}
+  - {qty: "2", part: "LED", purpose: "Shows output"}
+  - {qty: "1", part: "USB mini water pump", purpose: "Returns water to the tank"}
+  - {qty: "1", part: "Thermocol and paint set", purpose: "Dam and landscape"}
+  - {qty: "1", part: "Multimeter", purpose: "Measures voltage"}
+faq:
+  - q: "Does the pump give free energy?"
+    a: "No. The pump uses more energy than the turbine makes. It only keeps the model running."
+  - q: "Why do the LEDs stay off?"
+    a: "Raise the tank, narrow the pipe end into a jet and check the motor turns freely."
+  - q: "Will water damage it?"
+    a: "Keep the motor, wires and power source dry."
+  - q: "How long does it take?"
+    a: "Five to six hours."
+viva:
+  - q: "Which energy changes happen?"
+    a: "Potential energy becomes motion energy, then electrical and light energy."
+  - q: "What is head?"
+    a: "The height through which the water falls."
+  - q: "Why does more head give more voltage?"
+    a: "Water hits the turbine faster, so it spins faster."
+  - q: "What is a penstock?"
+    a: "The pipe carrying water from the dam to the turbine."
+  - q: "Why connect the LEDs in reverse parallel?"
+    a: "So one lights whichever way the motor turns."
+  - q: "Why is hydropower renewable?"
+    a: "The water cycle refills reservoirs."
+  - q: "What is one disadvantage of large dams?"
+    a: "They can flood land and displace people and wildlife."
+included: [support, viva-help]
+safety: >-
+  Keep the USB power supply away from water, and have an adult use the glue gun.

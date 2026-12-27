@@ -1,0 +1,48 @@
+category: electrical
+id: 43
+name: BQ24650 MPPT Charger PCB
+abstract: >-
+  A compact MPPT charger shows the whole journey from schematic to working board. Students design a PCB around the BQ24650 buck charger, assemble and debug it, and write firmware that moves the input voltage setpoint to track maximum power.
+applications:
+  - "Small solar chargers"
+  - "IoT sensor node power"
+  - "Portable solar packs"
+  - "PCB design learning"
+bom:
+  - {qty: "1", part: "BQ24650 charger IC", purpose: "Buck charge controller"}
+  - {qty: "2", part: "N-channel MOSFET", purpose: "Synchronous switches"}
+  - {qty: "1", part: "Power inductor", purpose: "Energy storage"}
+  - {qty: "2", part: "Current sense resistor", purpose: "Input and charge current sensing"}
+  - {qty: "10", part: "Capacitor and resistor set", purpose: "Filtering and setting values"}
+  - {qty: "1", part: "Microcontroller board", purpose: "MPPT firmware"}
+  - {qty: "1", part: "Small solar panel", purpose: "Source"}
+  - {qty: "1", part: "Battery with protection", purpose: "Load"}
+  - {qty: "1", part: "Custom PCB", purpose: "Circuit board"}
+  - {qty: "1", part: "KiCad or Altium software", purpose: "Design"}
+faq:
+  - q: "Is PCB design experience needed?"
+    a: "Basic experience helps, and this is a good project to build it."
+  - q: "Can I solder the IC by hand?"
+    a: "It has a small package, so hot air or assembly help may be needed."
+  - q: "Which battery can it charge?"
+    a: "The resistor values set the chemistry and cell count, so decide this during design."
+  - q: "Do I need an oscilloscope?"
+    a: "Yes, for troubleshooting switching waveforms."
+viva:
+  - q: "What does the BQ24650 do?"
+    a: "It controls a synchronous buck stage for solar battery charging with input voltage regulation."
+  - q: "How does input voltage regulation help MPPT?"
+    a: "Holding the panel near its maximum power voltage keeps output high."
+  - q: "Why keep the switching loop small on the PCB?"
+    a: "To reduce noise and voltage spikes."
+  - q: "What is charge termination?"
+    a: "Stopping charging when current tapers in the constant voltage stage."
+  - q: "Why use a ground plane?"
+    a: "It lowers impedance and noise."
+  - q: "What is a sense resistor?"
+    a: "A small accurate resistor whose voltage drop shows current."
+  - q: "How is efficiency tested?"
+    a: "Compare output power with input power at several loads."
+included: [kit, report, support, viva-help]
+safety: >-
+  Soldering irons and hot air can burn, and lithium batteries need protection. Work with care.

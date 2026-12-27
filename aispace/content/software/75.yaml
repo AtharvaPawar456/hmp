@@ -1,0 +1,72 @@
+category: software
+id: 75
+name: Sign Language to Text Translator
+highlight: "Recognize Indian Sign Language alphabet gestures from a webcam and show them as text."
+tags: [computer vision, sign language, gesture recognition, mediapipe, accessibility, deep learning]
+difficulty: intermediate
+time: "30-40 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [be, final-year]
+abstract: >-
+  People who do not know sign language find it hard to follow signs. This project tracks hand points from a webcam and recognizes a starter set of Indian Sign Language alphabet and a few common signs, showing them as words. It is a learning project, not a full translator.
+applications:
+  - "Sign alphabet learning"
+  - "Accessibility demonstrations"
+  - "Classroom practice"
+  - "Human computer interaction research"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "OpenCV", purpose: "Video capture"}
+  - {qty: "1", part: "MediaPipe Hands", purpose: "Hand landmark points"}
+  - {qty: "1", part: "TensorFlow or PyTorch", purpose: "Gesture classifier"}
+  - {qty: "1", part: "Streamlit or desktop window", purpose: "Display"}
+  - {qty: "1", part: "Webcam", purpose: "Input"}
+  - {qty: "1", part: "Indian Sign Language alphabet dataset from Kaggle plus own samples", purpose: "Training data"}
+faq:
+  - q: "Which signs does it cover?"
+    a: "A starter set of Indian Sign Language alphabet and a few common signs."
+  - q: "Can it translate full sentences?"
+    a: "No. Sign languages have their own grammar and use the face and body."
+  - q: "Will it work for any signer?"
+    a: "Better if it is trained on several people."
+  - q: "Does it need special gloves?"
+    a: "No, only a webcam."
+viva:
+  - q: "What are hand landmarks?"
+    a: "Key points such as joints and fingertips detected on the hand."
+  - q: "Why use landmarks instead of raw images?"
+    a: "Less data, and less effect from background and skin tone."
+  - q: "How are moving signs handled?"
+    a: "With a sequence model over several frames."
+  - q: "Why normalize landmark positions?"
+    a: "So hand position and distance do not change the result."
+  - q: "What is overfitting here?"
+    a: "Learning one person's hand instead of the sign."
+  - q: "Why test on new signers?"
+    a: "It shows real performance."
+  - q: "Why is this not a full translator?"
+    a: "It covers a small set and ignores grammar and facial cues."
+included: [support, viva-help]
+description:
+  overview: "A webcam recognizer for a starter set of Indian Sign Language signs."
+  features:
+    - "Live webcam recognition"
+    - "Alphabet letters and a few common words"
+    - "Builds words from letters"
+    - "Add your own signs"
+    - "Confidence display"
+  tech: "Python, OpenCV, MediaPipe Hands, TensorFlow or PyTorch and a Streamlit or desktop interface."
+  steps:
+    - "Choose the sign set"
+    - "Record samples from several people"
+    - "Extract hand landmarks"
+    - "Train a classifier and a sequence model"
+    - "Smooth predictions over frames"
+    - "Test with new users"
+  learn:
+    - "Computer vision pipelines"
+    - "Landmark based learning"
+    - "Data collection"
+    - "Designing for accessibility"
+note: >-
+  This covers a starter set of Indian Sign Language signs and alphabet only. It is not a complete sign language translator.

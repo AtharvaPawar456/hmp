@@ -1,0 +1,70 @@
+category: software
+id: 66
+name: College Helpdesk Chatbot
+highlight: "Answer admission, fee and timetable questions in English, Hindi and Marathi."
+tags: [generative ai, college chatbot, multilingual, admissions, rag, helpdesk]
+difficulty: intermediate
+time: "30-40 hrs"
+branches: [computer-it, ai-ds]
+levels: [diploma, be, final-year]
+abstract: >-
+  College offices answer the same questions again and again. This helpdesk chatbot answers admission, fee and timetable queries in English, Hindi and Marathi using official college documents, and hands over to a person when it is unsure. It suits students building a useful campus project.
+applications:
+  - "Admission enquiry desks"
+  - "Student timetable and fee queries"
+  - "Coaching institute support"
+  - "Library and office information"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "LangChain", purpose: "Retrieval pipeline"}
+  - {qty: "1", part: "Multilingual embedding model", purpose: "Matches questions across languages"}
+  - {qty: "1", part: "LLM API or local multilingual model", purpose: "Writes answers"}
+  - {qty: "1", part: "FastAPI", purpose: "Backend"}
+  - {qty: "1", part: "React or plain web widget", purpose: "Chat box"}
+  - {qty: "1", part: "College documents and FAQ set", purpose: "Knowledge source"}
+faq:
+  - q: "Where do answers come from?"
+    a: "From the documents the college provides."
+  - q: "Is Marathi as good as English?"
+    a: "Quality depends on the model, so test each language with native readers."
+  - q: "Can it run on the college website?"
+    a: "Yes, as an embeddable chat box."
+  - q: "What if fees change?"
+    a: "Update the document and re-index."
+viva:
+  - q: "How are multiple languages handled?"
+    a: "Multilingual embeddings match meaning across languages, and the model replies in the user's language."
+  - q: "Why use retrieval instead of training a model?"
+    a: "Information can be updated easily and answers stay tied to documents."
+  - q: "What is an intent?"
+    a: "The purpose behind a user's question."
+  - q: "When should it hand over to a person?"
+    a: "When retrieval confidence is low or the question needs a decision."
+  - q: "How is language detected?"
+    a: "With a language identification library or by the model."
+  - q: "Why log unanswered questions?"
+    a: "To improve the documents."
+  - q: "What data care is needed?"
+    a: "Do not collect more personal details than required."
+included: [support, viva-help]
+description:
+  overview: "A trilingual chatbot for common college questions."
+  features:
+    - "English, Hindi and Marathi chat"
+    - "Answers from official documents"
+    - "Hand over to staff when unsure"
+    - "Admin page to update documents"
+    - "Log of unanswered questions"
+  tech: "Python, LangChain, a multilingual embedding model, a local multilingual model through Ollama or a paid LLM API, FastAPI and a web chat widget."
+  steps:
+    - "Collect college FAQs and documents"
+    - "Clean and index the content"
+    - "Add language detection and multilingual retrieval"
+    - "Write the answer prompt with a fallback"
+    - "Build the chat widget and admin upload"
+    - "Test questions in all three languages"
+  learn:
+    - "Multilingual NLP"
+    - "Retrieval systems"
+    - "Web integration"
+    - "User testing"

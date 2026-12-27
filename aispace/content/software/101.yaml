@@ -1,0 +1,69 @@
+category: software
+id: 101
+name: Voice Controlled Desktop Assistant
+highlight: "Open apps, search and set reminders by speaking."
+tags: [speech ai, voice assistant, speech recognition, desktop automation, text to speech, python]
+difficulty: beginner
+time: "20-30 hrs"
+branches: [computer-it, ai-ds, extc-ece]
+levels: [diploma, be, final-year]
+abstract: >-
+  This assistant listens for spoken commands on a computer and carries them out, such as opening an app, searching the web, telling the time and setting reminders, with spoken replies. It shows how speech, commands and automation fit together.
+applications:
+  - "Hands free computer tasks"
+  - "Accessibility experiments"
+  - "Office reminders"
+  - "Learning speech interfaces"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Vosk or Whisper", purpose: "Speech recognition"}
+  - {qty: "1", part: "pyttsx3", purpose: "Spoken replies"}
+  - {qty: "1", part: "APScheduler", purpose: "Reminders"}
+  - {qty: "1", part: "Built-in os, subprocess and webbrowser modules", purpose: "Opens apps and searches"}
+  - {qty: "1", part: "Microphone and speaker", purpose: "Voice input and output"}
+faq:
+  - q: "Does it work offline?"
+    a: "Recognition and replies can, with Vosk or a local Whisper model. Web search needs internet."
+  - q: "Does it understand any sentence?"
+    a: "It handles the commands it is programmed for."
+  - q: "Can it delete files or send messages?"
+    a: "Not by default, and risky actions should ask for confirmation."
+  - q: "Does it support Hindi?"
+    a: "Possible with a Hindi speech model."
+viva:
+  - q: "What is speech recognition?"
+    a: "Converting speech into text."
+  - q: "What is a wake word?"
+    a: "A word that tells the assistant to start listening."
+  - q: "What is intent matching?"
+    a: "Deciding which action a command asks for."
+  - q: "What is text to speech?"
+    a: "Converting text into spoken audio."
+  - q: "How is noise handled?"
+    a: "By calibrating the microphone and using a good model."
+  - q: "Why confirm risky actions?"
+    a: "Recognition can be wrong."
+  - q: "How are reminders scheduled?"
+    a: "With a scheduler that triggers at the set time."
+included: [support, viva-help]
+description:
+  overview: "A spoken command assistant for everyday desktop tasks."
+  features:
+    - "Wake word or push to talk"
+    - "Open apps and websites"
+    - "Set and announce reminders"
+    - "Spoken replies"
+    - "Easy to add commands"
+  tech: "Python, Vosk or Whisper, pyttsx3, APScheduler and standard Python modules."
+  steps:
+    - "Set up microphone input"
+    - "Add speech recognition"
+    - "Match commands to actions"
+    - "Add spoken replies"
+    - "Add reminders"
+    - "Test in normal room noise"
+  learn:
+    - "Speech processing"
+    - "Command design"
+    - "Automation in Python"
+    - "Safe handling of actions"

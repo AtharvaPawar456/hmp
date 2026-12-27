@@ -1,0 +1,42 @@
+category: hardware
+id: 71
+name: Smart Pollution Monitoring and Prediction System
+abstract: >-
+  Air quality changes through the day and affects health. This station measures gases with an MQ135, dust with an optical sensor and temperature and humidity, sends the data to the cloud and uses trends to estimate coming pollution levels. Readings are indicative, not certified measurements.
+applications:
+  - "Neighbourhood air monitoring"
+  - "School and college campuses"
+  - "Smart city research"
+  - "Indoor air awareness"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads sensors and uploads"}
+  - {qty: "1", part: "MQ135 gas sensor", purpose: "Responds to air pollutants"}
+  - {qty: "1", part: "GP2Y1010AU0F dust sensor", purpose: "Measures particles"}
+  - {qty: "1", part: "150 ohm resistor and 220 uF capacitor", purpose: "Drive circuit for the dust sensor LED"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Temperature and humidity"}
+  - {qty: "1", part: "16x2 LCD display", purpose: "Shows values"}
+  - {qty: "1", part: "5 V power adapter", purpose: "Powers the station"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Assembly"}
+faq:
+  - q: "Does it give an official air quality index?"
+    a: "No. It gives indicative values for learning and comparison."
+  - q: "Can the MQ135 tell which gas is present?"
+    a: "Not on its own. It responds to several gases together."
+  - q: "How is the prediction made?"
+    a: "From trends in your logged data using simple statistics or a model."
+  - q: "Can it be kept outdoors?"
+    a: "Yes, inside a ventilated shelter protected from rain."
+viva:
+  - q: "How does the optical dust sensor work?"
+    a: "An LED lights the air inside and a photodiode measures light scattered by particles."
+  - q: "What is PM2.5?"
+    a: "Particles 2.5 micrometres or smaller that can reach deep into the lungs."
+  - q: "Why can an MQ135 not give true CO2 readings?"
+    a: "It reacts to many gases, so a true CO2 value needs an NDIR sensor."
+  - q: "Why calibrate in clean air?"
+    a: "To find the base resistance against which changes are measured."
+  - q: "How would you forecast pollution?"
+    a: "Use moving averages or regression on past readings with time and weather."
+  - q: "Why does humidity matter?"
+    a: "It affects gas and dust sensor readings."
+included: [kit, report, support, viva-help]

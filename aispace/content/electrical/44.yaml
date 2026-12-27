@@ -1,0 +1,48 @@
+category: electrical
+id: 44
+name: MPPT Design Walkthrough with Arduino
+abstract: >-
+  Many builds copy a circuit without knowing why its values were chosen. This project follows the full design of an Arduino MPPT charger, calculating duty cycle, inductor, capacitor and MOSFET ratings, then coding it and comparing measured results with calculations.
+applications:
+  - "Learning converter design"
+  - "Custom solar chargers"
+  - "Power electronics lab work"
+  - "Project reports with design proofs"
+bom:
+  - {qty: "1", part: "Arduino board", purpose: "Controller"}
+  - {qty: "2", part: "MOSFET", purpose: "Switching devices"}
+  - {qty: "1", part: "MOSFET driver", purpose: "Gate drive"}
+  - {qty: "1", part: "Inductor of calculated value", purpose: "Energy storage"}
+  - {qty: "4", part: "Capacitor", purpose: "Input and output filtering"}
+  - {qty: "1", part: "Current sensor", purpose: "Current feedback"}
+  - {qty: "4", part: "Voltage divider resistor", purpose: "Voltage feedback"}
+  - {qty: "1", part: "Solar panel", purpose: "Source"}
+  - {qty: "1", part: "Battery", purpose: "Load"}
+  - {qty: "1", part: "Spreadsheet software", purpose: "Design calculations"}
+faq:
+  - q: "Is maths involved?"
+    a: "Yes, simple design equations that are worked through step by step."
+  - q: "Which panel should I use?"
+    a: "Choose it first, because all values follow from its rating."
+  - q: "Why do my ripple readings differ from theory?"
+    a: "Capacitor resistance, layout and probe method all affect them."
+  - q: "Is it different from a ready made controller?"
+    a: "Yes, the aim is to understand and justify every part."
+viva:
+  - q: "How is duty cycle related to voltages in a buck?"
+    a: "Ideally D equals output voltage divided by input voltage."
+  - q: "How is inductance chosen?"
+    a: "L equals the voltage difference times D divided by switching frequency times ripple current."
+  - q: "Why limit inductor ripple current?"
+    a: "High ripple raises losses and peak current."
+  - q: "What if the inductor saturates?"
+    a: "Current rises sharply and can destroy the MOSFET."
+  - q: "How are MOSFET ratings chosen?"
+    a: "Voltage and current ratings with a safety margin and low on-resistance."
+  - q: "Synchronous MOSFET or diode?"
+    a: "The MOSFET has lower loss but needs careful timing."
+  - q: "Why calibrate the sensors?"
+    a: "Errors in readings mislead the MPPT algorithm."
+included: [kit, report, support, viva-help]
+safety: >-
+  Fit fuses between panel, converter and battery, and avoid short circuits.

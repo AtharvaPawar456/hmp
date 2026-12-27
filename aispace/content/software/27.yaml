@@ -1,0 +1,43 @@
+category: software
+id: 27
+name: AI-Powered Recommendation System
+abstract: >-
+  With so many choices, users need suggestions that fit their interests. This web system studies behaviour, preferences and item descriptions, uses NLTK and generative AI embeddings to compare them and suggests relevant items. It can be adapted to courses, films or products.
+applications:
+  - "E-learning course suggestions"
+  - "Online shopping"
+  - "Movie and music platforms"
+  - "News and article feeds"
+bom:
+  - {qty: "1", part: "Python", purpose: "Programming language"}
+  - {qty: "1", part: "Django", purpose: "Web backend and API"}
+  - {qty: "1", part: "NLTK", purpose: "Text processing"}
+  - {qty: "1", part: "Embedding model (API or local)", purpose: "Represents items by meaning"}
+  - {qty: "1", part: "PostgreSQL", purpose: "Database"}
+  - {qty: "1", part: "scikit-learn", purpose: "Similarity and evaluation"}
+  - {qty: "1", part: "Docker", purpose: "Deployment"}
+faq:
+  - q: "Which domain can I build it for?"
+    a: "Any with items and user activity, such as courses, films or products."
+  - q: "Where does the data come from?"
+    a: "You can use a public dataset or create sample users."
+  - q: "Is a paid API needed?"
+    a: "A local embedding model can be used instead."
+  - q: "Does it need special hardware?"
+    a: "No. It is a software project."
+viva:
+  - q: "What is content-based filtering?"
+    a: "Recommending items similar to those the user liked, using item features."
+  - q: "What is collaborative filtering?"
+    a: "Recommending from the behaviour of similar users."
+  - q: "What is the cold start problem?"
+    a: "New users or items have no history, so recommendations are weak."
+  - q: "What is an embedding?"
+    a: "A list of numbers representing meaning, so similar things are close."
+  - q: "What is cosine similarity?"
+    a: "A measure of the angle between two vectors."
+  - q: "How do you evaluate a recommender?"
+    a: "With precision at k, recall at k or rating error on held-out data."
+  - q: "What privacy care is needed?"
+    a: "Collect only necessary data, inform users and protect it."
+included: [report, support, viva-help]

@@ -1,0 +1,45 @@
+category: hardware
+id: 21
+name: Smart Parking System
+abstract: >-
+  Drivers waste time and fuel searching for a free parking space. This system watches four slots with sensors, shows availability on a website and mobile app, lets users book a slot and pay by card in test mode, and opens a servo gate when space is free. ESP32 and Arduino handle the hardware with ThingSpeak for data. It suits final-year students.
+applications:
+  - "Office and shop parking"
+  - "Housing society parking"
+  - "Temporary event parking"
+  - "Smart city pilot models"
+  - "Learning booking and payment flows"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Cloud link and main control"}
+  - {qty: "1", part: "Arduino Uno or Nano", purpose: "Reads slot sensors"}
+  - {qty: "4", part: "IR obstacle sensor", purpose: "Detects a car in each slot"}
+  - {qty: "1", part: "IR or ultrasonic sensor", purpose: "Detects a car at the gate"}
+  - {qty: "1", part: "SG90 servo motor", purpose: "Raises the gate barrier"}
+  - {qty: "1", part: "LCD 16x2 with I2C adapter", purpose: "Shows free slots at the entrance"}
+  - {qty: "8", part: "LED (red and green)", purpose: "Marks each slot"}
+  - {qty: "8", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers the model"}
+  - {qty: "1", part: "Model parking base with toy cars", purpose: "Demonstration layout"}
+faq:
+  - q: "Does it charge real money?"
+    a: "No. Card payment runs in test mode for demonstration."
+  - q: "Can it handle more than four slots?"
+    a: "The design covers four. More slots need more pins or an expander and some code changes."
+  - q: "Is this a full size parking system?"
+    a: "It is a working scale model that shows the complete idea."
+  - q: "What if two people book the same slot?"
+    a: "The server should lock a slot once booked, so the second request is refused."
+viva:
+  - q: "How does an IR sensor detect a car?"
+    a: "It emits infrared light and detects the reflection from an object in front of it."
+  - q: "When does the gate open?"
+    a: "When a car is sensed at the entrance and at least one slot is free or a valid booking exists."
+  - q: "What is the difference between occupied and booked?"
+    a: "Occupied is detected by the sensor, while booked is reserved in software before the car arrives."
+  - q: "Why are card details not stored on your server?"
+    a: "The payment gateway handles them, which is safer and follows card security rules."
+  - q: "How is slot data sent to the app?"
+    a: "The ESP32 uploads status to ThingSpeak and the website and app read it."
+  - q: "What would you use for outdoor slots?"
+    a: "Ultrasonic or magnetic sensors, since IR is affected by sunlight."
+included: [kit, report, support, viva-help]

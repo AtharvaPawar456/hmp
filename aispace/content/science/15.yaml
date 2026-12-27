@@ -1,0 +1,47 @@
+category: science
+id: 15
+name: Automatic Street Light Using LDR and Transistor
+abstract: >-
+  Street lamps should glow only when it is dark. This circuit uses a light sensor called an LDR and a BC547 transistor to switch LEDs on automatically at night. It is built on a breadboard and placed in a small model road.
+applications:
+  - "Science exhibitions"
+  - "Energy saving demonstrations"
+  - "Night lamp at home"
+  - "Introduction to transistors"
+bom:
+  - {qty: "1", part: "LDR", purpose: "Senses light"}
+  - {qty: "1", part: "BC547 transistor", purpose: "Works as a switch"}
+  - {qty: "1", part: "10 k ohm potentiometer", purpose: "Sets how dark it must be"}
+  - {qty: "1", part: "1 k ohm resistor", purpose: "Protects the base"}
+  - {qty: "1", part: "220 ohm resistor", purpose: "Limits LED current"}
+  - {qty: "4", part: "White LED", purpose: "Street lamps"}
+  - {qty: "1", part: "Breadboard with jumper wires", purpose: "Holds the circuit"}
+  - {qty: "1", part: "9 V battery with snap", purpose: "Power"}
+  - {qty: "1", part: "Cardboard and straws", purpose: "Model road and poles"}
+faq:
+  - q: "Is coding needed?"
+    a: "No. It is a simple electronic circuit."
+  - q: "Why do the LEDs stay on in daylight?"
+    a: "Turn the potentiometer, or check that the LDR is getting light."
+  - q: "Can it switch a real street lamp?"
+    a: "No. It only runs small LEDs from a battery."
+  - q: "How long does it take?"
+    a: "Three to four hours."
+viva:
+  - q: "What happens to LDR resistance in light?"
+    a: "It becomes low."
+  - q: "What is the transistor doing?"
+    a: "It acts as an electronic switch controlled by the base voltage."
+  - q: "Name the three legs of a transistor."
+    a: "Collector, base and emitter."
+  - q: "What is a voltage divider?"
+    a: "Two resistances in series that share the supply voltage."
+  - q: "Why is a resistor used with the LEDs?"
+    a: "To limit current so they do not burn out."
+  - q: "Why is the potentiometer useful?"
+    a: "It changes the light level at which the lamps switch on."
+  - q: "What should not be placed near the LDR?"
+    a: "The LEDs, because their light would fool the sensor."
+included: [support, viva-help]
+safety: >-
+  Use only the 9 V battery and never connect the circuit to mains.

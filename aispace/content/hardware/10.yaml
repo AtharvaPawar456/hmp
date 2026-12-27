@@ -1,0 +1,46 @@
+category: hardware
+id: 10
+name: SALTO - The Jumping Robot
+abstract: >-
+  SALTO is a jumping robot inspired by research on agile one-legged robots. This learning version uses a servo-driven leg linkage and an ESP32 to store energy and release it in a jump, with commands sent from a web page. It helps students study mechanisms, power and balance in legged robots. It is meant for research practice and experiments.
+applications:
+  - "Robotics research on legged locomotion"
+  - "Study of linkage mechanisms and energy storage"
+  - "College technical exhibitions"
+  - "Ideas for search robots that must cross obstacles"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Controls the jump sequence over Wi-Fi"}
+  - {qty: "1", part: "Arduino Nano", purpose: "Helper controller for indicators"}
+  - {qty: "2", part: "MG90S or high-torque servo motor", purpose: "Drives and locks the leg linkage"}
+  - {qty: "1", part: "Lightweight leg linkage (3D printed or laser cut)", purpose: "Turns servo motion into a push against the ground"}
+  - {qty: "2", part: "Spring or elastic band", purpose: "Stores energy before the jump"}
+  - {qty: "1", part: "Lithium polymer battery (2S)", purpose: "Supplies the high peak current"}
+  - {qty: "1", part: "5 V buck converter", purpose: "Gives regulated power to the electronics"}
+  - {qty: "1", part: "MPU6050 inertial sensor", purpose: "Measures tilt and acceleration during the jump"}
+  - {qty: "1", part: "Buzzer and red and blue LEDs", purpose: "Gives countdown and status signals"}
+  - {qty: "1", part: "Screws, rods and light frame material", purpose: "Builds the body"}
+faq:
+  - q: "How high can it jump?"
+    a: "The height depends on the weight, springs and servos you use. Expect small hops on a student build, not the height of the original research robot."
+  - q: "Can it balance by itself after landing?"
+    a: "Advanced balancing is a research topic and is not guaranteed in this learning build."
+  - q: "Do I need a 3D printer?"
+    a: "It helps for light and accurate leg parts, but laser cut acrylic or similar sheet material also works."
+  - q: "Which branches is it suitable for?"
+    a: "Mechanical and electronics students, especially those interested in robotics."
+viva:
+  - q: "What is the main idea behind SALTO?"
+    a: "Energy is stored in a spring-loaded leg and released quickly, giving much more power for a short time than the motor alone can deliver."
+  - q: "What is series elastic actuation?"
+    a: "A spring is placed between the motor and the load, so energy can be stored slowly and released fast, and shocks are absorbed."
+  - q: "Why is low weight so important?"
+    a: "Jump height falls as mass rises because the same stored energy has to lift more weight."
+  - q: "Which formula links stored energy and height?"
+    a: "Spring energy of half k x squared is converted into potential energy m g h, minus losses."
+  - q: "What is the role of the MPU6050?"
+    a: "It combines an accelerometer and a gyroscope to measure orientation and impact, useful for analysing and correcting the jump."
+  - q: "Why use a LiPo battery?"
+    a: "It has high energy for its weight and can supply the large current that servos need during a jump."
+  - q: "What safety care does a LiPo battery need?"
+    a: "Do not puncture, short or over-discharge it, and charge it with a balance charger."
+included: [kit, report, support, viva-help]

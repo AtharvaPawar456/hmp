@@ -1,0 +1,46 @@
+category: electrical
+id: 19
+name: NILM Appliance Identifier from Harmonic Signatures
+abstract: >-
+  Fitting a meter on every appliance is costly. Non-intrusive load monitoring measures at one point and recognises each device from its harmonic signature and power steps. This project collects data with a metering chip and trains a classifier to identify appliances and estimate energy.
+applications:
+  - "Home energy insights"
+  - "Smart building analytics"
+  - "Smart meter research"
+  - "Machine learning on energy data"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Collects and sends data"}
+  - {qty: "1", part: "ATM90E36A metering module", purpose: "Samples voltage and current"}
+  - {qty: "1", part: "Current transformer", purpose: "Senses total current"}
+  - {qty: "1", part: "Voltage transformer", purpose: "Isolated voltage sensing"}
+  - {qty: "1", part: "SD card module", purpose: "Stores the dataset"}
+  - {qty: "4", part: "Household test appliance", purpose: "Source of signatures"}
+  - {qty: "1", part: "Insulated test board with sockets", purpose: "Safe connection"}
+  - {qty: "1", part: "Computer with Python", purpose: "Training and analysis"}
+faq:
+  - q: "Which software is used?"
+    a: "Arduino or ESP-IDF for the board and Python with Pandas and scikit-learn for analysis."
+  - q: "Will it identify every appliance?"
+    a: "No. It learns the ones you record, and similar devices can be confused."
+  - q: "How much data is needed?"
+    a: "Many switching events of each appliance under different conditions."
+  - q: "Is a public dataset enough?"
+    a: "It helps for study, but your own recordings are needed for your hardware."
+viva:
+  - q: "What is NILM?"
+    a: "Estimating the use of individual appliances from the total supply measurement."
+  - q: "What are harmonics?"
+    a: "Components at multiples of the supply frequency caused by non-linear loads."
+  - q: "Which features separate appliances?"
+    a: "Real and reactive power steps, harmonic magnitudes and transient shape."
+  - q: "How is an event detected?"
+    a: "By a change in power larger than a threshold that stays stable."
+  - q: "Which classifiers can be used?"
+    a: "Decision trees, random forest, nearest neighbour or neural networks."
+  - q: "How is performance measured?"
+    a: "With accuracy, precision, recall and a confusion matrix on unseen data."
+  - q: "Why is it difficult when many loads run together?"
+    a: "Their signatures overlap."
+included: [kit, report, support, viva-help]
+safety: >-
+  Measurements involve 230 V mains. Use an enclosed, fused test board and work under qualified supervision.

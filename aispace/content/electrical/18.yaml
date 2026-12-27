@@ -1,0 +1,47 @@
+category: electrical
+id: 18
+name: ESP32 Power Monitor with Automatic Power Factor Correction
+abstract: >-
+  Motors and other inductive loads lower power factor and draw extra current. This system measures electrical quantities with an ESP32 and switches capacitor bank steps to improve the power factor, showing before and after values on a dashboard.
+applications:
+  - "Small factories with motor loads"
+  - "Commercial buildings"
+  - "Power quality laboratories"
+  - "Energy saving studies"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Calculates and controls"}
+  - {qty: "1", part: "ATM90E36A metering module or CT and voltage sensors", purpose: "Measurement"}
+  - {qty: "4", part: "AC capacitor step", purpose: "Supplies reactive power"}
+  - {qty: "4", part: "Relay or solid state switch", purpose: "Connects capacitor steps"}
+  - {qty: "1", part: "Zero-crossing detector", purpose: "Times the switching"}
+  - {qty: "1", part: "Inductive load such as a motor or choke", purpose: "Test load"}
+  - {qty: "4", part: "Discharge resistor", purpose: "Discharges capacitors safely"}
+  - {qty: "1", part: "MCB and fuse", purpose: "Protection"}
+  - {qty: "1", part: "Insulated enclosure", purpose: "Safety"}
+faq:
+  - q: "Will it reduce my home electricity bill?"
+    a: "Home tariffs usually bill real energy in kWh, so the saving is small. It matters most for industrial users charged for poor power factor."
+  - q: "Which capacitors are used?"
+    a: "Capacitors rated for continuous AC mains use."
+  - q: "Can it over-correct?"
+    a: "Yes, which is why the controller adds only as many steps as needed."
+  - q: "Is a phone dashboard available?"
+    a: "Yes, through Blynk or a similar service."
+viva:
+  - q: "Why does an inductive load lower power factor?"
+    a: "Its current lags the voltage."
+  - q: "How does a capacitor help?"
+    a: "Its leading current cancels part of the lagging reactive current."
+  - q: "How is the required capacitance found?"
+    a: "From Q equals P times the difference of the two tan phi values, then C equals Q over 2 pi f V squared."
+  - q: "Why switch at zero crossing?"
+    a: "To limit inrush current and transients."
+  - q: "Why are discharge resistors needed?"
+    a: "Capacitors can hold a dangerous charge after switching off."
+  - q: "What is apparent power?"
+    a: "The product of RMS voltage and current."
+  - q: "What happens with harmonics and capacitors?"
+    a: "Resonance can raise harmonic currents and damage capacitors."
+included: [kit, report, support, viva-help]
+safety: >-
+  Capacitor banks on mains can hold a lethal charge. Build only in a lab with discharge resistors, protection and qualified supervision.

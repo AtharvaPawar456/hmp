@@ -1,0 +1,44 @@
+category: electrical
+id: 38
+name: LabVIEW PV Monitoring with DAQ
+abstract: >-
+  Plotting a panel's I-V curve by hand is slow. This LabVIEW system reads voltage, current, irradiance and temperature through a DAQ device, sweeps the load and draws I-V and P-V curves live, showing maximum power point, fill factor and efficiency.
+applications:
+  - "PV research and teaching"
+  - "Module testing"
+  - "Instrumentation laboratories"
+  - "Comparing panels and conditions"
+bom:
+  - {qty: "1", part: "PV module", purpose: "Device under test"}
+  - {qty: "1", part: "NI DAQ device (USB-6008 or similar)", purpose: "Data acquisition"}
+  - {qty: "1", part: "Voltage divider circuit", purpose: "Scales panel voltage"}
+  - {qty: "1", part: "Current sensor", purpose: "Measures current"}
+  - {qty: "1", part: "Variable or electronic load", purpose: "Sweeps the operating point"}
+  - {qty: "1", part: "Reference cell or pyranometer", purpose: "Irradiance"}
+  - {qty: "1", part: "Thermocouple with signal conditioner", purpose: "Temperature"}
+  - {qty: "1", part: "Computer with LabVIEW and NI-DAQmx", purpose: "Virtual instrument"}
+faq:
+  - q: "Do I need a LabVIEW licence?"
+    a: "Yes. Check whether your college lab has LabVIEW and a DAQ device."
+  - q: "Are costly instruments included?"
+    a: "The DAQ and pyranometer are lab equipment. Confirm what is supplied."
+  - q: "Can I test indoors?"
+    a: "Yes, with a strong lamp, though values differ from sunlight."
+  - q: "Is programming difficult?"
+    a: "LabVIEW is graphical and easy to start."
+viva:
+  - q: "What is a virtual instrument?"
+    a: "A LabVIEW program with a front panel and block diagram that acts as an instrument."
+  - q: "What are Isc and Voc?"
+    a: "Short circuit current and open circuit voltage."
+  - q: "What is fill factor?"
+    a: "Maximum power divided by the product of Voc and Isc."
+  - q: "How is efficiency calculated?"
+    a: "Maximum power divided by irradiance times module area."
+  - q: "How does temperature affect the curve?"
+    a: "Voc falls noticeably and current rises slightly."
+  - q: "What affects DAQ accuracy?"
+    a: "Resolution, input range, sampling rate and noise."
+  - q: "What are standard test conditions?"
+    a: "1000 W per square metre, 25 degrees cell temperature and air mass 1.5."
+included: [kit, report, support, viva-help]

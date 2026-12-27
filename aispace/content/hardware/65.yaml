@@ -1,0 +1,44 @@
+category: hardware
+id: 65
+name: Smart Waste Segregation System for Residential Applications
+abstract: >-
+  Household waste is easier to recycle when wet and dry items are kept apart. This system detects waste with an IR sensor, moves it on a small conveyor, checks moisture and uses a camera module for a basic visual check, then directs it to the right bin with servos. It suits final-year students.
+applications:
+  - "Residential complexes"
+  - "Smart home waste units"
+  - "Office pantries"
+  - "Recycling awareness demonstrations"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Runs the sorting logic"}
+  - {qty: "1", part: "ESP32-CAM module", purpose: "Basic visual check"}
+  - {qty: "1", part: "IR sensor", purpose: "Detects waste arrival"}
+  - {qty: "1", part: "Soil moisture sensor", purpose: "Detects wetness"}
+  - {qty: "1", part: "HC-SR04 ultrasonic sensor", purpose: "Monitors bin level"}
+  - {qty: "2", part: "SG90 servo motor", purpose: "Moves the flap and gate"}
+  - {qty: "1", part: "DC gear motor with small conveyor", purpose: "Carries waste"}
+  - {qty: "1", part: "L298N motor driver", purpose: "Drives the conveyor"}
+  - {qty: "1", part: "5 V 2 A power supply", purpose: "Powers the system"}
+  - {qty: "1", part: "Frame and two bins", purpose: "Structure"}
+faq:
+  - q: "Can the camera identify every object?"
+    a: "No. It gives only a basic check. Reliable recognition needs a trained model and more data."
+  - q: "Is it large enough for daily kitchen waste?"
+    a: "It is a scale model for small items."
+  - q: "Is Wi-Fi needed?"
+    a: "Sorting works without it. Monitoring is optional."
+  - q: "How do I clean it?"
+    a: "Wipe the belt and probe with power off."
+viva:
+  - q: "How is wet waste identified?"
+    a: "The moisture reading crosses a calibrated threshold."
+  - q: "Why add a camera?"
+    a: "To support the sensor decision and record what was sorted."
+  - q: "What is the limit of the ESP32-CAM for AI?"
+    a: "It has little memory, so only small models or simple checks are practical."
+  - q: "How are servo and conveyor timed?"
+    a: "The belt stops at the sensing point, the reading is taken and then the flap moves."
+  - q: "What causes wrong sorting?"
+    a: "Poor probe contact, damp paper, mixed items and uncalibrated thresholds."
+  - q: "What is the benefit for landfill?"
+    a: "Segregated waste can be composted or recycled, so less goes to landfill."
+included: [kit, report, support, viva-help]

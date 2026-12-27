@@ -1,0 +1,44 @@
+category: hardware
+id: 54
+name: LiFi Audio Transmission Mini System
+abstract: >-
+  LiFi carries information on light instead of radio waves. In this mini system the audio signal varies the brightness of an LED, and a small solar panel on the other side turns the light back into an electrical signal that an amplifier plays on a speaker. It is a hands-on lesson in optical communication.
+applications:
+  - "Teaching optical communication"
+  - "Short range links where radio is unwanted"
+  - "Science and project exhibitions"
+  - "Study of signal modulation"
+bom:
+  - {qty: "1", part: "High-brightness LED", purpose: "Sends the light signal"}
+  - {qty: "1", part: "Small solar panel", purpose: "Receives the light"}
+  - {qty: "1", part: "LM386 audio amplifier module or IC", purpose: "Amplifies the received signal"}
+  - {qty: "1", part: "Speaker", purpose: "Plays the sound"}
+  - {qty: "1", part: "3.5 mm audio jack cable", purpose: "Connects the music source"}
+  - {qty: "4", part: "Resistor and capacitor set", purpose: "Biasing and filtering"}
+  - {qty: "1", part: "Battery or DC supply", purpose: "Powers LED and amplifier"}
+  - {qty: "1", part: "Breadboard and wires", purpose: "Assembly"}
+faq:
+  - q: "Do I need a microcontroller?"
+    a: "No. It is an analog circuit."
+  - q: "How far can the sound travel?"
+    a: "Short distances, with the LED pointed at the panel. A lens can extend it."
+  - q: "Does room light disturb it?"
+    a: "Steady light matters little, but flickering tube lights can add hum."
+  - q: "Can it send internet data?"
+    a: "No. It sends only an analog audio signal for demonstration."
+viva:
+  - q: "What is LiFi?"
+    a: "Wireless communication that uses light, usually from LEDs, to carry data."
+  - q: "How is the audio placed on the light?"
+    a: "The audio varies the LED current, so light intensity follows the sound. This is intensity modulation."
+  - q: "Why can we not see the flicker?"
+    a: "The changes are far faster than the eye can follow."
+  - q: "Why is a solar panel able to act as a receiver?"
+    a: "It produces current in proportion to the light falling on it."
+  - q: "Why is a coupling capacitor used?"
+    a: "It passes the changing audio signal and blocks the DC part."
+  - q: "What is one advantage over radio?"
+    a: "Light does not pass through walls, so the signal stays in the room and causes no radio interference."
+  - q: "What is the main limitation?"
+    a: "It needs a clear line of sight."
+included: [kit, report, support, viva-help]

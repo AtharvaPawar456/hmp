@@ -1,0 +1,43 @@
+category: hardware
+id: 17
+name: Weather Station
+abstract: >-
+  Local weather readings help farmers, students and hobbyists plan their day. This ESP32 weather station measures temperature and humidity with a DHT11, estimates wind with a small motor used as an anemometer, and shows the values on an OLED screen. The readings are also sent to ThingSpeak and a website for remote viewing. It is a friendly beginner IoT project.
+applications:
+  - "Home weather monitoring"
+  - "Small farms and kitchen gardens"
+  - "School and college weather corners"
+  - "Greenhouse condition checks"
+  - "Learning cloud data logging"
+bom:
+  - {qty: "1", part: "ESP32 development board", purpose: "Reads sensors and uploads data"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Measures temperature and humidity"}
+  - {qty: "1", part: "Small DC motor with cups", purpose: "Acts as a simple wind speed sensor"}
+  - {qty: "1", part: "Potentiometer with vane", purpose: "Shows wind direction"}
+  - {qty: "1", part: "OLED display (0.96 inch I2C)", purpose: "Shows live readings"}
+  - {qty: "1", part: "Schottky diode and resistor divider", purpose: "Protects the analog input from the motor voltage"}
+  - {qty: "1", part: "Breadboard and jumper wires", purpose: "Makes the connections"}
+  - {qty: "1", part: "USB power supply or power bank", purpose: "Powers the station"}
+faq:
+  - q: "How accurate is it?"
+    a: "It is suitable for learning. The DHT11 has limited accuracy and the wind reading needs calibration."
+  - q: "Can I keep it outdoors?"
+    a: "Yes, if the electronics are in a ventilated, rain-proof box."
+  - q: "Is ThingSpeak free?"
+    a: "It has a free tier with limits on how often data can be sent."
+  - q: "Can I add more sensors later?"
+    a: "Yes. Pressure, rain or air quality sensors can be added to the same board."
+viva:
+  - q: "How does a DHT11 measure humidity?"
+    a: "It uses a moisture sensitive element whose resistance changes with humidity, and sends the result digitally on one wire."
+  - q: "How can a DC motor measure wind speed?"
+    a: "When the cups spin the motor it works as a generator, and the voltage rises with speed."
+  - q: "Why must the anemometer be calibrated?"
+    a: "The voltage depends on the motor and cups, so it must be compared with a known speed to give real units."
+  - q: "Which protocol connects the OLED?"
+    a: "I2C, which uses a data line and a clock line."
+  - q: "How is data sent to ThingSpeak?"
+    a: "The ESP32 sends an HTTP request with the channel write key and field values."
+  - q: "Why is there a delay between uploads?"
+    a: "The free service accepts an update only about every 15 seconds."
+included: [kit, report, support, viva-help]

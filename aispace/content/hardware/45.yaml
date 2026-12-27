@@ -1,0 +1,45 @@
+category: hardware
+id: 45
+name: Smart Plant Irrigation and Humidity Control System
+abstract: >-
+  Plants suffer from dry soil and from very dry air. This system checks soil moisture and also temperature and humidity, then runs a small water pump or an ultrasonic mist maker as needed, using an Arduino Nano. LEDs and a buzzer show what is happening. It suits students interested in gardening and embedded systems.
+applications:
+  - "Indoor potted plants"
+  - "Small greenhouses and nurseries"
+  - "Mushroom or herb growing shelves"
+  - "Precision agriculture demonstrations"
+bom:
+  - {qty: "1", part: "Arduino Nano", purpose: "Controls both actions"}
+  - {qty: "1", part: "Soil moisture sensor", purpose: "Measures soil water"}
+  - {qty: "1", part: "DHT11 sensor", purpose: "Measures temperature and humidity"}
+  - {qty: "1", part: "Mini DC water pump with pipe", purpose: "Waters the soil"}
+  - {qty: "1", part: "Ultrasonic mist maker module", purpose: "Raises air humidity"}
+  - {qty: "2", part: "Relay module", purpose: "Switches pump and mist maker"}
+  - {qty: "1", part: "Buzzer and LEDs", purpose: "Gives status"}
+  - {qty: "1", part: "16x2 LCD display (optional)", purpose: "Shows readings"}
+  - {qty: "1", part: "Power supply matching pump and mist maker", purpose: "Powers the system"}
+faq:
+  - q: "Which plants can it look after?"
+    a: "Small potted plants. Set the limits to suit the plant."
+  - q: "Does the mist maker need water?"
+    a: "Yes, it has its own small container that must not run dry."
+  - q: "Is internet required?"
+    a: "No. It works on its own."
+  - q: "Can the limits be changed?"
+    a: "Yes, by editing the values in the code."
+viva:
+  - q: "Why measure both soil moisture and air humidity?"
+    a: "Soil water feeds the roots, while humidity affects how fast leaves lose water."
+  - q: "How does an ultrasonic mist maker work?"
+    a: "A disc vibrates at very high frequency and breaks water into tiny droplets without heating it."
+  - q: "Why use hysteresis?"
+    a: "So the pump or mist maker does not switch on and off rapidly near the limit."
+  - q: "What is a limitation of the DHT11?"
+    a: "Its accuracy and range are limited, and a DHT22 is better."
+  - q: "How would you protect the pump from dry running?"
+    a: "Add a water level sensor in the tank and stop the pump when empty."
+  - q: "What is transpiration?"
+    a: "The loss of water vapour from plant leaves."
+included: [kit, report, support, viva-help]
+safety: >-
+  Keep water and mist away from the board and power supply.

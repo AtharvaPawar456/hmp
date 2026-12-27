@@ -1,0 +1,48 @@
+category: science
+id: 23
+name: Electromagnetic Induction Shake Torch Model
+abstract: >-
+  A torch can work without any battery. A magnet slides inside a tube wound with copper wire, and shaking it produces electricity. A bridge rectifier and capacitor then light an LED. It shows Faraday's law in a hands on way.
+applications:
+  - "Physics exhibitions"
+  - "Lessons on electromagnetic induction"
+  - "Emergency torch concept"
+  - "Lab measurement practice"
+bom:
+  - {qty: "1", part: "Clear plastic tube (15 cm)", purpose: "Former for the coil"}
+  - {qty: "1", part: "Enamelled copper wire 36 to 38 SWG (50 g)", purpose: "Coil"}
+  - {qty: "1", part: "Cylindrical neodymium magnet", purpose: "Moving magnet"}
+  - {qty: "4", part: "1N4148 diode", purpose: "Bridge rectifier"}
+  - {qty: "1", part: "1000 uF 16 V capacitor", purpose: "Stores charge"}
+  - {qty: "1", part: "White LED", purpose: "Light"}
+  - {qty: "2", part: "Foam or rubber stopper", purpose: "Cushions the magnet"}
+  - {qty: "1", part: "Multimeter", purpose: "Measures voltage"}
+faq:
+  - q: "Will it be as bright as a normal torch?"
+    a: "No. It gives a small light for demonstration."
+  - q: "Do I have to wind the coil by hand?"
+    a: "Yes, about a thousand turns. It needs patience."
+  - q: "Why is the LED not glowing?"
+    a: "Scrape the enamel off both wire ends and check the diode directions."
+  - q: "How long does it take?"
+    a: "Four to five hours."
+viva:
+  - q: "State Faraday's law of induction."
+    a: "The induced EMF equals the rate of change of magnetic flux linkage."
+  - q: "What does Lenz's law say?"
+    a: "The induced current opposes the change that causes it."
+  - q: "Why does faster shaking give more voltage?"
+    a: "The flux changes more quickly."
+  - q: "Why is a bridge rectifier used?"
+    a: "The coil gives AC, and it is converted to DC."
+  - q: "What is the capacitor for?"
+    a: "It stores charge and keeps the LED glowing between shakes."
+  - q: "Why use many turns?"
+    a: "EMF is proportional to the number of turns."
+  - q: "Why is a neodymium magnet chosen?"
+    a: "It is very strong for its size."
+  - q: "Where is induction used?"
+    a: "Generators, transformers and induction cooktops."
+included: [support, viva-help]
+safety: >-
+  Strong magnets can pinch fingers and are very dangerous if swallowed, so keep them away from small children, phones and medical implants.
