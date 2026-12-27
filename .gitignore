@@ -1,2 +1,6 @@
 # Never commit (see CLAUDE.md: excluded from reviews and the repo)
 cp.txt
+
+# Drop folder for generated thumbnails (processed by hmp-tools/attach_images.py; images live in hmp_assets)
+aispace/img-prompts/generated-imgs/*
+!aispace/img-prompts/generated-imgs/.gitkeep

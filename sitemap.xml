@@ -3,10 +3,12 @@
   <url><loc>https://tech.handmadeprojects.in/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productlist/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/cyber-security/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/app-web-security/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/phishing-fraud/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/network-security/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/endpoint-data-security/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/ai-ml/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/ai-automation/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/coding-for-kids/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/agriculture/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/medical/</loc><lastmod>2026-12-27</lastmod></url>
@@ -33,11 +35,27 @@
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/29-ai-based-content-planner/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/30-keyword-research-using-genai/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/31-picquery-reverse-image-search-and-insight-engine/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/32-scratchjr-animated-story-my-day-at-school/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/33-scratch-game-catch-the-falling-fruit/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/34-python-turtle-art-drawing-patterns-with-code/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tech.handmadeprojects.in/productinfo/software/35-python-quiz-app-with-score-tracking/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/software/36-whatsapp-retention-marketing-for-cafes/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/37-zero-trust-network-access-ztna-gateway/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/38-dependency-vulnerability-dashboard/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/39-api-security-test-suite/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/40-web-application-firewall-lite/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/41-phishing-url-detector/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/42-qr-code-safety-scanner/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/43-upi-and-sms-scam-message-classifier/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/44-fake-website-look-alike-finder/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/45-home-network-device-scanner/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/46-honeypot-with-attack-dashboard/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/47-intrusion-detection-system-with-snort-or-suricata/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/48-raspberry-pi-dns-ad-and-malware-blocker/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/49-arp-spoofing-detector/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/50-firewall-rule-analyzer/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/51-ddos-traffic-detection-model/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/52-file-integrity-monitor/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/53-ransomware-early-warning-agent/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/54-digital-forensics-metadata-extractor/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/55-zero-knowledge-notes-app/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tech.handmadeprojects.in/productinfo/software/56-pii-detector-and-redactor/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/2-anti-theft-flooring-system/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/9-robotic-arm-for-material-segregation/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tech.handmadeprojects.in/productinfo/hardware/10-salto-the-jumping-robot/</loc><lastmod>2026-12-27</lastmod></url>

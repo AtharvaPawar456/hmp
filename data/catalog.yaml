@@ -48,12 +48,23 @@ hidden_projects:
   - {category: craft, id: 27}      # Clay Model of the Layers of the Earth
   - {category: craft, id: 28}      # Paper Quilling Solar System Wall Hanging
   - {category: craft, id: 29}      # Newspaper Basket and Eco-Craft Collection
+  - {category: software, id: 32}   # ScratchJr Animated Story (coding for kids, removed)
+  - {category: software, id: 33}   # Scratch Game: Catch the Falling Fruit
+  - {category: software, id: 34}   # Python Turtle Art
+  - {category: software, id: 35}   # Python Quiz App with Score Tracking
 
 # Pin a project to a section, ignoring keywords:
 #   - {category: hardware, id: 2, section: iot}
 overrides:
   - {category: hardware, id: 2, section: iot}                  # Anti-theft Flooring: ESP32-CAM + website
   - {category: hardware, id: 51, section: basic-electronics}   # Car Wiper: rain sensor + servo, not a robot
+  - {category: software, id: 1, section: endpoint-data-security}    # Automated Malware Detection System
+  - {category: software, id: 3, section: endpoint-data-security}    # Secure Email Communication Platform
+  - {category: software, id: 4, section: network-security}          # Network Traffic Analysis and Anomaly Detection
+  - {category: software, id: 5, section: endpoint-data-security}    # Password Manager with Two-Factor Authentication
+  - {category: software, id: 6, section: app-web-security}          # Cybersecurity Risk Assessment Tool
+  - {category: software, id: 7, section: network-security}          # Remote Work Security Toolkit
+  - {category: software, id: 8, section: network-security}          # AI-Driven Cybersecurity Threat Hunting Tool
   - {category: software, id: 36, section: ai-automation}       # WhatsApp Retention Marketing for Cafés ("ai" would match AI/ML first)
 
 # Items shown as a service for businesses instead of a project guide
@@ -65,10 +76,29 @@ domains:
   software:
     title: Software projects
     sections:
+      # Cyber security is split into 4 sections. New cyber projects carry one of
+      # the group tags (app security / phishing detection / network security /
+      # data protection); the last section catches any other cyber project.
+      - slug: app-web-security
+        title: App & web security
+        description: Zero Trust access, API and web app testing, firewalls for websites and dependency checks.
+        keywords: [app security, api security, web security, zero trust, ztna, waf, cve*]
+      - slug: phishing-fraud
+        title: Phishing & fraud detection
+        description: Spotting phishing links, scam messages, fake QR codes and look-alike websites.
+        keywords: [phishing*, scam*, fraud*, typosquat*, quishing]
+      - slug: network-security
+        title: Network security
+        description: Network scanning, intrusion detection, honeypots, DNS filtering and DDoS detection.
+        keywords: [network security, intrusion*, honeypot*, ddos, arp spoofing, dns filtering]
+      - slug: endpoint-data-security
+        title: Endpoint & data protection
+        description: Malware and ransomware defence, file integrity, encryption, forensics and personal-data privacy.
+        keywords: [data protection, endpoint security, malware, ransomware, forensic*, encryption, password*, pii*]
       - slug: cyber-security
-        title: Cyber security
-        description: Malware detection, network security, password managers and threat-hunting tools.
-        keywords: [security, cyber*, malware, password*, threat*, encryption, firewall]
+        title: Other cyber security
+        description: More cyber security projects.
+        keywords: [security, cyber*, threat*, firewall*]
       - slug: ai-ml
         title: AI / ML projects
         description: Machine learning, generative AI, RAG, recommendation and computer-vision projects.
@@ -81,10 +111,6 @@ domains:
         title: AI automations
         description: Automating everyday work with AI agents, workflows and bots.
         keywords: [ai automation, ai agent*, agentic, workflow automation, n8n, zapier]
-      - slug: coding-for-kids
-        title: Coding for kids
-        description: Scratch, ScratchJr and beginner Python projects for school students.
-        keywords: [scratch*, coding for kids, turtle*, tkinter, block coding]
     fallback:
       slug: other
       title: Other software projects
