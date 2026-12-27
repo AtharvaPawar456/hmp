@@ -30,6 +30,8 @@ Projects (the user's grouping):
 - [x] **4. Back up the db and insert** them as hardware ids 88–121, plus the catalog change for step 2. — done 2026-12-28 (backup `dbbak/db.sqlite3.before-task12`; 8 existing projects sorted in by overrides).
 - [x] **5. Image prompts:** 34 paragraphs in `img-prompts.md` ("agriculture batch"), the same realistic style as the hardware batch (student prototype in real use on an Indian farm, shed, storage room or pond; 4:3; no text). Name files starting with the id. — done 2026-12-28, plus 9 existing hardware projects still on the placeholder (#57–60, 62, 63, 67, 78, 79).
 - [x] **6. Rebuild + verify:** sections show all items; link check; overflow check; screenshots. — 337 pages, 6 sections × 7, other hardware counts unchanged, 18,014 links 0 broken, mobile 375 px OK. **The built pages are in the working tree but NOT committed: don't publish until the images are attached (or hide 88–121 first).**
-- [ ] **7. Publish after the images** (as with task 11). Until then the new projects stay out of any publish: if task 11's images arrive first, these 34 are hidden through `hidden_projects` in `catalog.yaml` for that publish (and the other way round).
-- [ ] **8. When the images arrive:** 4:3 JPG → `hmp_assets/assets/project_data/hardware/_<id>_<Name>/file_1.jpg`, commit + push, point the db rows, rebuild, publish, check live.
-- [ ] **9. Close task.** The db isn't committed unless you ask.
+- [x] **7. Publish after the images** (as with task 11). Until then the new projects stay out of any publish: if task 11's images arrive first, these 34 are hidden through `hidden_projects` in `catalog.yaml` for that publish (and the other way round).
+- [x] **8. When the images arrive:** 4:3 JPG → `hmp_assets/assets/project_data/hardware/_<id>_<Name>/file_1.jpg`, commit + push, point the db rows, rebuild, publish, check live.
+- [x] **9. Close task.** The db isn't committed unless you ask.
+
+Published 2026-12-28 in 04c9402 (images: hmp_assets 078ed05, with 9 hardware placeholder photos); live check OK. /productinfo/hardware/agriculture/ is now 404 (projects moved to the 6 sections), like cyber-security before.
