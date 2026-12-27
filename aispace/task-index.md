@@ -11,4 +11,4 @@
 | 7 | Real thumbnails for 13 hardware projects (hmp_assets + db) | Done (2026-12-27) | [archive-task/task-7.md](archive-task/task-7.md) |
 | 8 | New "Pipe cleaner art" craft section (10 items) | Done (2026-12-27) | [archive-task/task-8.md](archive-task/task-8.md) |
 | 9 | AI automation item: WhatsApp retention marketing for cafés | Done (2026-12-27) | [archive-task/task-9.md](archive-task/task-9.md) |
-| 10 | Thumbnail for the café WhatsApp service (software #36) | In progress | [task-10.md](task-10.md) |
+| 10 | Thumbnail for the café WhatsApp service (software #36) | Done (2026-12-28) | [archive-task/task-10.md](archive-task/task-10.md) |

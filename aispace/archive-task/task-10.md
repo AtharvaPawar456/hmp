@@ -23,5 +23,11 @@
 - [x] **4. Commit + push hmp_assets:** only this file, so the raw URL works. Check that the URL answers 200.
 - [x] **5. Database:** back up, then point `mainimgbasetxt` of software #36 to the new URL. Don't commit mydjtest (as before).
 - [x] **6. Rebuild + verify:** the service page and its card (AI automations section, Software page) show the new thumbnail; link check 0 broken; screenshot reviewed.
-- [ ] **7. ✅ CONFIRMED: publish.** Commit + push the hmp site and check the live page, so the thumbnail appears on tech.handmadeprojects.in.
-- [ ] **8. Close task:** archive this file, update the index.
+- [x] **7. ✅ CONFIRMED: publish.** Commit + push the hmp site and check the live page, so the thumbnail appears on tech.handmadeprojects.in.
+- [x] **8. Close task:** archive this file, update the index.
+
+## Result (2026-12-28)
+
+- Image: `hmp_assets/assets/project_data/software/WhatsApp_Retention_Marketing_for_Cafes/file_1.jpg` (4:3, 1008×756, 156 KB). hmp_assets commit `87089db`, pushed; raw URL answers 200. The PNG was removed from `aispace/img-prompts/` (never committed).
+- Database: software #36 `mainimgbasetxt` points to the new URL (backup `dbbak/db.sqlite3.before-task10` in the session scratchpad). Not committed.
+- Site rebuilt: 15,071 links, 0 broken. hmp commit `b0d9a85`, pushed. Live after ~45 s: the service page and the AI automations section on tech.handmadeprojects.in show the new thumbnail.
