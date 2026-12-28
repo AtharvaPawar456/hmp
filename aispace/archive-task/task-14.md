@@ -61,8 +61,8 @@ safety: >-                  # ONLY for builds using mains power (230 V), heaters
 - [x] 2. Validate every file: parses, required keys present, allowed values only, no `|`, no prices, name/id match the db. List problems and any `needs_review` items for the user.
 - [x] 3. Back up the db; import: abstract, applications (one per line), bom (`qty | part | purpose`), faq / viva_qa (`q | a`), included; description → prodinfo in the guide format (only "rewrite" rows); safety note into prodinfo.
 - [x] 4. Rebuild; check all 185 pages show the detail sections; link check; screenshots of a few pages per category.
-- [ ] 5. **Ask the user before publishing**, then commit + push the site and check live.
-- [ ] 6. Close task.
+- [x] 5. **Ask the user before publishing**, then commit + push the site and check live.
+- [x] 6. Close task.
 
 ## Projects to fill (185)
 
@@ -393,3 +393,5 @@ New projects: write **everything**, in the **Part B format** (highlight, tags, d
 - Rebuild: 422 pages, 23,109 links 0 broken; all 77 new projects in their intended sections; detail sections on all 262 pages; mobile 375 px OK.
 - Images attached for #57–104 and #122–140 (hmp_assets 5720adb). **#141–150 still on the placeholder.**
 - Note: 233 of the content files were already in the folder when the agriculture batch was published, and went into commit 04c9402 with it.
+
+Published 2026-12-28 in 7a59b83 (images: hmp_assets 5720adb, a9519a9); live check OK.

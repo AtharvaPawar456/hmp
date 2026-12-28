@@ -11,5 +11,7 @@ Findings: Basic electronics has 8 projects today (#41, 44, 47, 48, 49, 51, 52, 5
 - [x] **3. Image prompts:** done 2026-12-28 — 29 prompts in `img-prompts.md` ("Basic electronics batch") in a **technical, eye-catching style**: close-up macro shots of the real circuit on a breadboard or PCB, glowing LEDs, visible components and wires, dark workbench background with dramatic light, shallow depth of field; no readable text.
 - [x] **4. Catalog:** done 2026-12-28 — the section split, with group tags as keywords; overrides for the 8 existing projects; "Other basic electronics" keeps the basic-electronics slug as catch-all.
 - [x] **5. Import** (after the content is ready): validate, back up the db, insert #122–150, rebuild, verify (other hardware counts unchanged, links, mobile, screenshots).
-- [ ] **6. Publish after the images**, as before.
-- [ ] **7. Close task.** The db isn't committed unless you ask.
+- [x] **6. Publish after the images**, as before.
+- [x] **7. Close task.** The db isn't committed unless you ask.
+
+Published 2026-12-28 in 7a59b83 (images: hmp_assets 5720adb, a9519a9); live check OK.
