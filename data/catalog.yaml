@@ -94,6 +94,16 @@ overrides:
 services:
   - {category: software, id: 36}   # WhatsApp Retention Marketing for Cafés
 
+# Old URLs that no longer have a page: the build writes a small page there that
+# sends visitors on to `to`. Paths are relative to the site root and end in '/'.
+# The build stops if a `from` is a real page again (then remove the entry)
+# or if a `to` is not a page of the site.
+redirects:
+  - {from: productinfo/software/cyber-security/, to: productinfo/software/}      # split into 4 sections (task 11)
+  - {from: productinfo/hardware/agriculture/, to: productinfo/hardware/}         # split into 6 sections (task 12)
+  - {from: productinfo/software/ai-ml/, to: productinfo/software/}               # split into 6 sections (task 15)
+  - {from: productinfo/hardware/basic-electronics/, to: productinfo/hardware/}   # split into 4 sections (task 16)
+
 domains:
   software:
     title: Software projects
