@@ -18,4 +18,5 @@
 | 14 | Project content filling: 185 existing + 48 new AI/ML + 29 new Basic electronics projects (Sonnet agent writes, Claude imports) | Done (2026-12-28) | [archive-task/task-14.md](archive-task/task-14.md) |
 | 15 | 48 new AI / ML software projects (#57–104) | Done (2026-12-28) | [archive-task/task-15.md](archive-task/task-15.md) |
 | 16 | 29 new Basic electronics projects (#122–150) | Done (2026-12-28) | [archive-task/task-16.md](archive-task/task-16.md) |
-| 17 | Redirect pages for old section URLs | In progress | [task-17.md](task-17.md) |
+| 17 | Redirect pages for old section URLs | Done (2026-12-30) | [archive-task/task-17.md](archive-task/task-17.md) |
+| 18 | New domain handmadeprojects.in, image prompts for 44 electrical + 21 science placeholders, commit docs | Done (2026-12-30) | [archive-task/task-18.md](archive-task/task-18.md) |

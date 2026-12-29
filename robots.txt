@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tech.handmadeprojects.in/sitemap.xml
+Sitemap: https://handmadeprojects.in/sitemap.xml

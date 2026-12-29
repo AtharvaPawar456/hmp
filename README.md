@@ -2,7 +2,7 @@
 
 A lightweight static copy of the HandMadeProjects site, hosted on GitHub Pages while the Render.com hosting of the Django app (`mydjtest`) is suspended.
 
-**Live URL:** https://tech.handmadeprojects.in/ (custom domain, set by the `CNAME` file). The old address https://atharvapawar456.github.io/hmp/ redirects there.
+**Live URL:** https://handmadeprojects.in/ (custom domain, set by the `CNAME` file). The old address https://atharvapawar456.github.io/hmp/ redirects there.
 
 - Plain HTML pages styled with Tailwind CSS from its CDN. No other JavaScript, and no Python or build scripts in this repo.
 - `index.html` is the entry page.
@@ -44,10 +44,10 @@ Commit and push the result to publish it. Don't edit the generated HTML by hand,
 
 ## Publishing on GitHub Pages
 
-1. Push to `main`. GitHub deploys it in a few minutes (Settings → Pages: branch `main`, folder `/ (root)`, custom domain `tech.handmadeprojects.in`).
+1. Push to `main`. GitHub deploys it in a few minutes (Settings → Pages: branch `main`, folder `/ (root)`, custom domain `handmadeprojects.in`).
 2. Once GitHub has issued the HTTPS certificate for the domain, tick **Enforce HTTPS** in Settings → Pages.
 
-Internal links are relative. The exception is `404.html`, which uses root links (`/…`) because GitHub Pages serves it from any depth. Canonical URLs and the sitemap use `SITE_URL` (`https://tech.handmadeprojects.in/`). If the domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
+Internal links are relative. The exception is `404.html`, which uses root links (`/…`) because GitHub Pages serves it from any depth. Canonical URLs and the sitemap use `SITE_URL` (`https://handmadeprojects.in/`). If the domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
 
 ## Previewing locally
 

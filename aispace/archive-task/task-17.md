@@ -25,9 +25,13 @@ Goal: each old URL opens a small page that sends the visitor on to the new place
   `sitemap.xml`.
 - [x] 4. Rebuild, then check locally: the four old URLs land on the right page,
   the link check shows 0 broken links, and the sitemap has no redirect pages.
-- [ ] 5. Commit and push hmp (without `aispace/docs`), then check the four URLs on
+- [x] 5. Commit and push hmp (without `aispace/docs`), then check the four URLs on
   the live site.
-- [ ] 6. Close the task: archive this file and update the index.
+- [x] 6. Close the task: archive this file and update the index.
 
 Note: if a catch-all section gets projects again later, the build stops on step 3's
 check, so you remove that redirect entry instead of it hiding a real page.
+
+## Progress
+
+Published 2026-12-29 in bf11b3a; live check on https://handmadeprojects.in/ OK on 2026-12-30 (all four old URLs redirect).
