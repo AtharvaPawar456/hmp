@@ -5,7 +5,7 @@ A lightweight static copy of the HandMadeProjects site, hosted on GitHub Pages w
 **Live URL:** https://handmadeprojects.in/ (custom domain, set by the `CNAME` file). The old address https://atharvapawar456.github.io/hmp/ redirects there.
 
 - Plain HTML pages styled with Tailwind CSS from its CDN. No other JavaScript, and no Python or build scripts in this repo.
-- `index.html` is the entry page.
+- `index.html` is the entry page. The other pages are kept in [templates/](templates/) and served from the site root: `templates/productlist/index.html` is `/productlist/`. The home page, `404.html`, `assets/`, `robots.txt`, `sitemap.xml` and `CNAME` stay at the repo root.
 - Lists and cards use small local WebP thumbnails in [assets/thumbs/](assets/thumbs/) (about 15–40 KB each) so pages stay light on mobile data. Tapping a photo opens the full-size original from the `hmp_assets` repo.
 - Forms are replaced by WhatsApp, Call and email buttons.
 
@@ -57,17 +57,20 @@ Commit and push the result to publish it. Don't edit the generated HTML by hand,
 
 ## Publishing on GitHub Pages
 
-1. Push to `main`. GitHub deploys it in a few minutes (Settings → Pages: branch `main`, folder `/ (root)`, custom domain `handmadeprojects.in`).
-2. Once GitHub has issued the HTTPS certificate for the domain, tick **Enforce HTTPS** in Settings → Pages.
+1. Push to `main`. The **Deploy site** workflow ([.github/workflows/pages.yml](.github/workflows/pages.yml)) copies the repo and then the contents of `templates/` into one site folder and deploys it. It can also be run by hand from the Actions tab.
+2. Settings → Pages: Source must be **GitHub Actions**, with the custom domain `handmadeprojects.in` and **Enforce HTTPS** ticked. With "Deploy from a branch", every page except the home page returns 404.
 
-Internal links are relative. The exception is `404.html`, which uses root links (`/…`) because GitHub Pages serves it from any depth. Canonical URLs and the sitemap use `SITE_URL` (`https://handmadeprojects.in/`). If the domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
+Internal links are relative to the served layout, not to the folders in the repo. The exception is `404.html`, which uses root links (`/…`) because GitHub Pages serves it from any depth. Canonical URLs and the sitemap use `SITE_URL` (`https://handmadeprojects.in/`). If the domain changes, update `SITE_URL` and `BASE_PATH` at the top of the generator and rebuild.
 
 ## Previewing locally
 
-Pages link to folders (`workshops/`), so open them through a local server rather than by double-clicking the files:
+Use the **Live Server** extension in VS Code, with `templates/` mounted at the site root. Put this in `.vscode/settings.json` (git-ignored, so each machine needs its own):
 
-```
-python -m http.server 8000
+```json
+{
+  "liveServer.settings.root": "/",
+  "liveServer.settings.mount": [["/", "./templates"]]
+}
 ```
 
-Run it inside `hmp/`, then open http://localhost:8000/.
+Restart Live Server, then open http://127.0.0.1:5500/. A plain `python -m http.server` in the repo root shows only the home page, because it doesn't know about `templates/`.
