@@ -28,6 +28,19 @@ The Mechanical category is hidden (see `data/catalog.yaml`). Not included, becau
 
 Sections with no projects (currently Web apps and AI automations) are hidden automatically and appear once a project matches. The comments at the top of the file explain the rules. After editing, rebuild (below) and commit.
 
+## Publishing a project
+
+Projects are unlisted until you publish them. All unpublished ones are at `/hidden/productlist/` for review (not linked from the public site, `noindex`, left out of the sitemap; anyone with the address can still open it).
+
+1. Tailor the project.
+2. Add it to `published` in [data/catalog.yaml](data/catalog.yaml), replacing `published: []` for the first one:
+   ```yaml
+   published:
+     - {category: hardware, id: 2}
+   ```
+   The id is the number at the start of the project's address (`/hidden/productinfo/hardware/2-anti-theft-flooring-system/`).
+3. Rebuild (see below), check the page, then commit and push.
+
 ## Updating the content
 
 The HTML here is generated from the Django app's database by a generator kept **outside** this repo, in `C:\Users\Atharva Pawar\Documents\GitHub\hmp-tools\build_site.py`. It needs Python 3, Pillow and PyYAML:

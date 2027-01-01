@@ -20,3 +20,10 @@
 | 16 | 29 new Basic electronics projects (#122–150) | Done (2026-12-28) | [archive-task/task-16.md](archive-task/task-16.md) |
 | 17 | Redirect pages for old section URLs | Done (2026-12-30) | [archive-task/task-17.md](archive-task/task-17.md) |
 | 18 | New domain handmadeprojects.in, image prompts for 44 electrical + 21 science placeholders, commit docs | Done (2026-12-30) | [archive-task/task-18.md](archive-task/task-18.md) |
+| 19 | 650 project ideas with image prompts (AI automation, craft, simulation) | Done (2026-12-30) | [archive-task/task-19.md](archive-task/task-19.md) |
+| 20 | YouTube Shorts prompt templates: 5 styles for 2 IoT projects | Done (2026-12-30) | [archive-task/task-20.md](archive-task/task-20.md) |
+| 21 | Pages in templates/, deployed by a GitHub Actions workflow | In progress | [task-21.md](task-21.md) |
+| 22 | Fix local preview 404s, check all routes | Done (2027-01-01) | [archive-task/task-22.md](archive-task/task-22.md) |
+| 23 | Move all projects to a hidden catalogue, publish one by one | Done (2027-01-01) | [archive-task/task-23.md](archive-task/task-23.md) |
+| 24 | YouTube research on Claude Code explainers, 10 reusable Shorts templates | Done (2027-01-01) | [archive-task/task-24.md](archive-task/task-24.md) |
+| 25 | Publish hardware #2, add the public-this-project skill | Done (2027-01-01) | [archive-task/task-25.md](archive-task/task-25.md) |

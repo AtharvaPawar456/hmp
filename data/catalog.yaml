@@ -35,6 +35,14 @@ former_team:
   - Shubham
   - Aakash
 
+# Projects shown on the public site. Every other project is unlisted: it appears only under
+# /hidden/productlist/ and its old public address redirects to /productlist/.
+# To publish one, replace "published: []" with a list and rebuild:
+#   published:
+#     - {category: hardware, id: 2}
+published:
+  - {category: hardware, id: 2}
+
 # Categories hidden from the whole site (their projects too).
 hidden_categories:
   - mechanical
